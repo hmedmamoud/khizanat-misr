@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowRight, BookOpen, Compass, ShieldCheck, Users } from 'lucide-react';
+import { ArrowRight, BookOpen, Compass, Mail, ShieldCheck, UserCheck, Users, Youtube } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'عن خزانة مصر',
@@ -74,6 +74,37 @@ export default function AboutPage() {
                   أداة التوثيق الأكاديمي الجاهز (عربي / APA / Chicago) ورابط للوصول للنسخة
                   الرسمية دون استضافة أي ملف محمي.
                 </p>
+              </div>
+            </div>
+
+            <div className="rounded-2xl border border-amber-300/70 bg-amber-50/60 p-5 dark:border-amber-800/60 dark:bg-amber-950/25">
+              <div className="mb-2 flex items-center gap-2 font-bold text-[#13233a] dark:text-amber-300">
+                <UserCheck className="h-4 w-4 text-amber-700 dark:text-amber-400" />
+                عن المؤسس والمشروع
+              </div>
+              <p className="text-xs leading-relaxed text-stone-700 sm:text-sm dark:text-slate-300">
+                <strong>خزانة مصر</strong> مبادرة من إعداد وتطوير{' '}
+                <strong>أحمد محمود عبد الشافي</strong> (باحث وخريج آثار مصرية)، وتأتي ضمن مشروع{' '}
+                <strong>«حكايات مصر القديمة»</strong> لتيسير الوصول المنهجي والآمن إلى مراجع
+                التاريخ والآثار المصرية للباحثين والطلاب ومحبي الحضارة المصرية.
+              </p>
+              <div className="mt-3.5 flex flex-wrap items-center gap-3">
+                <a
+                  href="https://www.youtube.com/@ancientegypttales"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-red-600 px-3.5 py-2 text-xs font-bold text-white transition-colors hover:bg-red-700"
+                >
+                  <Youtube className="h-4 w-4" />
+                  قناة حكايات مصر القديمة على يوتيوب
+                </a>
+                <a
+                  href="mailto:khizanatmisr.rights@gmail.com"
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-stone-300 bg-white px-3.5 py-2 text-xs font-bold text-stone-800 transition-colors hover:border-amber-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+                >
+                  <Mail className="h-4 w-4 text-amber-700 dark:text-amber-400" />
+                  <span dir="ltr">khizanatmisr.rights@gmail.com</span>
+                </a>
               </div>
             </div>
 

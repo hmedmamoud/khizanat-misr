@@ -110,10 +110,20 @@ export default function BookCard({
         <div className="mt-auto flex items-center justify-between border-t border-stone-200/80 pt-3 text-xs text-stone-500 dark:border-slate-800 dark:text-slate-400">
           <span className="inline-flex items-center gap-1">
             <FileText className="h-3.5 w-3.5 text-amber-700/80 dark:text-amber-400/80" />
-            {book.pages ? `${book.pages} صفحة` : 'PDF'}
+            {book.pages ? <bdi dir="rtl">{book.pages} صفحة</bdi> : 'PDF'}
           </span>
-          <span>{canRead ? `${book.sizeMB} MB` : 'فهرس'}</span>
-          <span>{book.year}</span>
+          <span>
+            {canRead ? (
+              <span dir="ltr" className="inline-block">
+                {book.sizeMB} MB
+              </span>
+            ) : (
+              'فهرس'
+            )}
+          </span>
+          <span dir="ltr" className="inline-block">
+            {book.year}
+          </span>
         </div>
       </div>
     </article>

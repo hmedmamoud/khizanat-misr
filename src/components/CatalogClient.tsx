@@ -22,6 +22,9 @@ import {
   FileCheck2,
   BookMarked,
   User,
+  Menu,
+  Youtube,
+  Mail,
 } from 'lucide-react';
 import { BOOK_TYPES, canBookExposePdf } from '@/lib/rights';
 import { matchesBookQuery } from '@/lib/arabicSearch';
@@ -37,6 +40,7 @@ import BookCard from '@/components/BookCard';
 import BookDetailModal from '@/components/BookDetailModal';
 import PdfReaderModal from '@/components/PdfReaderModal';
 import { AboutModal, DmcaModal } from '@/components/LegalModals';
+import ShelfToast, { type ToastMessage } from '@/components/ShelfToast';
 import type { Book, CatalogSnapshot } from '@/types/catalog';
 
 const QUICK_CHIPS = [
@@ -50,7 +54,7 @@ const QUICK_CHIPS = [
   'الإسكندرية',
 ];
 
-const DEFAULT_SHELF = ['sh-01', 'rel-steindorff-1923'];
+const DEFAULT_SHELF: string[] = [];
 
 function BrandEmblem() {
   return (
@@ -107,6 +111,8 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
   const [activePathId, setActivePathId] = useState<string | null>(null);
   const [timelineOpen, setTimelineOpen] = useState(false);
   const [departmentsOpen, setDepartmentsOpen] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [toast, setToast] = useState<ToastMessage | null>(null);
 
   const [activeBook, setActiveBook] = useState<Book | null>(null);
   const [readerBook, setReaderBook] = useState<Book | null>(null);
@@ -209,6 +215,16 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
           : [...prev, bookId]
         : prev.filter((id) => id !== bookId)
     );
+
+    const toastId = Date.now();
+    setToast({
+      id: toastId,
+      action: shouldSave ? 'added' : 'removed',
+      text: shouldSave ? 'تمت الإضافة إلى رفّي الخاص' : 'تمت الإزالة من رفّي الخاص',
+    });
+    setTimeout(() => {
+      setToast((prev) => (prev?.id === toastId ? null : prev));
+    }, 4000);
 
     if (session) {
       void persistCloudShelfToggle(session.userId, bookId, shouldSave).catch(() => {
@@ -390,13 +406,18 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
             >
               مسارات القراءة
             </a>
-            <button
-              type="button"
-              onClick={() => setAboutOpen(true)}
+            <Link
+              href="/shelf"
+              className="transition-colors hover:text-amber-800 dark:hover:text-amber-300"
+            >
+              رفّي{hydrated && savedIds.length > 0 ? ` (${savedIds.length})` : ''}
+            </Link>
+            <Link
+              href="/about"
               className="transition-colors hover:text-amber-800 dark:hover:text-amber-300"
             >
               عن المنصة
-            </button>
+            </Link>
           </div>
 
           <div className="flex shrink-0 items-center gap-2">
@@ -438,8 +459,114 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
             >
               {darkMode ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
             </button>
+
+            <button
+              type="button"
+              onClick={() => setMobileMenuOpen((o) => !o)}
+              aria-label="فتح القائمة"
+              aria-expanded={mobileMenuOpen}
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-stone-300 bg-white text-stone-700 transition-colors hover:border-amber-400 lg:hidden dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+            >
+              {mobileMenuOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
+            </button>
           </div>
         </div>
+
+        {/* Mobile Navigation Drawer */}
+        {mobileMenuOpen && (
+          <div className="border-t border-stone-200/80 bg-[#fffdf9] px-4 py-3 shadow-lg lg:hidden dark:border-slate-800 dark:bg-slate-900">
+            <div className="flex flex-col gap-1 text-sm font-semibold text-stone-800 dark:text-slate-200">
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  openTimelineSection();
+                }}
+                className="flex items-center gap-2 rounded-xl px-3 py-2.5 text-right hover:bg-amber-50 dark:hover:bg-slate-800"
+              >
+                <Clock className="h-4 w-4 text-amber-700 dark:text-amber-400" />
+                الخط الزمني لتاريخ مصر
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  openDepartmentsSection();
+                }}
+                className="flex items-center gap-2 rounded-xl px-3 py-2.5 text-right hover:bg-amber-50 dark:hover:bg-slate-800"
+              >
+                <Library className="h-4 w-4 text-amber-700 dark:text-amber-400" />
+                الأقسام العلمية الثمانية
+              </button>
+              <a
+                href="#catalog-section"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center gap-2 rounded-xl px-3 py-2.5 hover:bg-amber-50 dark:hover:bg-slate-800"
+              >
+                <BookOpen className="h-4 w-4 text-amber-700 dark:text-amber-400" />
+                الفهرس ({books.length})
+              </a>
+              <a
+                href="#paths-section"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center gap-2 rounded-xl px-3 py-2.5 hover:bg-amber-50 dark:hover:bg-slate-800"
+              >
+                <Compass className="h-4 w-4 text-amber-700 dark:text-amber-400" />
+                مسارات القراءة
+              </a>
+              <Link
+                href="/shelf"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center justify-between rounded-xl px-3 py-2.5 hover:bg-amber-50 dark:hover:bg-slate-800"
+              >
+                <span className="flex items-center gap-2">
+                  <Bookmark className="h-4 w-4 text-amber-700 dark:text-amber-400" />
+                  رفّي الخاص
+                </span>
+                {hydrated && savedIds.length > 0 && (
+                  <span className="rounded-full bg-amber-100 px-2 py-0.5 text-xs font-bold text-amber-900 dark:bg-amber-950/60 dark:text-amber-300">
+                    {savedIds.length}
+                  </span>
+                )}
+              </Link>
+              <div className="my-1 border-t border-stone-200/80 dark:border-slate-800" />
+              <Link
+                href="/auth"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center gap-2 rounded-xl px-3 py-2.5 hover:bg-amber-50 dark:hover:bg-slate-800"
+              >
+                <User className="h-4 w-4 text-amber-700 dark:text-amber-400" />
+                {session ? `حسابي (${session.displayName || session.email.split('@')[0]})` : 'حسابي / تسجيل الدخول'}
+              </Link>
+              {session?.role === 'admin' && (
+                <Link
+                  href="/admin"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="flex items-center gap-2 rounded-xl px-3 py-2.5 text-amber-900 hover:bg-amber-50 dark:text-amber-300 dark:hover:bg-slate-800"
+                >
+                  <ShieldCheck className="h-4 w-4" />
+                  لوحة الإدارة
+                </Link>
+              )}
+              <Link
+                href="/about"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center gap-2 rounded-xl px-3 py-2.5 hover:bg-amber-50 dark:hover:bg-slate-800"
+              >
+                <Info className="h-4 w-4 text-stone-500 dark:text-slate-400" />
+                عن المنصة
+              </Link>
+              <Link
+                href="/dmca"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center gap-2 rounded-xl px-3 py-2.5 text-emerald-900 hover:bg-emerald-50 dark:text-emerald-300 dark:hover:bg-slate-800"
+              >
+                <Scale className="h-4 w-4" />
+                سياسة الحقوق وDMCA
+              </Link>
+            </div>
+          </div>
+        )}
       </nav>
 
       {/* Compact Hero Section */}
@@ -992,36 +1119,77 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
 
       {/* Footer */}
       <footer className="mt-12 border-t border-stone-200/90 bg-[#efe9dc]/60 py-8 dark:border-slate-800 dark:bg-slate-950/60">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 text-center sm:flex-row sm:px-6 sm:text-right">
-          <div>
-            <div className="font-serif-ar text-lg font-bold text-[#13233a] dark:text-amber-300">
-              خزانة مصر — المكتبة الرقمية المتخصصة في التاريخ والآثار المصرية
+        <div className="mx-auto max-w-7xl px-4 sm:px-6">
+          <div className="flex flex-col items-center justify-between gap-4 text-center sm:flex-row sm:text-right">
+            <div>
+              <div className="font-serif-ar text-lg font-bold text-[#13233a] dark:text-amber-300">
+                خزانة مصر — المكتبة الرقمية المتخصصة في التاريخ والآثار المصرية
+              </div>
+              <p className="mt-1 text-xs text-stone-600 dark:text-slate-400">
+                {downloadableBooks.length} كتاباً متاحاً للقراءة والتحميل الكامل (ملكية عامة ووصول
+                مفتوح) + {catalogOnlyBooks.length} بطاقة فهرسة وتوثيق أكاديمي للكتب الحديثة والرسائل.
+              </p>
             </div>
-            <p className="mt-1 text-xs text-stone-600 dark:text-slate-400">
-              {downloadableBooks.length} كتاباً متاحاً للقراءة والتحميل الكامل (ملكية عامة ووصول
-              مفتوح) + {catalogOnlyBooks.length} بطاقة فهرسة وتوثيق أكاديمي للكتب الحديثة والرسائل.
-            </p>
+            <div className="flex flex-wrap items-center justify-center gap-2">
+              <Link
+                href="/about"
+                className="inline-flex items-center gap-1.5 rounded-xl border border-stone-300 bg-white px-4 py-2 text-xs font-bold text-stone-800 hover:border-amber-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+              >
+                <Info className="h-4 w-4 text-amber-700 dark:text-amber-400" />
+                عن خزانة مصر
+              </Link>
+              <Link
+                href="/dmca"
+                className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-300 bg-emerald-50 px-4 py-2 text-xs font-bold text-emerald-900 hover:bg-emerald-100 dark:border-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-300"
+              >
+                <Scale className="h-4 w-4" />
+                سياسة الحقوق وطلبات الإزالة (DMCA)
+              </Link>
+            </div>
           </div>
-          <div className="flex flex-wrap items-center justify-center gap-2">
-            <button
-              type="button"
-              onClick={() => setAboutOpen(true)}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-stone-300 bg-white px-4 py-2 text-xs font-bold text-stone-800 hover:border-amber-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
-            >
-              <Info className="h-4 w-4 text-amber-700 dark:text-amber-400" />
-              عن خزانة مصر
-            </button>
-            <button
-              type="button"
-              onClick={() => setDmcaOpen(true)}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-300 bg-emerald-50 px-4 py-2 text-xs font-bold text-emerald-900 hover:bg-emerald-100 dark:border-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-300"
-            >
-              <Scale className="h-4 w-4" />
-              سياسة الحقوق وطلبات الإزالة (DMCA)
-            </button>
+
+          <div className="mt-5 flex flex-col items-center justify-between gap-3 border-t border-stone-300/70 pt-4 text-xs text-stone-600 sm:flex-row dark:border-slate-800 dark:text-slate-400">
+            <p className="text-center sm:text-right">
+              مبادرة من إعداد وتطوير{' '}
+              <strong className="text-stone-800 dark:text-slate-200">
+                أحمد محمود عبد الشافي
+              </strong>{' '}
+              — ضمن مشروع{' '}
+              <a
+                href="https://www.youtube.com/@ancientegypttales"
+                target="_blank"
+                rel="noreferrer"
+                className="font-bold text-amber-800 hover:underline dark:text-amber-400"
+              >
+                حكايات مصر القديمة
+              </a>
+            </p>
+            <div className="flex items-center gap-3">
+              <a
+                href="https://www.youtube.com/@ancientegypttales"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 font-semibold text-stone-700 transition-colors hover:text-red-600 dark:text-slate-300 dark:hover:text-red-400"
+              >
+                <Youtube className="h-4 w-4 text-red-600 dark:text-red-400" />
+                حكايات مصر القديمة
+              </a>
+              <span aria-hidden="true" className="text-stone-300 dark:text-slate-700">
+                |
+              </span>
+              <a
+                href="mailto:khizanatmisr.rights@gmail.com"
+                className="inline-flex items-center gap-1.5 font-semibold text-stone-700 transition-colors hover:text-amber-800 dark:text-slate-300 dark:hover:text-amber-400"
+              >
+                <Mail className="h-3.5 w-3.5 text-amber-700 dark:text-amber-400" />
+                <span dir="ltr">khizanatmisr.rights@gmail.com</span>
+              </a>
+            </div>
           </div>
         </div>
       </footer>
+
+      <ShelfToast toast={toast} onDismiss={() => setToast(null)} />
 
       {/* Modals */}
       <BookDetailModal

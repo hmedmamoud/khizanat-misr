@@ -205,7 +205,13 @@ export default function BookDetailModal({
                 <div className="rounded-xl border border-stone-200/80 bg-stone-50 p-2.5 dark:border-slate-800 dark:bg-slate-800/60">
                   <HardDrive className="mx-auto mb-1 h-4 w-4 text-amber-700 dark:text-amber-400" />
                   <div className="font-bold text-stone-900 dark:text-white">
-                    {canRead ? `${book.sizeMB} MB` : 'فهرس'}
+                    {canRead ? (
+                      <span dir="ltr" className="inline-block">
+                        {book.sizeMB} MB
+                      </span>
+                    ) : (
+                      'فهرس'
+                    )}
                   </div>
                   <div className="text-[11px] text-stone-500 dark:text-slate-400">
                     {canRead ? 'حجم التحميل' : 'بطاقة مرجعية'}
@@ -291,7 +297,7 @@ export default function BookDetailModal({
                     </button>
                     {book.downloadUrl && (
                       <a
-                        href={book.downloadUrl}
+                        href={`/api/download/${encodeURIComponent(book.id)}`}
                         onClick={() => {
                           setDownloading(true);
                           setTimeout(() => setDownloading(false), 3000);
@@ -301,9 +307,17 @@ export default function BookDetailModal({
                         <Download
                           className={`h-4 w-4 ${downloading ? 'animate-bounce text-amber-600' : ''}`}
                         />
-                        {downloading
-                          ? 'جارٍ بدء التحميل المباشر...'
-                          : `تحميل مباشر PDF (${book.sizeMB} MB)`}
+                        {downloading ? (
+                          'جارٍ بدء التحميل المباشر...'
+                        ) : (
+                          <span>
+                            تحميل مباشر PDF (
+                            <span dir="ltr" className="inline-block">
+                              {book.sizeMB} MB
+                            </span>
+                            )
+                          </span>
+                        )}
                       </a>
                     )}
                   </div>

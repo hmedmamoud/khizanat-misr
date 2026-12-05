@@ -23,6 +23,7 @@ import {
   type ClientSessionState,
 } from '@/lib/shelves';
 import PdfReaderModal from '@/components/PdfReaderModal';
+import ShelfToast, { type ToastMessage } from '@/components/ShelfToast';
 import type { Book } from '@/types/catalog';
 
 interface BookPageActionsProps {
@@ -37,6 +38,7 @@ export default function BookPageActions({ book }: BookPageActionsProps) {
   const [readerOpen, setReaderOpen] = useState(false);
   const [isSaved, setIsSaved] = useState(false);
   const [session, setSession] = useState<ClientSessionState | null>(null);
+  const [toast, setToast] = useState<ToastMessage | null>(null);
 
   const rights = RIGHTS_META[book.rights] ?? RIGHTS_META.catalog_only;
   const canRead = canBookExposePdf(book) && Boolean(book.readUrl);
@@ -76,6 +78,16 @@ export default function BookPageActions({ book }: BookPageActionsProps) {
       : current.filter((id) => id !== book.id);
     writeLocalShelf(next);
     setIsSaved(shouldSave);
+
+    const toastId = Date.now();
+    setToast({
+      id: toastId,
+      action: shouldSave ? 'added' : 'removed',
+      text: shouldSave ? 'تمت الإضافة إلى رفّي الخاص' : 'تمت الإزالة من رفّي الخاص',
+    });
+    setTimeout(() => {
+      setToast((prev) => (prev?.id === toastId ? null : prev));
+    }, 4000);
 
     if (session) {
       void persistCloudShelfToggle(session.userId, book.id, shouldSave).catch(() => {
@@ -120,7 +132,7 @@ export default function BookPageActions({ book }: BookPageActionsProps) {
             </button>
             {book.downloadUrl && (
               <a
-                href={book.downloadUrl}
+                href={`/api/download/${encodeURIComponent(book.id)}`}
                 onClick={() => {
                   setDownloading(true);
                   setTimeout(() => setDownloading(false), 3000);
@@ -130,9 +142,17 @@ export default function BookPageActions({ book }: BookPageActionsProps) {
                 <Download
                   className={`h-4 w-4 ${downloading ? 'animate-bounce text-amber-600' : ''}`}
                 />
-                {downloading
-                  ? 'جارٍ بدء التحميل المباشر...'
-                  : `تحميل مباشر PDF (${book.sizeMB} MB)`}
+                {downloading ? (
+                  'جارٍ بدء التحميل المباشر...'
+                ) : (
+                  <span>
+                    تحميل مباشر PDF (
+                    <span dir="ltr" className="inline-block">
+                      {book.sizeMB} MB
+                    </span>
+                    )
+                  </span>
+                )}
               </a>
             )}
           </div>
@@ -256,6 +276,7 @@ export default function BookPageActions({ book }: BookPageActionsProps) {
       </div>
 
       <PdfReaderModal book={readerOpen ? book : null} onClose={() => setReaderOpen(false)} />
+      <ShelfToast toast={toast} onDismiss={() => setToast(null)} />
     </>
   );
 }
