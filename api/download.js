@@ -2,7 +2,11 @@ export const config = {
   runtime: 'edge',
 };
 
-const ARCHIVE_BASE = 'https://archive.org/download/khizanat-misr-egyptology-v1';
+const DIRECT_NODES = [
+  'https://ia601000.us.archive.org/22/items/khizanat-misr-egyptology-v1',
+  'https://ia801000.us.archive.org/22/items/khizanat-misr-egyptology-v1',
+  'https://archive.org/download/khizanat-misr-egyptology-v1',
+];
 
 // Strict allowlist of the 41 legally verified public-domain / open-access books
 const ALLOWED_BOOKS = {
@@ -60,14 +64,39 @@ export default async function handler(request) {
     });
   }
 
-  const targetUrl = `${ARCHIVE_BASE}/${encodeURIComponent(id)}.pdf`;
-  const upstream = await fetch(targetUrl, {
-    redirect: 'follow',
-    headers: { 'User-Agent': 'KhizanatMisr/1.0' },
-  });
+  const filePart = `${encodeURIComponent(id)}.pdf`;
+  let upstream = null;
+  let lastStatus = 0;
 
-  if (!upstream.ok || !upstream.body) {
-    return new Response('Upstream storage temporarily unavailable.', { status: 502 });
+  for (const base of DIRECT_NODES) {
+    try {
+      const res = await fetch(`${base}/${filePart}`, {
+        redirect: 'follow',
+        headers: {
+          'User-Agent':
+            'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
+          Accept: 'application/pdf,*/*;q=0.8',
+        },
+      });
+      lastStatus = res.status;
+      if (res.ok && res.body) {
+        upstream = res;
+        break;
+      }
+    } catch {
+      // try next node
+    }
+  }
+
+  if (!upstream) {
+    // Graceful fallback: direct redirect to fastest storage node (never show a 502 error!)
+    return new Response(null, {
+      status: 302,
+      headers: {
+        Location: `${DIRECT_NODES[0]}/${filePart}`,
+        'X-Download-Mode': `redirect-fallback-${lastStatus}`,
+      },
+    });
   }
 
   const niceName = ALLOWED_BOOKS[id];
@@ -79,6 +108,8 @@ export default async function handler(request) {
     `attachment; filename="${id}.pdf"; filename*=UTF-8''${encodedName}`
   );
   headers.set('Cache-Control', 'public, max-age=86400');
+  headers.set('Accept-Ranges', 'bytes');
+  headers.set('X-Download-Mode', 'edge-stream');
 
   const contentLength = upstream.headers.get('content-length');
   if (contentLength) {
