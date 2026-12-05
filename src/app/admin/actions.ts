@@ -3,6 +3,7 @@
 import { revalidatePath } from 'next/cache';
 import { checkAdminAccess } from '@/lib/adminAuth';
 import { canBookExposePdf, sanitizeAuthorizedUrl } from '@/lib/rights';
+import { sanitizeExternalUrl } from '@/lib/externalSources';
 import type { BookLanguage, BookRights, BookType } from '@/types/catalog';
 
 export interface SaveBookActionState {
@@ -74,6 +75,8 @@ export async function saveBookAction(
 
   const rawReadUrl = String(formData.get('read_url') ?? '').trim();
   const rawDownloadUrl = String(formData.get('download_url') ?? '').trim();
+  const rawExternalUrl = String(formData.get('external_url') ?? '').trim();
+  const rawExternalSourceLabel = String(formData.get('external_source_label') ?? '').trim();
 
   // Basic field validation
   if (!id || !/^[a-z0-9-]+$/i.test(id)) {
@@ -127,6 +130,14 @@ export async function saveBookAction(
 
   const readUrl = sanitizeAuthorizedUrl(rawReadUrl, isAuthorizedForPdf);
   const downloadUrl = sanitizeAuthorizedUrl(rawDownloadUrl, isAuthorizedForPdf);
+  const externalUrl = sanitizeExternalUrl(rawExternalUrl);
+
+  if (rawExternalUrl !== '' && !externalUrl) {
+    return {
+      status: 'error',
+      message: 'الرابط الخارجي الرسمي غير صالح (يجب أن يبدأ بـ https:// أو http://).',
+    };
+  }
 
   if (isAuthorizedForPdf && rawReadUrl !== '' && !readUrl) {
     return {
@@ -166,6 +177,12 @@ export async function saveBookAction(
     needs_rights_review: needsRightsReview,
     read_url: readUrl,
     download_url: downloadUrl,
+    ...(rawExternalUrl !== '' || rawExternalSourceLabel !== ''
+      ? {
+          external_url: externalUrl,
+          external_source_label: rawExternalSourceLabel || null,
+        }
+      : {}),
   };
 
   if (mode === 'create') {

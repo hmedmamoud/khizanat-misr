@@ -54,6 +54,8 @@ export interface Book {
   needsRightsReview: boolean;
   readUrl: string | null;
   downloadUrl: string | null;
+  externalUrl: string | null;
+  externalSourceLabel: string | null;
   searchNormalized: string;
 }
 
@@ -118,6 +120,8 @@ export interface DbBookRow {
   needs_rights_review: boolean;
   read_url: string | null;
   download_url: string | null;
+  external_url?: string | null;
+  external_source_label?: string | null;
   search_normalized: string;
 }
 

@@ -5,6 +5,7 @@ import {
   normalizeSearchText,
 } from '@/lib/arabicSearch';
 import { canBookExposePdf } from '@/lib/rights';
+import { getSmartLegalSources, sanitizeExternalUrl } from '@/lib/externalSources';
 import { mapDbBookRow } from '@/lib/catalog';
 import type { DbBookRow } from '@/types/catalog';
 
@@ -172,5 +173,51 @@ describe('Copyright & PDF authorization guardrails', () => {
     );
     expect(jsUrl.readUrl).toBeNull();
     expect(jsUrl.downloadUrl).toBeNull();
+  });
+});
+
+describe('External legal source links', () => {
+  it('validates external_url strictly to http(s) schemes', () => {
+    expect(sanitizeExternalUrl('https://www.hindawi.org/books/123/')).toBe(
+      'https://www.hindawi.org/books/123/'
+    );
+    expect(sanitizeExternalUrl('javascript:alert(1)')).toBeNull();
+    expect(sanitizeExternalUrl('ftp://example.com/file.pdf')).toBeNull();
+    expect(sanitizeExternalUrl('   ')).toBeNull();
+  });
+
+  it('builds tailored legal links for theses, Arabic books, and foreign books with official URL priority', () => {
+    const thesis = mapDbBookRow(
+      makeDbBookRow({
+        id: 'cat-004',
+        type: 'thesis',
+        rights: 'thesis_catalog',
+        rights_verified: false,
+        needs_rights_review: true,
+        external_url: 'https://eulc.edu.eg/thesis/123',
+        external_source_label: 'مستودع جامعة المنوفية',
+      })
+    );
+    const thesisLinks = getSmartLegalSources(thesis);
+    expect(thesisLinks[0].id).toBe('official');
+    expect(thesisLinks[0].primary).toBe(true);
+    expect(thesisLinks[0].label).toBe('مستودع جامعة المنوفية');
+    expect(thesisLinks.some((l) => l.id === 'eulc')).toBe(true);
+    expect(thesisLinks.some((l) => l.id === 'scholar')).toBe(true);
+
+    const foreignBook = mapDbBookRow(
+      makeDbBookRow({
+        id: 'cat-098',
+        language: 'en',
+        type: 'book',
+        rights: 'catalog_only',
+        rights_verified: false,
+        needs_rights_review: false,
+      })
+    );
+    const foreignLinks = getSmartLegalSources(foreignBook);
+    expect(foreignLinks.some((l) => l.id === 'google-books')).toBe(true);
+    expect(foreignLinks.some((l) => l.id === 'worldcat')).toBe(true);
+    expect(foreignLinks.some((l) => l.id === 'amazon')).toBe(true);
   });
 });

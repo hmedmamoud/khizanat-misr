@@ -13,6 +13,7 @@ import {
   Share2,
 } from 'lucide-react';
 import { RIGHTS_META, canBookExposePdf } from '@/lib/rights';
+import { getSmartLegalSources } from '@/lib/externalSources';
 import { generateCitations, type BookCitations } from '@/lib/arabicSearch';
 import {
   getClientSession,
@@ -161,18 +162,26 @@ export default function BookPageActions({ book }: BookPageActionsProps) {
             <p className="text-xs leading-relaxed text-amber-950 dark:text-amber-200">
               <strong>حفظاً لحقوق الملكية الفكرية:</strong> {rights.description}
             </p>
-            <div className="mt-3 flex flex-wrap items-center gap-3">
-              <a
-                href={`https://www.google.com/search?q=${encodeURIComponent(
-                  `كتاب ${book.title} ${book.author}`
-                )}`}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-xl bg-[#13233a] px-4 py-2.5 text-xs font-bold text-amber-50 transition-colors hover:bg-[#1d3454] dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400"
-              >
-                <ExternalLink className="h-3.5 w-3.5" />
-                البحث عن النسخة الورقية / الناشر الرسمي
-              </a>
+            <p className="mt-2.5 text-[11px] font-bold text-stone-700 dark:text-slate-300">
+              مصادر رسمية للوصول إلى هذا المرجع أو شرائه:
+            </p>
+            <div className="mt-2 flex flex-wrap items-center gap-2">
+              {getSmartLegalSources(book).map((source) => (
+                <a
+                  key={source.id}
+                  href={source.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={
+                    source.primary
+                      ? 'inline-flex items-center gap-1.5 rounded-xl bg-[#13233a] px-3.5 py-2 text-xs font-bold text-amber-50 transition-colors hover:bg-[#1d3454] dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400'
+                      : 'inline-flex items-center gap-1.5 rounded-xl border border-stone-300 bg-white px-3 py-2 text-xs font-semibold text-stone-800 transition-colors hover:border-amber-500 hover:bg-amber-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-amber-500'
+                  }
+                >
+                  <ExternalLink className="h-3.5 w-3.5 shrink-0" />
+                  {source.label}
+                </a>
+              ))}
               <Link
                 href="/dmca"
                 className="text-xs font-bold text-amber-900 underline hover:text-amber-700 dark:text-amber-300"

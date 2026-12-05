@@ -793,6 +793,33 @@ export default function AdminDashboardClient({
                     className="w-full rounded-xl border border-stone-300 bg-white px-3 py-2 text-xs text-stone-900 disabled:bg-stone-100 disabled:text-stone-400 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:disabled:bg-slate-800"
                   />
                 </div>
+
+                <div>
+                  <label className="mb-1 block text-xs font-bold text-stone-700 dark:text-slate-300">
+                    رابط المصدر الرسمي للشراء / المستودع (`external_url`)
+                  </label>
+                  <input
+                    name="external_url"
+                    type="url"
+                    dir="ltr"
+                    defaultValue={editingBook?.externalUrl ?? ''}
+                    placeholder="https://www.hindawi.org/... أو موقع الناشر الرسمي"
+                    className="w-full rounded-xl border border-stone-300 bg-white px-3 py-2 text-xs text-stone-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+                  />
+                </div>
+
+                <div>
+                  <label className="mb-1 block text-xs font-bold text-stone-700 dark:text-slate-300">
+                    اسم المصدر الرسمي (`external_source_label`)
+                  </label>
+                  <input
+                    name="external_source_label"
+                    type="text"
+                    defaultValue={editingBook?.externalSourceLabel ?? ''}
+                    placeholder="مثال: شراء من دار الشروق / اقرأ على هنداوي"
+                    className="w-full rounded-xl border border-stone-300 bg-white px-3 py-2 text-xs text-stone-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+                  />
+                </div>
               </div>
             </div>
 
