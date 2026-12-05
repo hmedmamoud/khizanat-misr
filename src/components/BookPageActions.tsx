@@ -1,0 +1,238 @@
+'use client';
+
+import React, { useState, useEffect } from 'react';
+import Link from 'next/link';
+import {
+  BookOpen,
+  Download,
+  Bookmark,
+  Copy,
+  Check,
+  Quote,
+  ExternalLink,
+  Share2,
+} from 'lucide-react';
+import { RIGHTS_META, canBookExposePdf } from '@/lib/rights';
+import { generateCitations, type BookCitations } from '@/lib/arabicSearch';
+import PdfReaderModal from '@/components/PdfReaderModal';
+import type { Book } from '@/types/catalog';
+
+interface BookPageActionsProps {
+  book: Book;
+}
+
+export default function BookPageActions({ book }: BookPageActionsProps) {
+  const [citeStyle, setCiteStyle] = useState<keyof BookCitations>('arabic');
+  const [copied, setCopied] = useState(false);
+  const [linkCopied, setLinkCopied] = useState(false);
+  const [downloading, setDownloading] = useState(false);
+  const [readerOpen, setReaderOpen] = useState(false);
+  const [isSaved, setIsSaved] = useState(false);
+
+  const rights = RIGHTS_META[book.rights] ?? RIGHTS_META.catalog_only;
+  const canRead = canBookExposePdf(book) && Boolean(book.readUrl);
+  const citations = generateCitations(book);
+
+  useEffect(() => {
+    try {
+      const raw = localStorage.getItem('khizanat_shelf_v3');
+      if (raw) {
+        const parsed: unknown = JSON.parse(raw);
+        if (Array.isArray(parsed)) {
+          setIsSaved(parsed.includes(book.id));
+        }
+      }
+    } catch {
+      // ignore
+    }
+  }, [book.id]);
+
+  const toggleSave = () => {
+    try {
+      const raw = localStorage.getItem('khizanat_shelf_v3');
+      const current: string[] = raw ? JSON.parse(raw) : [];
+      const next = current.includes(book.id)
+        ? current.filter((id) => id !== book.id)
+        : [...current, book.id];
+      localStorage.setItem('khizanat_shelf_v3', JSON.stringify(next));
+      setIsSaved(next.includes(book.id));
+    } catch {
+      setIsSaved((v) => !v);
+    }
+  };
+
+  const handleCopyCitation = async () => {
+    try {
+      await navigator.clipboard.writeText(citations[citeStyle]);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      // ignore
+    }
+  };
+
+  const handleShareLink = async () => {
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      setLinkCopied(true);
+      setTimeout(() => setLinkCopied(false), 2200);
+    } catch {
+      // ignore
+    }
+  };
+
+  return (
+    <>
+      {/* Primary Actions */}
+      <div className="mt-6">
+        {canRead && book.readUrl ? (
+          <div className="flex flex-wrap gap-3">
+            <button
+              type="button"
+              onClick={() => setReaderOpen(true)}
+              className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#13233a] px-6 py-3 text-sm font-bold text-amber-50 shadow-md transition-all hover:bg-[#1d3454] sm:flex-none dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400"
+            >
+              <BookOpen className="h-4 w-4" />
+              قراءة الكتاب الآن (القارئ المدمج)
+            </button>
+            {book.downloadUrl && (
+              <a
+                href={book.downloadUrl}
+                onClick={() => {
+                  setDownloading(true);
+                  setTimeout(() => setDownloading(false), 3000);
+                }}
+                className="inline-flex items-center justify-center gap-2 rounded-xl border border-stone-300 bg-white px-5 py-3 text-sm font-bold text-stone-800 transition-colors hover:border-amber-500 hover:bg-amber-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
+              >
+                <Download
+                  className={`h-4 w-4 ${downloading ? 'animate-bounce text-amber-600' : ''}`}
+                />
+                {downloading
+                  ? 'جارٍ بدء التحميل المباشر...'
+                  : `تحميل مباشر PDF (${book.sizeMB} MB)`}
+              </a>
+            )}
+          </div>
+        ) : (
+          <div className="rounded-2xl border border-amber-300/80 bg-amber-50/70 p-4 dark:border-amber-800/70 dark:bg-amber-950/30">
+            <p className="text-xs leading-relaxed text-amber-950 dark:text-amber-200">
+              <strong>حفظاً لحقوق الملكية الفكرية:</strong> {rights.description}
+            </p>
+            <div className="mt-3 flex flex-wrap items-center gap-3">
+              <a
+                href={`https://www.google.com/search?q=${encodeURIComponent(
+                  `كتاب ${book.title} ${book.author}`
+                )}`}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-xl bg-[#13233a] px-4 py-2.5 text-xs font-bold text-amber-50 transition-colors hover:bg-[#1d3454] dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400"
+              >
+                <ExternalLink className="h-3.5 w-3.5" />
+                البحث عن النسخة الورقية / الناشر الرسمي
+              </a>
+              <Link
+                href="/dmca"
+                className="text-xs font-bold text-amber-900 underline hover:text-amber-700 dark:text-amber-300"
+              >
+                سياسة الحقوق وDMCA
+              </Link>
+            </div>
+          </div>
+        )}
+
+        {/* Secondary Share & Save Actions */}
+        <div className="mt-3 flex flex-wrap gap-2">
+          <button
+            type="button"
+            onClick={handleShareLink}
+            className="inline-flex items-center gap-1.5 rounded-xl border border-stone-200 bg-white px-3.5 py-2 text-xs font-semibold text-stone-700 transition-colors hover:border-amber-400 hover:text-amber-800 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+          >
+            {linkCopied ? (
+              <>
+                <Check className="h-3.5 w-3.5 text-emerald-600" />
+                تم نسخ رابط الصفحة
+              </>
+            ) : (
+              <>
+                <Share2 className="h-3.5 w-3.5" />
+                نسخ رابط الصفحة
+              </>
+            )}
+          </button>
+
+          <button
+            type="button"
+            onClick={toggleSave}
+            className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-semibold transition-colors ${
+              isSaved
+                ? 'border-amber-500 bg-amber-500 text-white'
+                : 'border-stone-200 bg-white text-stone-700 hover:border-amber-400 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200'
+            }`}
+          >
+            <Bookmark className={`h-3.5 w-3.5 ${isSaved ? 'fill-current' : ''}`} />
+            {isSaved ? 'محفوظ في رفي' : 'حفظ في رفي الخاص'}
+          </button>
+        </div>
+      </div>
+
+      {/* Academic Citation Generator */}
+      <div className="mt-6 rounded-2xl border border-stone-200 bg-stone-50/90 p-4 dark:border-slate-800 dark:bg-slate-950/60">
+        <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-1.5 text-xs font-bold text-stone-800 dark:text-slate-200">
+            <Quote className="h-4 w-4 text-amber-700 dark:text-amber-400" />
+            توثيق المرجع الأكاديمي الجاهز
+          </div>
+          <div className="flex gap-1">
+            {(
+              [
+                { id: 'arabic', label: 'توثيق عربي' },
+                { id: 'apa', label: 'APA' },
+                { id: 'chicago', label: 'Chicago' },
+              ] as const
+            ).map((s) => (
+              <button
+                key={s.id}
+                type="button"
+                onClick={() => setCiteStyle(s.id)}
+                className={`rounded-lg px-2.5 py-1 text-[11px] font-semibold transition-colors ${
+                  citeStyle === s.id
+                    ? 'bg-amber-700 text-white dark:bg-amber-500 dark:text-slate-950'
+                    : 'bg-white text-stone-600 hover:bg-stone-200/70 dark:bg-slate-800 dark:text-slate-300'
+                }`}
+              >
+                {s.label}
+              </button>
+            ))}
+          </div>
+        </div>
+        <div className="flex items-start justify-between gap-3 rounded-xl border border-stone-200/80 bg-white p-3 text-xs leading-relaxed text-stone-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
+          <p
+            dir={book.language !== 'ar' && citeStyle !== 'arabic' ? 'ltr' : 'rtl'}
+            className="flex-1"
+          >
+            {citations[citeStyle]}
+          </p>
+          <button
+            type="button"
+            onClick={handleCopyCitation}
+            className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-stone-200 px-2.5 py-1.5 text-[11px] font-semibold text-stone-700 transition-colors hover:border-amber-400 hover:text-amber-800 dark:border-slate-700 dark:text-slate-200"
+          >
+            {copied ? (
+              <>
+                <Check className="h-3.5 w-3.5 text-emerald-600" />
+                تم النسخ
+              </>
+            ) : (
+              <>
+                <Copy className="h-3.5 w-3.5" />
+                نسخ
+              </>
+            )}
+          </button>
+        </div>
+      </div>
+
+      <PdfReaderModal book={readerOpen ? book : null} onClose={() => setReaderOpen(false)} />
+    </>
+  );
+}

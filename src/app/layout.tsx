@@ -16,7 +16,10 @@ const amiri = Amiri({
   display: 'swap',
 });
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://khizanat-misr.vercel.app';
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
     default: 'خزانة مصر | المكتبة الرقمية والفهرس المتخصص في التاريخ والآثار المصرية',
     template: '%s | خزانة مصر',

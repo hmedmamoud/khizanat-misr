@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
+import Link from 'next/link';
 import {
   X,
   BookOpen,
@@ -125,6 +126,14 @@ export default function BookDetailModal({
           </div>
 
           <div className="flex items-center gap-2">
+            <Link
+              href={`/books/${book.id}`}
+              className="hidden items-center gap-1.5 rounded-xl border border-stone-200 bg-white px-3 py-1.5 text-xs font-semibold text-stone-700 transition-colors hover:border-amber-400 hover:text-amber-800 sm:inline-flex dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+            >
+              <ExternalLink className="h-3.5 w-3.5" />
+              الصفحة الكاملة
+            </Link>
+
             <button
               type="button"
               onClick={handleShareLink}
