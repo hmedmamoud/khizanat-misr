@@ -1,9 +1,16 @@
 node_modules/
 dist/
+.next/
+out/
+.vercel/
+coverage/
+tsconfig.tsbuildinfo
+supabase/.temp/
 audit/
 public_pdfs/
 server/book-paths.json
 .env
 .env.local
+.env.*.local
 *.log
 .DS_Store
