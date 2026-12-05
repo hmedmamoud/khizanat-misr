@@ -25,26 +25,15 @@
   "include": [
     "next-env.d.ts",
     "next.config.ts",
-    "src/app/**/*.ts",
-    "src/app/**/*.tsx",
-    "src/lib/**/*.ts",
-    "src/lib/**/*.tsx",
-    "src/types/**/*.ts",
-    "src/components/**/*.ts",
-    "src/components/**/*.tsx",
+    "src/**/*.ts",
+    "src/**/*.tsx",
     ".next/types/**/*.ts"
   ],
   "exclude": [
     "node_modules",
     ".next",
     "dist",
-    "server",
     "scripts",
-    "vite.config.js",
-    "src/App.jsx",
-    "src/main.jsx",
-    "src/components/*.jsx",
-    "src/data/*.js",
-    "src/utils/*.js"
+    "src/data"
   ]
 }
