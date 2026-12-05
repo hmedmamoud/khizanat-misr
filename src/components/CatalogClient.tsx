@@ -13,6 +13,7 @@ import {
   Library,
   Clock,
   BookOpen,
+  ChevronDown,
   ChevronLeft,
   RotateCcw,
   ShieldCheck,
@@ -104,6 +105,8 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
   const [sortBy, setSortBy] = useState<'featured' | 'oldest' | 'newest' | 'pages'>('featured');
   const [shelfOnly, setShelfOnly] = useState(false);
   const [activePathId, setActivePathId] = useState<string | null>(null);
+  const [timelineOpen, setTimelineOpen] = useState(false);
+  const [departmentsOpen, setDepartmentsOpen] = useState(false);
 
   const [activeBook, setActiveBook] = useState<Book | null>(null);
   const [readerBook, setReaderBook] = useState<Book | null>(null);
@@ -314,6 +317,31 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
     document.getElementById('catalog-section')?.scrollIntoView({ behavior: 'smooth' });
   };
 
+  const openTimelineSection = () => {
+    setTimelineOpen(true);
+    requestAnimationFrame(() => {
+      document.getElementById('timeline-section')?.scrollIntoView({ behavior: 'smooth' });
+    });
+  };
+
+  const openDepartmentsSection = () => {
+    setDepartmentsOpen(true);
+    requestAnimationFrame(() => {
+      document.getElementById('departments-section')?.scrollIntoView({ behavior: 'smooth' });
+    });
+  };
+
+  const selectedEraName = useMemo(() => {
+    if (selectedEra === 'all') return null;
+    return eras.find((e) => e.id === selectedEra)?.name ?? null;
+  }, [selectedEra, eras]);
+
+  const selectedDeptName = useMemo(() => {
+    if (selectedDept === 'all') return null;
+    const dept = departmentsById.get(selectedDept);
+    return dept?.shortName ?? dept?.name ?? null;
+  }, [selectedDept, departmentsById]);
+
   return (
     <div className="min-h-screen overflow-x-hidden bg-[#f7f3ea] text-stone-900 transition-colors duration-300 dark:bg-[#0c1320] dark:text-stone-100">
       {/* Sticky Navbar */}
@@ -336,18 +364,20 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
           </button>
 
           <div className="hidden items-center gap-5 whitespace-nowrap text-sm font-semibold text-stone-700 lg:flex dark:text-slate-300">
-            <a
-              href="#timeline-section"
+            <button
+              type="button"
+              onClick={openTimelineSection}
               className="transition-colors hover:text-amber-800 dark:hover:text-amber-300"
             >
               الخط الزمني
-            </a>
-            <a
-              href="#departments-section"
+            </button>
+            <button
+              type="button"
+              onClick={openDepartmentsSection}
               className="transition-colors hover:text-amber-800 dark:hover:text-amber-300"
             >
               الأقسام
-            </a>
+            </button>
             <a
               href="#catalog-section"
               className="transition-colors hover:text-amber-800 dark:hover:text-amber-300"
@@ -377,32 +407,6 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
             >
               <Scale className="h-3.5 w-3.5" />
               الحقوق وDMCA
-            </button>
-
-            <button
-              type="button"
-              onClick={() => {
-                setShelfOnly((v) => !v);
-                setActivePathId(null);
-                scrollToCatalog();
-              }}
-              className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-xl border px-3 py-2 text-xs font-bold transition-colors ${
-                shelfOnly
-                  ? 'border-amber-500 bg-amber-500 text-white'
-                  : 'border-stone-300 bg-white text-stone-700 hover:border-amber-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200'
-              }`}
-            >
-              <Bookmark className={`h-3.5 w-3.5 ${shelfOnly ? 'fill-current' : ''}`} />
-              <span>رفي</span>
-              <span
-                className={`rounded-full px-1.5 py-0.5 text-[10px] ${
-                  shelfOnly
-                    ? 'bg-white/25 text-white'
-                    : 'bg-stone-100 text-stone-700 dark:bg-slate-800 dark:text-amber-300'
-                }`}
-              >
-                {savedIds.length}
-              </span>
             </button>
 
             {session?.role === 'admin' && (
@@ -438,27 +442,22 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
         </div>
       </nav>
 
-      {/* Hero Section */}
+      {/* Compact Hero Section */}
       <header className="egypt-pattern relative overflow-hidden border-b border-stone-200/80 dark:border-slate-800">
         <div className="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-l from-amber-700 via-amber-400 to-[#13233a]" />
-        <div className="mx-auto max-w-5xl px-4 py-12 text-center sm:px-6 sm:py-16">
-          <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-emerald-400/60 bg-emerald-50/90 px-4 py-1.5 text-xs font-bold text-emerald-900 shadow-sm backdrop-blur-sm dark:border-emerald-700/60 dark:bg-emerald-950/70 dark:text-emerald-300">
-            <ShieldCheck className="h-3.5 w-3.5" />
-            النواة الافتتاحية الموثّقة — {books.length} مرجعاً في التاريخ والآثار المصرية بنظام هجين آمن 100%
-          </div>
-
-          <h1 className="font-serif-ar text-4xl font-bold leading-tight text-[#13233a] sm:text-5xl md:text-6xl dark:text-amber-50">
+        <div className="mx-auto max-w-5xl px-4 py-6 text-center sm:px-6 sm:py-8">
+          <h1 className="font-serif-ar text-3xl font-bold leading-tight text-[#13233a] sm:text-4xl md:text-5xl dark:text-amber-50">
             خزانة مصر للتاريخ والآثار
           </h1>
 
-          <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-stone-600 sm:text-base dark:text-slate-300">
+          <p className="mx-auto mt-2.5 max-w-2xl text-xs leading-relaxed text-stone-600 sm:text-sm dark:text-slate-300">
             منصة عربية متخصصة تجمع <strong>القراءة والتحميل المجاني</strong> لأمهات كتب الملكية
             العامة والمراجع المفتوحة، إلى جانب <strong>فهرس وتوثيق أكاديمي شامل</strong> لأبرز
             الكتب الحديثة والرسائل العلمية عبر جميع عصور مصر.
           </p>
 
           {/* Smart Search Bar */}
-          <div className="mx-auto mt-8 max-w-2xl">
+          <div className="mx-auto mt-5 max-w-2xl">
             <div className="relative flex items-center">
               <Search className="pointer-events-none absolute right-4 h-5 w-5 text-amber-700 dark:text-amber-400" />
               <input
@@ -469,7 +468,7 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
                   setActivePathId(null);
                 }}
                 placeholder="ابحث بالعنوان، المؤلف، الملك، الموقع الأثري (مثل: سليم حسن، الأقصر، هيروغليفي...)"
-                className="w-full rounded-2xl border-2 border-stone-300/90 bg-white py-4 pr-12 pl-12 text-sm font-medium text-stone-900 shadow-lg shadow-stone-900/5 outline-none transition-all placeholder:text-stone-400 focus:border-amber-600 focus:ring-4 focus:ring-amber-500/15 dark:border-slate-700 dark:bg-slate-900 dark:text-white dark:placeholder:text-slate-500 dark:focus:border-amber-500"
+                className="w-full rounded-2xl border-2 border-stone-300/90 bg-white py-3.5 pr-12 pl-12 text-sm font-medium text-stone-900 shadow-md shadow-stone-900/5 outline-none transition-all placeholder:text-stone-400 focus:border-amber-600 focus:ring-4 focus:ring-amber-500/15 dark:border-slate-700 dark:bg-slate-900 dark:text-white dark:placeholder:text-slate-500 dark:focus:border-amber-500"
               />
               {query && (
                 <button
@@ -484,7 +483,7 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
             </div>
 
             {/* Quick Search Chips */}
-            <div className="mt-3.5 flex flex-wrap items-center justify-center gap-2">
+            <div className="mt-2.5 flex flex-wrap items-center justify-center gap-1.5">
               <span className="text-xs font-semibold text-stone-500 dark:text-slate-400">
                 جرّب البحث:
               </span>
@@ -497,7 +496,7 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
                     setActivePathId(null);
                     scrollToCatalog();
                   }}
-                  className="rounded-full border border-stone-300/80 bg-white/90 px-3 py-1 text-xs font-medium text-stone-700 transition-colors hover:border-amber-500 hover:bg-amber-50 hover:text-amber-900 dark:border-slate-700 dark:bg-slate-900/80 dark:text-slate-300 dark:hover:border-amber-500 dark:hover:text-amber-300"
+                  className="rounded-full border border-stone-300/80 bg-white/90 px-2.5 py-0.5 text-xs font-medium text-stone-700 transition-colors hover:border-amber-500 hover:bg-amber-50 hover:text-amber-900 dark:border-slate-700 dark:bg-slate-900/80 dark:text-slate-300 dark:hover:border-amber-500 dark:hover:text-amber-300"
                 >
                   {chip}
                 </button>
@@ -505,182 +504,249 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
             </div>
           </div>
 
-          {/* Live Stats Strip */}
-          <div className="mx-auto mt-8 grid max-w-3xl grid-cols-2 gap-3 sm:grid-cols-4">
+          {/* Compact Inline Stats Bar */}
+          <div className="mt-4 inline-flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 rounded-2xl border border-stone-200/90 bg-white/85 px-4 py-2 text-xs shadow-sm backdrop-blur-sm dark:border-slate-800 dark:bg-slate-900/75">
             {[
-              { value: String(books.length), label: 'مرجعاً مصنّفاً في الفهرس' },
-              { value: String(downloadableBooks.length), label: 'كتاباً متاحاً للقراءة والتحميل' },
-              { value: String(catalogOnlyBooks.length), label: 'بطاقة فهرسة وتوثيق حديثة' },
-              { value: String(departments.length), label: 'أقسام أثرية وتاريخية' },
-            ].map((stat) => (
-              <div
-                key={stat.label}
-                className="rounded-2xl border border-stone-200/90 bg-white/85 px-4 py-3 backdrop-blur-sm dark:border-slate-800 dark:bg-slate-900/75"
-              >
-                <div className="text-xl font-extrabold text-[#13233a] dark:text-amber-400">
-                  {stat.value}
+              { value: String(books.length), label: 'مرجعاً في الفهرس' },
+              { value: String(downloadableBooks.length), label: 'متاحاً للقراءة والتحميل' },
+              { value: String(catalogOnlyBooks.length), label: 'بطاقة فهرسة وتوثيق' },
+              { value: String(departments.length), label: 'أقسام علمية' },
+            ].map((stat, idx, arr) => (
+              <React.Fragment key={stat.label}>
+                <div className="inline-flex items-center gap-1.5">
+                  <span className="font-extrabold text-[#13233a] dark:text-amber-400">
+                    {stat.value}
+                  </span>
+                  <span className="font-medium text-stone-600 dark:text-slate-400">
+                    {stat.label}
+                  </span>
                 </div>
-                <div className="mt-0.5 text-[11px] font-medium text-stone-600 dark:text-slate-400">
-                  {stat.label}
-                </div>
-              </div>
+                {idx < arr.length - 1 && (
+                  <span
+                    aria-hidden="true"
+                    className="hidden h-3.5 w-px bg-stone-300 sm:inline-block dark:bg-slate-700"
+                  />
+                )}
+              </React.Fragment>
             ))}
           </div>
         </div>
       </header>
 
-      <main className="mx-auto max-w-7xl space-y-12 px-4 py-10 sm:px-6">
-        {/* Interactive Historical Timeline */}
-        <section id="timeline-section" className="scroll-mt-20">
-          <div className="mb-4 flex items-center justify-between gap-4">
-            <div className="flex items-center gap-2">
-              <Clock className="h-5 w-5 text-amber-700 dark:text-amber-400" />
-              <h2 className="font-serif-ar text-2xl font-bold text-[#13233a] dark:text-white">
-                تصفح عبر الخط الزمني لتاريخ مصر
-              </h2>
-            </div>
-            {selectedEra !== 'all' && (
-              <button
-                type="button"
-                onClick={() => setSelectedEra('all')}
-                className="text-xs font-bold text-amber-800 hover:underline dark:text-amber-400"
-              >
-                عرض كل العصور
-              </button>
-            )}
-          </div>
-
-          <div className="thin-scroll flex gap-2.5 overflow-x-auto pb-2">
-            {timelineEras.map((era) => {
-              const count =
-                era.id === 'all'
-                  ? books.length
-                  : books.filter((b) => b.eraId === era.id).length;
-              const active = selectedEra === era.id;
-
-              return (
-                <button
-                  key={era.id}
-                  type="button"
-                  onClick={() => {
-                    setSelectedEra(era.id);
-                    setActivePathId(null);
-                  }}
-                  className={`group flex shrink-0 flex-col items-start rounded-2xl border px-4 py-3 text-right transition-all ${
-                    active
-                      ? 'border-[#13233a] bg-[#13233a] text-amber-50 shadow-md dark:border-amber-500 dark:bg-amber-500 dark:text-slate-950'
-                      : 'border-stone-200/90 bg-[#fffdf9] text-stone-800 hover:border-amber-400 hover:bg-amber-50/40 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-amber-500/60'
-                  }`}
-                >
-                  <div className="flex w-full items-center justify-between gap-3">
-                    <span className="text-xs font-bold">{era.name}</span>
-                    <span
-                      className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${
-                        active
-                          ? 'bg-amber-400/25 text-amber-200 dark:bg-slate-950/20 dark:text-slate-950'
-                          : 'bg-stone-100 text-stone-600 dark:bg-slate-800 dark:text-slate-400'
-                      }`}
-                    >
-                      {count}
-                    </span>
-                  </div>
-                  <span
-                    className={`mt-1 text-[11px] ${
-                      active
-                        ? 'text-amber-200/90 dark:text-slate-900/80'
-                        : 'text-stone-500 dark:text-slate-400'
-                    }`}
-                  >
-                    {era.span}
-                  </span>
-                </button>
-              );
-            })}
-          </div>
-        </section>
-
-        {/* 8 Core Departments */}
-        <section id="departments-section" className="scroll-mt-20">
-          <div className="mb-4 flex items-center justify-between gap-4">
-            <div className="flex items-center gap-2">
-              <Library className="h-5 w-5 text-amber-700 dark:text-amber-400" />
-              <h2 className="font-serif-ar text-2xl font-bold text-[#13233a] dark:text-white">
-                الأقسام العلمية الثمانية
-              </h2>
-            </div>
-            {selectedDept !== 'all' && (
-              <button
-                type="button"
-                onClick={() => setSelectedDept('all')}
-                className="text-xs font-bold text-amber-800 hover:underline dark:text-amber-400"
-              >
-                عرض كل الأقسام
-              </button>
-            )}
-          </div>
-
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {departments.map((dept) => {
-              const deptBooks = books.filter((b) => b.departmentId === dept.id);
-              const dlCount = deptBooks.filter(
-                (b) => canBookExposePdf(b) && Boolean(b.readUrl)
-              ).length;
-              const active = selectedDept === dept.id;
-              return (
-                <button
-                  key={dept.id}
-                  type="button"
-                  onClick={() => {
-                    setSelectedDept(active ? 'all' : dept.id);
-                    setActivePathId(null);
-                    scrollToCatalog();
-                  }}
-                  className={`group relative overflow-hidden rounded-2xl border p-4 text-right transition-all ${
-                    active
-                      ? 'border-amber-600 bg-[#13233a] text-white shadow-lg dark:border-amber-400 dark:bg-slate-800'
-                      : 'border-stone-200/90 bg-[#fffdf9] hover:-translate-y-0.5 hover:border-amber-400 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/90 dark:hover:border-amber-500/60'
-                  }`}
-                >
-                  <div className="mb-2 flex items-center justify-between gap-2">
-                    <span
-                      className={`inline-flex h-7 w-7 items-center justify-center rounded-lg text-xs font-extrabold ${
-                        active
-                          ? 'bg-amber-400 text-slate-950'
-                          : 'bg-amber-100 text-amber-900 dark:bg-amber-950/70 dark:text-amber-300'
-                      }`}
-                    >
-                      {dept.code}
-                    </span>
-                    <span
-                      className={`text-[11px] font-semibold ${
-                        active ? 'text-amber-200' : 'text-stone-500 dark:text-slate-400'
-                      }`}
-                    >
-                      {deptBooks.length} مرجعاً ({dlCount} تحميل)
-                    </span>
-                  </div>
-                  <h3
-                    className={`font-serif-ar text-base font-bold leading-snug ${
-                      active ? 'text-amber-50' : 'text-stone-900 dark:text-slate-100'
-                    }`}
-                  >
-                    {dept.name}
-                  </h3>
-                  <p
-                    className={`mt-1.5 line-clamp-2 text-xs leading-relaxed ${
-                      active ? 'text-slate-300' : 'text-stone-500 dark:text-slate-400'
-                    }`}
-                  >
-                    {dept.description}
-                  </p>
-                </button>
-              );
-            })}
-          </div>
-        </section>
-
+      <main className="mx-auto max-w-7xl space-y-8 px-4 py-6 sm:px-6">
         {/* Catalog Section */}
         <section id="catalog-section" className="scroll-mt-20">
+          {/* Collapsible Timeline & Departments Toggles */}
+          <div className="mb-4 flex flex-wrap items-center gap-2.5">
+            <button
+              type="button"
+              onClick={() => setTimelineOpen((v) => !v)}
+              aria-expanded={timelineOpen}
+              aria-controls="timeline-section"
+              className={`inline-flex items-center gap-2 rounded-2xl border px-4 py-2 text-xs font-bold transition-all ${
+                timelineOpen || selectedEraName
+                  ? 'border-amber-500/80 bg-amber-50/90 text-[#13233a] shadow-sm dark:border-amber-500/70 dark:bg-amber-950/40 dark:text-amber-200'
+                  : 'border-stone-200/90 bg-[#fffdf9] text-stone-700 hover:border-amber-400 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200'
+              }`}
+            >
+              <Clock className="h-4 w-4 text-amber-700 dark:text-amber-400" />
+              <span>تصفح عبر الخط الزمني</span>
+              {selectedEraName && (
+                <span className="rounded-full bg-[#13233a] px-2 py-0.5 text-[10px] font-bold text-amber-200 dark:bg-amber-500 dark:text-slate-950">
+                  {selectedEraName}
+                </span>
+              )}
+              <ChevronDown
+                className={`h-4 w-4 text-stone-500 transition-transform duration-200 dark:text-slate-400 ${
+                  timelineOpen ? 'rotate-180' : ''
+                }`}
+              />
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setDepartmentsOpen((v) => !v)}
+              aria-expanded={departmentsOpen}
+              aria-controls="departments-section"
+              className={`inline-flex items-center gap-2 rounded-2xl border px-4 py-2 text-xs font-bold transition-all ${
+                departmentsOpen || selectedDeptName
+                  ? 'border-amber-500/80 bg-amber-50/90 text-[#13233a] shadow-sm dark:border-amber-500/70 dark:bg-amber-950/40 dark:text-amber-200'
+                  : 'border-stone-200/90 bg-[#fffdf9] text-stone-700 hover:border-amber-400 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200'
+              }`}
+            >
+              <Library className="h-4 w-4 text-amber-700 dark:text-amber-400" />
+              <span>الأقسام العلمية الثمانية</span>
+              {selectedDeptName && (
+                <span className="rounded-full bg-[#13233a] px-2 py-0.5 text-[10px] font-bold text-amber-200 dark:bg-amber-500 dark:text-slate-950">
+                  {selectedDeptName}
+                </span>
+              )}
+              <ChevronDown
+                className={`h-4 w-4 text-stone-500 transition-transform duration-200 dark:text-slate-400 ${
+                  departmentsOpen ? 'rotate-180' : ''
+                }`}
+              />
+            </button>
+          </div>
+
+          {/* Collapsible Interactive Historical Timeline */}
+          {timelineOpen && (
+            <div
+              id="timeline-section"
+              className="mb-5 scroll-mt-24 rounded-2xl border border-stone-200/90 bg-[#fffdf9]/90 p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900/70"
+            >
+              <div className="mb-3 flex items-center justify-between gap-4">
+                <div className="flex items-center gap-2">
+                  <Clock className="h-4 w-4 text-amber-700 dark:text-amber-400" />
+                  <h2 className="font-serif-ar text-lg font-bold text-[#13233a] dark:text-white">
+                    الخط الزمني لتاريخ مصر
+                  </h2>
+                </div>
+                {selectedEra !== 'all' && (
+                  <button
+                    type="button"
+                    onClick={() => setSelectedEra('all')}
+                    className="text-xs font-bold text-amber-800 hover:underline dark:text-amber-400"
+                  >
+                    عرض كل العصور
+                  </button>
+                )}
+              </div>
+
+              <div className="thin-scroll flex gap-2.5 overflow-x-auto pb-1">
+                {timelineEras.map((era) => {
+                  const count =
+                    era.id === 'all'
+                      ? books.length
+                      : books.filter((b) => b.eraId === era.id).length;
+                  const active = selectedEra === era.id;
+
+                  return (
+                    <button
+                      key={era.id}
+                      type="button"
+                      onClick={() => {
+                        setSelectedEra(era.id);
+                        setActivePathId(null);
+                      }}
+                      className={`group flex shrink-0 flex-col items-start rounded-2xl border px-3.5 py-2.5 text-right transition-all ${
+                        active
+                          ? 'border-[#13233a] bg-[#13233a] text-amber-50 shadow-md dark:border-amber-500 dark:bg-amber-500 dark:text-slate-950'
+                          : 'border-stone-200/90 bg-[#fffdf9] text-stone-800 hover:border-amber-400 hover:bg-amber-50/40 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-amber-500/60'
+                      }`}
+                    >
+                      <div className="flex w-full items-center justify-between gap-3">
+                        <span className="text-xs font-bold">{era.name}</span>
+                        <span
+                          className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${
+                            active
+                              ? 'bg-amber-400/25 text-amber-200 dark:bg-slate-950/20 dark:text-slate-950'
+                              : 'bg-stone-100 text-stone-600 dark:bg-slate-800 dark:text-slate-400'
+                          }`}
+                        >
+                          {count}
+                        </span>
+                      </div>
+                      <span
+                        className={`mt-1 text-[11px] ${
+                          active
+                            ? 'text-amber-200/90 dark:text-slate-900/80'
+                            : 'text-stone-500 dark:text-slate-400'
+                        }`}
+                      >
+                        {era.span}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
+          {/* Collapsible 8 Core Departments */}
+          {departmentsOpen && (
+            <div
+              id="departments-section"
+              className="mb-5 scroll-mt-24 rounded-2xl border border-stone-200/90 bg-[#fffdf9]/90 p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900/70"
+            >
+              <div className="mb-3 flex items-center justify-between gap-4">
+                <div className="flex items-center gap-2">
+                  <Library className="h-4 w-4 text-amber-700 dark:text-amber-400" />
+                  <h2 className="font-serif-ar text-lg font-bold text-[#13233a] dark:text-white">
+                    الأقسام العلمية الثمانية
+                  </h2>
+                </div>
+                {selectedDept !== 'all' && (
+                  <button
+                    type="button"
+                    onClick={() => setSelectedDept('all')}
+                    className="text-xs font-bold text-amber-800 hover:underline dark:text-amber-400"
+                  >
+                    عرض كل الأقسام
+                  </button>
+                )}
+              </div>
+
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                {departments.map((dept) => {
+                  const deptBooks = books.filter((b) => b.departmentId === dept.id);
+                  const dlCount = deptBooks.filter(
+                    (b) => canBookExposePdf(b) && Boolean(b.readUrl)
+                  ).length;
+                  const active = selectedDept === dept.id;
+                  return (
+                    <button
+                      key={dept.id}
+                      type="button"
+                      onClick={() => {
+                        setSelectedDept(active ? 'all' : dept.id);
+                        setActivePathId(null);
+                      }}
+                      className={`group relative overflow-hidden rounded-2xl border p-3.5 text-right transition-all ${
+                        active
+                          ? 'border-amber-600 bg-[#13233a] text-white shadow-lg dark:border-amber-400 dark:bg-slate-800'
+                          : 'border-stone-200/90 bg-[#fffdf9] hover:-translate-y-0.5 hover:border-amber-400 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/90 dark:hover:border-amber-500/60'
+                      }`}
+                    >
+                      <div className="mb-2 flex items-center justify-between gap-2">
+                        <span
+                          className={`inline-flex h-7 w-7 items-center justify-center rounded-lg text-xs font-extrabold ${
+                            active
+                              ? 'bg-amber-400 text-slate-950'
+                              : 'bg-amber-100 text-amber-900 dark:bg-amber-950/70 dark:text-amber-300'
+                          }`}
+                        >
+                          {dept.code}
+                        </span>
+                        <span
+                          className={`text-[11px] font-semibold ${
+                            active ? 'text-amber-200' : 'text-stone-500 dark:text-slate-400'
+                          }`}
+                        >
+                          {deptBooks.length} مرجعاً ({dlCount} تحميل)
+                        </span>
+                      </div>
+                      <h3
+                        className={`font-serif-ar text-sm font-bold leading-snug ${
+                          active ? 'text-amber-50' : 'text-stone-900 dark:text-slate-100'
+                        }`}
+                      >
+                        {dept.name}
+                      </h3>
+                      <p
+                        className={`mt-1 line-clamp-2 text-xs leading-relaxed ${
+                          active ? 'text-slate-300' : 'text-stone-500 dark:text-slate-400'
+                        }`}
+                      >
+                        {dept.description}
+                      </p>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
           {/* Hybrid Access Mode Tabs */}
           <div className="mb-5 flex flex-wrap items-center gap-2">
             {(
