@@ -24,11 +24,16 @@ import { generateCitations } from '../utils/arabicSearch';
 const ARCHIVE_BASE = 'https://archive.org/download/khizanat-misr-egyptology-v1';
 
 export function getBookPdfUrl(bookId, download = false) {
-  const cloudBase = (import.meta.env.VITE_PDF_BASE_URL || (import.meta.env.PROD ? ARCHIVE_BASE : '')).replace(/\/$/, '');
+  if (download) {
+    return `/api/download?id=${encodeURIComponent(bookId)}`;
+  }
+  const cloudBase = (
+    import.meta.env.VITE_PDF_BASE_URL || (import.meta.env.PROD ? ARCHIVE_BASE : '')
+  ).replace(/\/$/, '');
   if (cloudBase) {
     return `${cloudBase}/${bookId}.pdf`;
   }
-  return `/api/pdf/${bookId}${download ? '?download=1' : ''}`;
+  return `/api/pdf/${bookId}`;
 }
 
 export default function BookDetailModal({
@@ -44,6 +49,7 @@ export default function BookDetailModal({
   const [citeStyle, setCiteStyle] = useState('arabic');
   const [copied, setCopied] = useState(false);
   const [linkCopied, setLinkCopied] = useState(false);
+  const [downloading, setDownloading] = useState(false);
 
   useEffect(() => {
     if (!book) return;
@@ -277,12 +283,14 @@ export default function BookDetailModal({
                     </button>
                     <a
                       href={getBookPdfUrl(book.id, true)}
-                      target="_blank"
-                      rel="noreferrer"
+                      onClick={() => {
+                        setDownloading(true);
+                        setTimeout(() => setDownloading(false), 3000);
+                      }}
                       className="inline-flex items-center justify-center gap-2 rounded-xl border border-stone-300 bg-white px-5 py-3 text-sm font-bold text-stone-800 transition-colors hover:border-amber-500 hover:bg-amber-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
                     >
-                      <Download className="h-4 w-4" />
-                      تحميل PDF ({book.sizeMB} MB)
+                      <Download className={`h-4 w-4 ${downloading ? 'animate-bounce text-amber-600' : ''}`} />
+                      {downloading ? 'جارٍ بدء التحميل المباشر...' : `تحميل مباشر PDF (${book.sizeMB} MB)`}
                     </a>
                   </div>
                 ) : (

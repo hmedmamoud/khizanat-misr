@@ -62,12 +62,10 @@ export default function PdfReaderModal({ book, onClose }) {
           {rights.canPublicRead && (
             <a
               href={downloadUrl}
-              target="_blank"
-              rel="noreferrer"
               className="inline-flex items-center gap-1.5 rounded-xl bg-amber-500 px-3.5 py-2 text-xs font-bold text-slate-950 transition-colors hover:bg-amber-400"
             >
               <Download className="h-3.5 w-3.5" />
-              تحميل
+              تحميل مباشر
             </a>
           )}
 

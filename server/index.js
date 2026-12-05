@@ -32,6 +32,13 @@ app.get('/api/books', (_req, res) => {
   res.json(loadBooksData());
 });
 
+// Local mirror of Vercel /api/download?id=...
+app.get('/api/download', (req, res) => {
+  const bookId = String(req.query.id || '').trim();
+  if (!bookId) return res.status(400).send('Missing id');
+  res.redirect(`/api/pdf/${encodeURIComponent(bookId)}?download=1`);
+});
+
 // Stream real PDF safely by allowlisted book ID with HTTP Range support
 app.get('/api/pdf/:id', (req, res) => {
   const paths = loadBookPaths();
