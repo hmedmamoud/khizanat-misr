@@ -114,6 +114,12 @@ export default async function BookDetailPage({
       '@type': 'Person',
       name: book.author,
     },
+    translator: book.translator
+      ? {
+          '@type': 'Person',
+          name: book.translator,
+        }
+      : undefined,
     publisher: {
       '@type': 'Organization',
       name: book.publisher,
@@ -181,7 +187,13 @@ export default async function BookDetailPage({
                 <div className="rounded-xl border border-stone-200/80 bg-stone-50 p-2.5 dark:border-slate-800 dark:bg-slate-800/60">
                   <HardDrive className="mx-auto mb-1 h-4 w-4 text-amber-700 dark:text-amber-400" />
                   <div className="font-bold text-stone-900 dark:text-white">
-                    {canRead ? `${book.sizeMB} MB` : 'فهرس'}
+                    {canRead ? (
+                      <span dir="ltr" className="inline-block">
+                        {book.sizeMB} MB
+                      </span>
+                    ) : (
+                      'فهرس'
+                    )}
                   </div>
                   <div className="text-[11px] text-stone-500 dark:text-slate-400">
                     {canRead ? 'حجم التحميل' : 'بطاقة مرجعية'}
@@ -217,6 +229,13 @@ export default async function BookDetailPage({
               <p className="mt-2.5 text-lg font-semibold text-amber-900 dark:text-amber-300">
                 {book.author}
               </p>
+
+              {book.translator && (
+                <p className="mt-1 text-sm font-semibold text-stone-600 dark:text-slate-300">
+                  <span className="text-stone-400 dark:text-slate-400">ترجمة: </span>
+                  {book.translator}
+                </p>
+              )}
 
               <p className="mt-4 leading-relaxed text-stone-700 dark:text-slate-300">
                 {book.description}

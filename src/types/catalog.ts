@@ -32,6 +32,7 @@ export interface Book {
   title: string;
   titleAr: string | null;
   author: string;
+  translator: string | null;
   departmentId: string;
   eraId: string;
   language: BookLanguage;
@@ -95,6 +96,7 @@ export interface DbBookRow {
   title: string;
   title_ar: string | null;
   author: string;
+  translator?: string | null;
   department_id: string;
   era_id: string;
   language: BookLanguage;

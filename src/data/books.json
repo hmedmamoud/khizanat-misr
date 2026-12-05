@@ -915,7 +915,7 @@
   {
     "id": "rel-steindorff-1923",
     "title": "ديانة قدماء المصريين (الطبعة الأولى 1923)",
-    "author": "جورج إشتيندورف (ترجمة: د. سليم حسن)",
+    "author": "جورج إشتيندورف",
     "departmentId": "religion",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -941,7 +941,8 @@
     "sizeMB": 53.7,
     "coverUrl": "/covers/rel-steindorff-1923.jpg",
     "fileName": "ديانة قدماء المصريين 2.pdf",
-    "originalSizeMB": 80.9
+    "originalSizeMB": 80.9,
+    "translator": "د. سليم حسن"
   },
   {
     "id": "sh-14",
@@ -1662,7 +1663,7 @@
   {
     "id": "cat-017",
     "title": "كتاب الموتى الفرعوني (برت إم هرو — عن بردية آني بالمتحف البريطاني)",
-    "author": "والس بدج (ترجمة: د. فيليب عطية)",
+    "author": "والس بدج",
     "departmentId": "religion",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -1682,7 +1683,8 @@
     "pages": 308,
     "sizeMB": 22.37,
     "coverUrl": "/covers/cat-017.jpg",
-    "fileName": "الموتى الفرعونى عن بردية آنى بالمتحف البريطانى.pdf"
+    "fileName": "الموتى الفرعونى عن بردية آنى بالمتحف البريطانى.pdf",
+    "translator": "د. فيليب عطية"
   },
   {
     "id": "cat-018",
@@ -1842,7 +1844,7 @@
   {
     "id": "cat-024",
     "title": "الآثار المصرية في وادي النيل — الجزء الخامس (من فيلة إلى الخرطوم)",
-    "author": "جيمس بيكي (ترجمة: نور الدين الزراري)",
+    "author": "جيمس بيكي",
     "departmentId": "history",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -1863,12 +1865,13 @@
     "pages": 344,
     "sizeMB": 12.01,
     "coverUrl": "/covers/cat-024.jpg",
-    "fileName": "جيمس بيكي الجزء 5.pdf"
+    "fileName": "جيمس بيكي الجزء 5.pdf",
+    "translator": "نور الدين الزراري"
   },
   {
     "id": "cat-025",
     "title": "الآثار المصرية في وادي النيل — الجزء الثاني",
-    "author": "جيمس بيكي (ترجمة: لبيب حبشي وشفيق فريد)",
+    "author": "جيمس بيكي",
     "departmentId": "history",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -1889,7 +1892,8 @@
     "pages": 340,
     "sizeMB": 10.2,
     "coverUrl": "/covers/cat-025.jpg",
-    "fileName": "جيمس بيكي الجزء 2.pdf"
+    "fileName": "جيمس بيكي الجزء 2.pdf",
+    "translator": "لبيب حبشي وشفيق فريد"
   },
   {
     "id": "cat-026",
@@ -1972,7 +1976,7 @@
   {
     "id": "cat-029",
     "title": "آلهة المصريين",
-    "author": "والس بدج (ترجمة: محمد حسين يونس)",
+    "author": "والس بدج",
     "departmentId": "religion",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -1992,12 +1996,13 @@
     "pages": 652,
     "sizeMB": 30.58,
     "coverUrl": "/covers/cat-029.jpg",
-    "fileName": "الهة المصريين.pdf"
+    "fileName": "الهة المصريين.pdf",
+    "translator": "محمد حسين يونس"
   },
   {
     "id": "cat-030",
     "title": "الموت والعالم الآخر في مصر القديمة ج1",
-    "author": "يان أسمان (ترجمة: محمود قاسم)",
+    "author": "يان أسمان",
     "departmentId": "religion",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -2018,7 +2023,8 @@
     "pages": 643,
     "sizeMB": 16.67,
     "coverUrl": "/covers/cat-030.jpg",
-    "fileName": "الموت والعالم الاّخر فى مصر القديمة ج1.pdf"
+    "fileName": "الموت والعالم الاّخر فى مصر القديمة ج1.pdf",
+    "translator": "محمود قاسم"
   },
   {
     "id": "cat-031",
@@ -2176,13 +2182,13 @@
   {
     "id": "cat-037",
     "title": "متون الأهرام المصرية القديمة",
-    "author": "ترجمة: حسن صابر",
+    "author": "نصوص مصرية قديمة (عصر الدولة القديمة)",
     "departmentId": "religion",
     "eraId": "pharaonic-all",
     "language": "ar",
     "type": "book",
     "rights": "catalog_only",
-    "year": "معاصر",
+    "year": "2002",
     "publisher": "المجلس الأعلى للثقافة (المشروع القومي للترجمة)",
     "sites": [
       "الجيزة"
@@ -2196,7 +2202,8 @@
     "pages": 508,
     "sizeMB": 12.32,
     "coverUrl": "/covers/cat-037.jpg",
-    "fileName": "متون الأهرام المصرية القديمة (1).pdf"
+    "fileName": "متون الأهرام المصرية القديمة (1).pdf",
+    "translator": "حسن صابر"
   },
   {
     "id": "cat-038",
@@ -2330,7 +2337,7 @@
   {
     "id": "cat-043",
     "title": "الإمبراطورية البيزنطية",
-    "author": "نورمان بينز (ترجمة: د. حسين مؤنس)",
+    "author": "نورمان بينز",
     "departmentId": "coptic",
     "eraId": "coptic",
     "language": "ar",
@@ -2350,7 +2357,8 @@
     "pages": 441,
     "sizeMB": 10.44,
     "coverUrl": "/covers/cat-043.jpg",
-    "fileName": "الامبراطورية البيزنطية.pdf"
+    "fileName": "الامبراطورية البيزنطية.pdf",
+    "translator": "د. حسين مؤنس"
   },
   {
     "id": "cat-044",
@@ -2381,7 +2389,7 @@
   {
     "id": "cat-045",
     "title": "أساطير معبد إدفو",
-    "author": "ترجمة: محسن لطفي السيد (مراجعة: د. محمد صالح)",
+    "author": "محسن لطفي السيد",
     "departmentId": "religion",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -2406,7 +2414,7 @@
   {
     "id": "cat-046",
     "title": "وادي الملوك: أفق الأبدية",
-    "author": "إيريك هورنونج (ترجمة: محمود ماهر طه)",
+    "author": "إيريك هورنونج",
     "departmentId": "arch",
     "eraId": "new-kingdom",
     "language": "ar",
@@ -2426,7 +2434,8 @@
     "pages": 384,
     "sizeMB": 29.31,
     "coverUrl": "/covers/cat-046.jpg",
-    "fileName": "وادى الملوك.pdf"
+    "fileName": "وادى الملوك.pdf",
+    "translator": "محمود ماهر طه"
   },
   {
     "id": "cat-047",
@@ -2560,7 +2569,7 @@
   {
     "id": "cat-052",
     "title": "الرمز والأسطورة فى مصر القديمة",
-    "author": "ر. ت. راندل كلارك (ترجمة: أحمد صليحة)",
+    "author": "ر. ت. راندل كلارك",
     "departmentId": "religion",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -2580,7 +2589,8 @@
     "pages": 297,
     "sizeMB": 8.71,
     "coverUrl": "/covers/cat-052.jpg",
-    "fileName": "الرمز والأسطورة فى مصر القديمة.pdf"
+    "fileName": "الرمز والأسطورة فى مصر القديمة.pdf",
+    "translator": "أحمد صليحة"
   },
   {
     "id": "cat-053",
@@ -2689,7 +2699,7 @@
   {
     "id": "cat-057",
     "title": "الآثار المصرية في وادي النيل ج4",
-    "author": "جيمس بيكي (ترجمة: نور الدين الزراري)",
+    "author": "جيمس بيكي",
     "departmentId": "arch",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -2709,12 +2719,13 @@
     "pages": 253,
     "sizeMB": 3.13,
     "coverUrl": "/covers/cat-057.jpg",
-    "fileName": "الاثار الصريه فى وادى النيل الجزء الرابع.pdf"
+    "fileName": "الاثار الصريه فى وادى النيل الجزء الرابع.pdf",
+    "translator": "نور الدين الزراري"
   },
   {
     "id": "cat-058",
     "title": "مقبرة عبريا: كشف في سقارة",
-    "author": "ألان زيفي (ترجمة: عماد عدلي)",
+    "author": "ألان زيفي",
     "departmentId": "arch",
     "eraId": "old-kingdom",
     "language": "ar",
@@ -2735,7 +2746,8 @@
     "pages": 244,
     "sizeMB": 16.44,
     "coverUrl": "/covers/cat-058.jpg",
-    "fileName": "history07848_كشف في سقارة مقبرة عبريا.pdf"
+    "fileName": "history07848_كشف في سقارة مقبرة عبريا.pdf",
+    "translator": "عماد عدلي"
   },
   {
     "id": "cat-059",
@@ -2895,7 +2907,7 @@
   {
     "id": "cat-065",
     "title": "آلهة مصر القديمة وأساطيرها",
-    "author": "روبرت آرمور (ترجمة: مروة الفقي)",
+    "author": "روبرت آرمور",
     "departmentId": "religion",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -2915,7 +2927,8 @@
     "pages": 182,
     "sizeMB": 6.63,
     "coverUrl": "/covers/cat-065.jpg",
-    "fileName": "الهة مصر القديمة واساطيرها.pdf"
+    "fileName": "الهة مصر القديمة واساطيرها.pdf",
+    "translator": "مروة الفقي"
   },
   {
     "id": "cat-066",
@@ -4011,7 +4024,7 @@
   {
     "id": "cat-108",
     "title": "تاريخ مصر الحديث",
-    "author": "ماسيمو كامبانيني (ترجمة: عماد البغدادي)",
+    "author": "ماسيمو كامبانيني",
     "departmentId": "near-east",
     "eraId": "modern",
     "language": "ar",
@@ -4031,7 +4044,8 @@
     "pages": 290,
     "sizeMB": 8.01,
     "coverUrl": "/covers/cat-108.jpg",
-    "fileName": "تاريخ مصر الحديث 3.pdf"
+    "fileName": "تاريخ مصر الحديث 3.pdf",
+    "translator": "عماد البغدادي"
   },
   {
     "id": "cat-109",

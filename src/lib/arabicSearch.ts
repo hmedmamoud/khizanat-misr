@@ -33,6 +33,7 @@ export function matchesBookQuery(
     | 'title'
     | 'titleAr'
     | 'author'
+    | 'translator'
     | 'publisher'
     | 'year'
     | 'description'
@@ -53,6 +54,7 @@ export function matchesBookQuery(
             book.title,
             book.titleAr ?? '',
             book.author,
+            book.translator ?? '',
             book.publisher ?? '',
             book.year ?? '',
             book.description ?? '',
@@ -65,16 +67,18 @@ export function matchesBookQuery(
 }
 
 export function generateCitations(
-  book: Pick<Book, 'title' | 'author' | 'year' | 'publisher'>
+  book: Pick<Book, 'title' | 'author' | 'translator' | 'year' | 'publisher'>
 ): BookCitations {
   const author = book.author || 'غير محدد';
   const year = book.year || 'د.ت';
   const title = book.title;
   const publisher = book.publisher || 'غير محدد';
+  const trAr = book.translator ? `، ترجمة ${book.translator}` : '';
+  const trEn = book.translator ? ` (Trans. ${book.translator})` : '';
 
   return {
-    arabic: `${author} (${year}). ${title}. ${publisher}.`,
-    apa: `${author} (${year}). ${title}. ${publisher}.`,
-    chicago: `${author}. ${title}. ${publisher}, ${year}.`,
+    arabic: `${author} (${year}). ${title}${trAr}. ${publisher}.`,
+    apa: `${author} (${year}). ${title}${trEn}. ${publisher}.`,
+    chicago: `${author}. ${title}${trAr}. ${publisher}, ${year}.`,
   };
 }

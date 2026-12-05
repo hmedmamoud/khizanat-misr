@@ -103,9 +103,17 @@ export default function BookCard({
           </p>
         )}
 
-        <p className="mb-3 line-clamp-1 text-xs font-medium text-stone-600 dark:text-slate-400">
+        <p className="line-clamp-1 text-xs font-medium text-stone-600 dark:text-slate-400">
           {book.author}
         </p>
+
+        {book.translator ? (
+          <p className="mt-0.5 mb-3 line-clamp-1 text-[11px] font-medium text-amber-800/90 dark:text-amber-400/90">
+            ترجمة: {book.translator}
+          </p>
+        ) : (
+          <div className="mb-3" />
+        )}
 
         <div className="mt-auto flex items-center justify-between border-t border-stone-200/80 pt-3 text-xs text-stone-500 dark:border-slate-800 dark:text-slate-400">
           <span className="inline-flex items-center gap-1">

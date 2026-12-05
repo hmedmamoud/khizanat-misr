@@ -245,6 +245,13 @@ export default function BookDetailModal({
                 {book.author}
               </p>
 
+              {book.translator && (
+                <p className="mt-1 text-xs font-semibold text-stone-600 dark:text-slate-300">
+                  <span className="text-stone-400 dark:text-slate-400">ترجمة: </span>
+                  {book.translator}
+                </p>
+              )}
+
               <p className="mt-4 leading-relaxed text-stone-700 dark:text-slate-300">
                 {book.description}
               </p>

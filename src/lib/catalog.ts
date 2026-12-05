@@ -34,6 +34,23 @@ export function mapDbEraRow(row: DbEraRow): Era {
   };
 }
 
+const INLINE_TRANSLATOR_RE = /^(.*?)\s*\(ترجمة:\s*(.+?)\)\s*$/;
+
+function splitAuthorAndTranslator(
+  rawAuthor: string,
+  rawTranslator?: string | null
+): { author: string; translator: string | null } {
+  const explicit = rawTranslator?.trim() || null;
+  if (explicit) {
+    return { author: rawAuthor.trim(), translator: explicit };
+  }
+  const match = rawAuthor.match(INLINE_TRANSLATOR_RE);
+  if (match && match[1].trim() && match[2].trim()) {
+    return { author: match[1].trim(), translator: match[2].trim() };
+  }
+  return { author: rawAuthor.trim(), translator: null };
+}
+
 export function mapDbBookRow(
   row: DbBookRow,
   options?: { exposeUpstreamDownloadUrl?: boolean }
@@ -49,12 +66,14 @@ export function mapDbBookRow(
   const publicDownloadUrl = upstreamDownloadUrl
     ? `/api/download/${encodeURIComponent(row.id)}`
     : null;
+  const { author, translator } = splitAuthorAndTranslator(row.author, row.translator);
 
   return {
     id: row.id,
     title: row.title,
     titleAr: row.title_ar,
-    author: row.author,
+    author,
+    translator,
     departmentId: row.department_id,
     eraId: row.era_id,
     language: row.language,
