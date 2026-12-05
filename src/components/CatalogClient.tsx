@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useMemo, useEffect } from 'react';
+import Link from 'next/link';
 import {
   Search,
   Bookmark,
@@ -19,9 +20,18 @@ import {
   Info,
   FileCheck2,
   BookMarked,
+  User,
 } from 'lucide-react';
 import { BOOK_TYPES, canBookExposePdf } from '@/lib/rights';
 import { matchesBookQuery } from '@/lib/arabicSearch';
+import {
+  getClientSession,
+  persistCloudShelfToggle,
+  readLocalShelf,
+  syncUserShelfFromCloud,
+  writeLocalShelf,
+  type ClientSessionState,
+} from '@/lib/shelves';
 import BookCard from '@/components/BookCard';
 import BookDetailModal from '@/components/BookDetailModal';
 import PdfReaderModal from '@/components/PdfReaderModal';
@@ -83,6 +93,7 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
   const [darkMode, setDarkMode] = useState(false);
   const [savedIds, setSavedIds] = useState<string[]>(DEFAULT_SHELF);
   const [hydrated, setHydrated] = useState(false);
+  const [session, setSession] = useState<ClientSessionState | null>(null);
 
   const [query, setQuery] = useState('');
   const [accessMode, setAccessMode] = useState<'all' | 'downloadable' | 'catalog'>('all');
@@ -99,18 +110,19 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
   const [aboutOpen, setAboutOpen] = useState(false);
   const [dmcaOpen, setDmcaOpen] = useState(false);
 
-  // Hydrate theme, shelf, and Option-A legacy deep-link (/?book=<id>) strictly inside useEffect
+  // Hydrate theme, shelf, optional Supabase session, and Option-A deep-link strictly inside useEffect
   useEffect(() => {
+    let active = true;
+    const validIds = new Set(books.map((b) => b.id));
+    let localShelf: string[] | null = null;
+
     try {
       const savedTheme = localStorage.getItem('khizanat_theme') === 'dark';
       setDarkMode(savedTheme);
 
-      const rawShelf = localStorage.getItem('khizanat_shelf_v3');
-      if (rawShelf) {
-        const parsed: unknown = JSON.parse(rawShelf);
-        if (Array.isArray(parsed)) {
-          setSavedIds(parsed.filter((item): item is string => typeof item === 'string'));
-        }
+      localShelf = readLocalShelf();
+      if (localShelf) {
+        setSavedIds(localShelf);
       }
 
       const params = new URLSearchParams(window.location.search);
@@ -124,6 +136,23 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
     } finally {
       setHydrated(true);
     }
+
+    // Optional cloud session + shelf sync (never blocks public browsing)
+    void (async () => {
+      const current = await getClientSession();
+      if (!active || !current) return;
+      setSession(current);
+      try {
+        const synced = await syncUserShelfFromCloud(current.userId, localShelf, validIds);
+        if (active) setSavedIds(synced);
+      } catch {
+        // Keep local shelf gracefully if cloud sync fails
+      }
+    })();
+
+    return () => {
+      active = false;
+    };
   }, [books]);
 
   useEffect(() => {
@@ -148,11 +177,7 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
 
   useEffect(() => {
     if (!hydrated) return;
-    try {
-      localStorage.setItem('khizanat_shelf_v3', JSON.stringify(savedIds));
-    } catch {
-      // ignore
-    }
+    writeLocalShelf(savedIds);
   }, [savedIds, hydrated]);
 
   // Keep Option-A URL query param (/?book=<id>) synchronized cleanly
@@ -172,9 +197,21 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
   };
 
   const toggleSave = (bookId: string) => {
+    const currentlySaved = savedIds.includes(bookId);
+    const shouldSave = !currentlySaved;
     setSavedIds((prev) =>
-      prev.includes(bookId) ? prev.filter((id) => id !== bookId) : [...prev, bookId]
+      shouldSave
+        ? prev.includes(bookId)
+          ? prev
+          : [...prev, bookId]
+        : prev.filter((id) => id !== bookId)
     );
+
+    if (session) {
+      void persistCloudShelfToggle(session.userId, bookId, shouldSave).catch(() => {
+        // Local shelf remains intact if offline
+      });
+    }
   };
 
   const departmentsById = useMemo(
@@ -367,6 +404,27 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
                 {savedIds.length}
               </span>
             </button>
+
+            {session?.role === 'admin' && (
+              <Link
+                href="/admin"
+                className="hidden items-center gap-1.5 whitespace-nowrap rounded-xl border border-amber-400/80 bg-amber-50 px-3 py-2 text-xs font-bold text-amber-900 transition-colors hover:bg-amber-100 sm:inline-flex dark:border-amber-700/80 dark:bg-amber-950/50 dark:text-amber-300"
+              >
+                <ShieldCheck className="h-3.5 w-3.5" />
+                الإدارة
+              </Link>
+            )}
+
+            <Link
+              href="/auth"
+              title={session ? `حسابك: ${session.email}` : 'تسجيل الدخول (اختياري لمزامنة رفك)'}
+              className="hidden items-center gap-1.5 whitespace-nowrap rounded-xl border border-stone-300 bg-white px-3 py-2 text-xs font-bold text-stone-700 transition-colors hover:border-amber-400 sm:inline-flex dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+            >
+              <User className="h-3.5 w-3.5 text-amber-700 dark:text-amber-400" />
+              <span className="max-w-[90px] truncate">
+                {session ? session.displayName || session.email.split('@')[0] : 'حسابي'}
+              </span>
+            </Link>
 
             <button
               type="button"

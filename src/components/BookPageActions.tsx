@@ -14,6 +14,14 @@ import {
 } from 'lucide-react';
 import { RIGHTS_META, canBookExposePdf } from '@/lib/rights';
 import { generateCitations, type BookCitations } from '@/lib/arabicSearch';
+import {
+  getClientSession,
+  persistCloudShelfToggle,
+  readLocalShelf,
+  syncUserShelfFromCloud,
+  writeLocalShelf,
+  type ClientSessionState,
+} from '@/lib/shelves';
 import PdfReaderModal from '@/components/PdfReaderModal';
 import type { Book } from '@/types/catalog';
 
@@ -28,36 +36,51 @@ export default function BookPageActions({ book }: BookPageActionsProps) {
   const [downloading, setDownloading] = useState(false);
   const [readerOpen, setReaderOpen] = useState(false);
   const [isSaved, setIsSaved] = useState(false);
+  const [session, setSession] = useState<ClientSessionState | null>(null);
 
   const rights = RIGHTS_META[book.rights] ?? RIGHTS_META.catalog_only;
   const canRead = canBookExposePdf(book) && Boolean(book.readUrl);
   const citations = generateCitations(book);
 
   useEffect(() => {
-    try {
-      const raw = localStorage.getItem('khizanat_shelf_v3');
-      if (raw) {
-        const parsed: unknown = JSON.parse(raw);
-        if (Array.isArray(parsed)) {
-          setIsSaved(parsed.includes(book.id));
-        }
-      }
-    } catch {
-      // ignore
+    let active = true;
+    const localShelf = readLocalShelf();
+    if (localShelf) {
+      setIsSaved(localShelf.includes(book.id));
     }
+
+    void (async () => {
+      const current = await getClientSession();
+      if (!active || !current) return;
+      setSession(current);
+      try {
+        const synced = await syncUserShelfFromCloud(current.userId, localShelf);
+        if (active) setIsSaved(synced.includes(book.id));
+      } catch {
+        // Keep local state
+      }
+    })();
+
+    return () => {
+      active = false;
+    };
   }, [book.id]);
 
   const toggleSave = () => {
-    try {
-      const raw = localStorage.getItem('khizanat_shelf_v3');
-      const current: string[] = raw ? JSON.parse(raw) : [];
-      const next = current.includes(book.id)
-        ? current.filter((id) => id !== book.id)
-        : [...current, book.id];
-      localStorage.setItem('khizanat_shelf_v3', JSON.stringify(next));
-      setIsSaved(next.includes(book.id));
-    } catch {
-      setIsSaved((v) => !v);
+    const current = readLocalShelf() ?? [];
+    const shouldSave = !isSaved;
+    const next = shouldSave
+      ? current.includes(book.id)
+        ? current
+        : [...current, book.id]
+      : current.filter((id) => id !== book.id);
+    writeLocalShelf(next);
+    setIsSaved(shouldSave);
+
+    if (session) {
+      void persistCloudShelfToggle(session.userId, book.id, shouldSave).catch(() => {
+        // Keep local state if offline
+      });
     }
   };
 
