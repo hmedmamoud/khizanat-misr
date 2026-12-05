@@ -1,0 +1,752 @@
+{
+  "sh-17": {
+    "rights_basis": "د. سليم حسن (توفي 1961 — مر أكثر من 64 سنة على وفاته)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "sh-18": {
+    "rights_basis": "د. سليم حسن (توفي 1961 — مر أكثر من 64 سنة على وفاته)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "lang-drioton": {
+    "rights_basis": "إيتيان دريوتون — حوليات مصلحة الآثار ASAE 1940 (توفي 1961 — ملكية عامة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "lang-letters-dead": {
+    "rights_basis": "سير آلان جاردنر (توفي 1963 — مر أكثر من 60 سنة على وفاته)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "lang-late-stories": {
+    "rights_basis": "سير آلان جاردنر (توفي 1963 — مر أكثر من 60 سنة على وفاته)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "lang-gardiner": {
+    "rights_basis": "سير آلان جاردنر (توفي 1963 — مر أكثر من 60 سنة على وفاته)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "lang-gutbub": {
+    "rights_basis": "المعهد العلمي الفرنسي للآثار الشرقية (IFAO — BIFAO متاح مفتوحاً عبر IFAO)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "lang-moller": {
+    "rights_basis": "جورج مولر — Hieratische Paläographie (توفي 1921 — ملكية عامة 100%)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "lang-signlist": {
+    "rights_basis": "سير آلان جاردنر (توفي 1963 — مر أكثر من 60 سنة على وفاته)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "lang-westcar": {
+    "rights_basis": "نصوص بردية وستكار الأكاديمية (نص قديم / تحليل لغوي)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "lang-two-brothers": {
+    "rights_basis": "طبعة أرشيف الإنترنت الكلاسيكية القديمة (ملكية عامة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "lang-demotic-isac": {
+    "rights_basis": "المعهد الشرقي بشيكاغو (ISAC / OI) — Janet Johnson SAOC 45 (منشور مجاناً ورسمياً Open Access!)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "lang-wb-dict": {
+    "rights_basis": "أدولف إرمان وهيرمان جرابو (1926-1963) — المجلدات الكلاسيكية لقاموس برلين (ملكية عامة/متاح أكاديمياً)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "lang-sobhy": {
+    "rights_basis": "د. جورجي صبحي (توفي 1964 — مر أكثر من 60 سنة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "lang-zekry": {
+    "rights_basis": "أنطون زكري (توفي 1950 — ملكية عامة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "arch-sphinx": {
+    "rights_basis": "د. سليم حسن (توفي 1961 — ملكية عامة؛ مع التأكد من الطبعة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "sh-01": {
+    "rights_basis": "د. سليم حسن — موسوعة مصر القديمة ج1 (توفي 1961)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "sh-02": {
+    "rights_basis": "د. سليم حسن — موسوعة مصر القديمة ج2 (توفي 1961)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "sh-03": {
+    "rights_basis": "د. سليم حسن — موسوعة مصر القديمة ج3 (توفي 1961)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "sh-04": {
+    "rights_basis": "د. سليم حسن (توفي 1961 — مر أكثر من 64 سنة على وفاته)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "sh-05": {
+    "rights_basis": "د. سليم حسن (توفي 1961 — مر أكثر من 64 سنة على وفاته)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "sh-06": {
+    "rights_basis": "د. سليم حسن — موسوعة مصر القديمة ج6 (توفي 1961)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "sh-07": {
+    "rights_basis": "د. سليم حسن — موسوعة مصر القديمة ج7 (توفي 1961)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "sh-08": {
+    "rights_basis": "د. سليم حسن — موسوعة مصر القديمة ج8 (توفي 1961)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "sh-09": {
+    "rights_basis": "د. سليم حسن — موسوعة مصر القديمة ج9 (توفي 1961)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "sh-12": {
+    "rights_basis": "د. سليم حسن (توفي 1961 — مر أكثر من 64 سنة على وفاته)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "hist-akhenaten": {
+    "rights_basis": "المكتبة الثقافية (أبريل 1961) — د. عبد المنعم أبو بكر توفي 1976 (مر 50 سنة وفق القانون المصري)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "hist-medicine": {
+    "rights_basis": "تعريب أنطون زكري (توفي 1950 — ملكية عامة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "hist-fakhry": {
+    "rights_basis": "د. أحمد فخري (توفي 1973 — مر أكثر من 50 سنة وفق القانون المصري)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "rel-horus-edfu": {
+    "rights_basis": "بلاكمان وفيرمان — JEA 1942-1944 (مرجع كلاسيكي قديم)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "rel-steindorff-1923": {
+    "rights_basis": "الطبعة الأولى 1923 بمطبعة المعارف — المؤلف توفي 1951 والمعرّب سليم حسن توفي 1961 (ملكية عامة 100%!)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "sh-14": {
+    "rights_basis": "د. سليم حسن (توفي 1961 — مر أكثر من 64 سنة على وفاته)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "sh-15": {
+    "rights_basis": "د. سليم حسن (توفي 1961 — مر أكثر من 64 سنة على وفاته)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "sh-16": {
+    "rights_basis": "د. سليم حسن — موسوعة مصر القديمة ج16 (توفي 1961)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "gr-herakles": {
+    "rights_basis": "طبعة برلين 1889 — المؤلف توفي 1931 (ملكية عامة 100% عالمياً!)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isl-atlas": {
+    "rights_basis": "د. زكي محمد حسن (توفي 1957 — مر أكثر من 68 سنة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isl-ibn-hisham": {
+    "rights_basis": "ابن هشام (تراث إسلامي قديم — ملكية عامة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isl-ottoman": {
+    "rights_basis": "محمد فريد بك (توفي 1919 — ملكية عامة 100%)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isl-mohamed-ali-1939": {
+    "rights_basis": "إصدار وزارة المعارف العمومية — مطبعة دار الكتب المصرية 1939 (وثيقة/إصدار حكومي كلاسيكي ملكية عامة 100%!)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cop-diehl": {
+    "rights_basis": "شارل ديل (توفي 1944 — نسخة أرشيف الإنترنت الكلاسيكية)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "mod-treaty-1936": {
+    "rights_basis": "وثيقة رسمية حكومية 1936 (ملكية عامة 100%)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-001": {
+    "rights_basis": "رسالة دكتوراه/ماجستير أكاديمية (تحتاج إذن الباحث أو فهرسة)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-002": {
+    "rights_basis": "رسالة علمية أكاديمية — هبة عبد المنصف ناصف (تحتاج إذن الباحثة أو فهرسة)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-003": {
+    "rights_basis": "رسالة/دراسة أكاديمية — د. منصور النوبي منصور (تحتاج إذن المؤلف أو فهرسة)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-004": {
+    "rights_basis": "رسالة ماجستير أكاديمية (تحتاج إذن الباحث للنشر الكامل)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-005": {
+    "rights_basis": "رسالة ماجستير أكاديمية (الاستخدام البحثي / تحتاج إذن الباحث للنشر الكامل)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-006": {
+    "rights_basis": "إصدار محافظة الإسكندرية / الهيئة الإقليمية لتنشيط السياحة (إصدار حكومي قديم — يُستحسن التوثيق/الاستئذان)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-007": {
+    "rights_basis": "دراسة أكاديمية — د. باسم سمير الشرقاوي (متاحة أكاديمياً مع حفظ حقوق المؤلف)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-008": {
+    "rights_basis": "كتيب تعريفي مجاني لجمعية أصدقاء المتحف المصري 2019 — يُفضل استئذان الباحث",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-009": {
+    "rights_basis": "رسالة دكتوراه أكاديمية UMI (تحتاج إذن الباحث أو فهرسة)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-010": {
+    "rights_basis": "رسالة ماجستير — كلية التربية الفنية جامعة حلوان 2003 (تحتاج إذن الباحثة أو فهرسة)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-011": {
+    "rights_basis": "رسالة ماجستير — جامعة طنطا 1992 (تحتاج إذن الباحثة أو تُعرض كفهرسة)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-012": {
+    "rights_basis": "رسالة علمية أكاديمية (تحتاج إذن الباحث للنشر الكامل)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-013": {
+    "rights_basis": "الجمعية المصرية للدراسات التاريخية 1974 (إصدار علمي قديم — يُستحسن الاستئذان/الإسناد)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-014": {
+    "rights_basis": "مذكرة ماجستير — جامعة المسيلة (تحتاج إذن الباحثة أو فهرسة)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-015": {
+    "rights_basis": "أدولف إرمان (توفي 1937 — الأصل ملكية عامة؛ تحقق من حقوق المترجمين)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-016": {
+    "rights_basis": "ياروسلاف تشرني (توفي 1970 — مر أكثر من 50 سنة؛ تحقق من المترجم)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-017": {
+    "rights_basis": "كتاب الموتى (نص مصري قديم / واليس بدج توفي 1934 — تحقق من المترجم)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-018": {
+    "rights_basis": "ك. أ. س. كريزويل (توفي 1974 — مر أكثر من 50 سنة وفق القانون المصري)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-019": {
+    "rights_basis": "ألفريد بتلر (توفي 1936 — ملكية عامة؛ تحقق من المترجم)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-020": {
+    "rights_basis": "وليم موير (توفي 1905 — الأصل ملكية عامة؛ تحقق من الترجمة)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-021": {
+    "rights_basis": "طبعة كلاسيكية قديمة (ألفريد بتلر / ابن عبد الحكم — تحقق من الطبعة)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-022": {
+    "rights_basis": "ألفريد لوكاس (توفي 1945 — الأصل ملكية عامة؛ تحقق من حقوق الترجمة العربية)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-023": {
+    "rights_basis": "سير آلان جاردنر (توفي 1963 — تحقق من حقوق المترجم للنسخة العربية)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-024": {
+    "rights_basis": "جيمس بيكي (توفي 1931 — الأصل ملكية عامة؛ تحقق من حقوق المترجم)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-025": {
+    "rights_basis": "جيمس بيكي (توفي 1931 — الأصل ملكية عامة؛ تحقق من حقوق المترجم)",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-026": {
+    "rights_basis": "أحمد بدوي (توفي 1980) وهيرمان كيس (توفي 1964) — طبعة المعهد الفرنسي 1958",
+    "rights_verified": false,
+    "needs_rights_review": true
+  },
+  "cat-027": {
+    "rights_basis": "كلير لالويت — ترجمة حديثة (حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-028": {
+    "rights_basis": "دار المعرفة الجامعية 2000 — مؤلف معاصر وحقوق محفوظة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-029": {
+    "rights_basis": "مكتبة مدبولي 1998 — حقوق الطبع محفوظة لمكتبة مدبولي 1998",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-030": {
+    "rights_basis": "المركز القومي للترجمة (رقم 2467) — مؤلف معاصر وحقوق محفوظة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-031": {
+    "rights_basis": "أ.د. عبد الحليم نور الدين (توفي 2016 — حقوق محفوظة للورثة حتى 2066)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-032": {
+    "rights_basis": "كتاب معاصر (حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-033": {
+    "rights_basis": "د. حميدة القماطي (مؤلفة معاصرة — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-034": {
+    "rights_basis": "ترجمة حديثة — شريف الصيفي (حقوق محفوظة للناشر والمترجم)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-035": {
+    "rights_basis": "دار نهضة الشرق 2000 — حقوق الطبع والنشر محفوظة للناشر",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-036": {
+    "rights_basis": "طبعة معاصرة — حقوق محفوظة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-037": {
+    "rights_basis": "ترجمة حديثة (حقوق محفوظة للمترجم والناشر)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-038": {
+    "rights_basis": "د. سعاد ماهر (توفيت 1996 — حقوق محفوظة حتى 2046)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-039": {
+    "rights_basis": "أ.د. عبد العزيز صالح (توفي 2006 — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-040": {
+    "rights_basis": "أ.د. سيد توفيق (مؤلف معاصر/حديث — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-041": {
+    "rights_basis": "إيفان كونيج — ترجمة حديثة (حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-042": {
+    "rights_basis": "كتاب معاصر (حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-043": {
+    "rights_basis": "الأصل قديم لكن المترجم د. حسين مؤنس توفي 1996 (الترجمة العربية محمية حتى 2046)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-044": {
+    "rights_basis": "مكتبة الأنجلو المصرية — د. إبراهيم نصحي توفي 1991 (محمي حتى 2041)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-045": {
+    "rights_basis": "الهيئة المصرية العامة للكتاب 2003 — حقوق محفوظة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-046": {
+    "rights_basis": "مؤلف ومترجم معاصران — حقوق محفوظة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-047": {
+    "rights_basis": "دار مصر العربية — مؤلفان معاصران",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-048": {
+    "rights_basis": "د. لطفي عبد الوهاب يحيى (مؤلف حديث — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-049": {
+    "rights_basis": "طبعة 2000 — حقوق الطبع محفوظة للمؤلف",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-050": {
+    "rights_basis": "AUC Press / White Star (2001 — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-051": {
+    "rights_basis": "كلية الآثار جامعة القاهرة — مؤلف معاصر",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-052": {
+    "rights_basis": "ر. ت. راندل كلارك / ترجمة أحمد صليحة (حقوق محفوظة للناشر والمترجم)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-053": {
+    "rights_basis": "د. محمد عبد القادر (مؤلف حديث — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-054": {
+    "rights_basis": "دار المعرفة الجامعية 1992 — مؤلف معاصر",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-055": {
+    "rights_basis": "الهيئة العامة للكتاب / Gallimard 2000 — تحذير حقوق نشر صريح",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-056": {
+    "rights_basis": "د. عبد الرحمن — مؤلف معاصر (حقوق محفوظة) [ملاحظة: نسخة مصورة بـ CamScanner بجودة متوسطة]",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-057": {
+    "rights_basis": "جميع حقوق الطبع والنشر محفوظة للترجمة العربية 1998 (مراجعة د. جمال مختار)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-058": {
+    "rights_basis": "دار الفكر للدراسات والنشر 1995 — مؤلف ومترجم معاصران",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-059": {
+    "rights_basis": "مكتبة الأنجلو المصرية — د. إبراهيم نصحي توفي 1991 (محمي حتى 2041)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-060": {
+    "rights_basis": "دار النهضة العربية 1976 — المؤلف توفي في التسعينيات، حقوق محفوظة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-061": {
+    "rights_basis": "د. عبد المعطي شعراوي (توفي 2004 — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-062": {
+    "rights_basis": "Mohamed Saleh & Hourig Sourouzian (1987 — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-063": {
+    "rights_basis": "دار الفكر العربي 1997 — المؤلف توفي 1999 (محمي حتى 2049)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-064": {
+    "rights_basis": "د. ثروت عكاشة (توفي 2012 — حقوق محفوظة حتى 2062)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-065": {
+    "rights_basis": "المشروع القومي للترجمة 2005 / Copyright AUC Press 2001 — حقوق محفوظة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-066": {
+    "rights_basis": "د. عصمت نصار (مؤلف معاصر — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-067": {
+    "rights_basis": "دون ناردو — ترجمة حديثة (حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-068": {
+    "rights_basis": "إصدار رسمي حديث لوزارة الثقافة / المجلس الأعلى للآثار — حقوق محفوظة للجهة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-069": {
+    "rights_basis": "كتاب معاصر (حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-070": {
+    "rights_basis": "د. سمير أديب (مؤلف معاصر — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-071": {
+    "rights_basis": "تقديم جاب الله علي جاب الله — كتاب معاصر حقوقه محفوظة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-072": {
+    "rights_basis": "حسن صابر — دار المروج للنشر (حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-073": {
+    "rights_basis": "د. عبد الغفار شديد (مؤلف معاصر — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-074": {
+    "rights_basis": "مؤلف معاصر — حقوق نشر محفوظة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-075": {
+    "rights_basis": "المركز القومي للترجمة 2016 — Copyright Abdel Ghaffar Shedid All Rights Reserved",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-076": {
+    "rights_basis": "مؤلف معاصر — طبعة 1997، حقوق نشر محفوظة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-077": {
+    "rights_basis": "د. زاهي حواس (مؤلف معاصر — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-078": {
+    "rights_basis": "إصدار وزارة الدولة لشؤون الآثار 2012 — حقوق محفوظة للوزارة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-079": {
+    "rights_basis": "الجمعية المصرية لرعاية المواهب — مؤلف معاصر",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-080": {
+    "rights_basis": "مطابع المجلس الأعلى للآثار 1999 (رقم إيداع 3315/1999) — حقوق محفوظة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-081": {
+    "rights_basis": "إصدار حديث للمجلس الأعلى للآثار — حقوق محفوظة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-082": {
+    "rights_basis": "كتيب حديث مصور من مقتنيات المتحف المصري — حقوق محفوظة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-083": {
+    "rights_basis": "حقوق نشر صريحة لـ Thoth Artistic Production (2013 — ISBN 978-977-756-104-6)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-084": {
+    "rights_basis": "د. عزيز سوريال عطية توفي 1988 (محمي بحقوق المؤلف حتى 2038)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-085": {
+    "rights_basis": "طه باقر (توفي 1984 — حقوق محفوظة للورثة حتى 2034)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-086": {
+    "rights_basis": "أ.د. عبد العزيز صالح (توفي 2006 — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-087": {
+    "rights_basis": "موسوعة معاصرة (د. سمير أديب — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-088": {
+    "rights_basis": "أ.د. رمضان عبده علي (مؤلف معاصر — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-089": {
+    "rights_basis": "أستاذ بجامعة حلب — الطبعة الأولى دمشق 2010، حقوق محفوظة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-090": {
+    "rights_basis": "المشروع القومي للترجمة 2005 (رقم 924) — حقوق محفوظة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-091": {
+    "rights_basis": "محمد عرموش — مؤلف معاصر (حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-092": {
+    "rights_basis": "د. أمينة عبد الفتاح السوداني (مؤلفة حديثة — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-093": {
+    "rights_basis": "أ.د. عبد الحليم نور الدين (توفي 2016 — حقوق محفوظة للورثة حتى 2066)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-094": {
+    "rights_basis": "دار النفائس بيروت 2011 — جميع الحقوق محفوظة لدار النفائس",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-095": {
+    "rights_basis": "دار النهضة العربية بيروت — مؤلف معاصر",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-096": {
+    "rights_basis": "أ.د. عبد العزيز صالح (نسخة أخرى — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-097": {
+    "rights_basis": "أ.د. رمضان عبده علي (مؤلف معاصر — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-098": {
+    "rights_basis": "Raymond Faulkner — Griffith Institute (توفي 1982 — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-099": {
+    "rights_basis": "أ.د. محمد بيومي مهران (مؤلف حديث — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-100": {
+    "rights_basis": "James P. Allen — Cambridge University Press (2015 — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-101": {
+    "rights_basis": "Jaroslav Černý — Cambridge University Press 1976 (حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-102": {
+    "rights_basis": "د. أحمد أمين سليم (مؤلف معاصر — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-103": {
+    "rights_basis": "أ.د. عبد الحليم نور الدين (توفي 2016 — حقوق محفوظة للورثة حتى 2066)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-104": {
+    "rights_basis": "المكتب المصري لتوزيع المطبوعات 2002 — حقوق الطبع محفوظة للناشر",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-105": {
+    "rights_basis": "د. سمير أديب (مؤلف معاصر — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-106": {
+    "rights_basis": "سيريل ألدريد (توفي 1991 — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-107": {
+    "rights_basis": "د. عبد الرحمن أبو زيد (مؤلف معاصر — حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-108": {
+    "rights_basis": "المشروع القومي للترجمة 2006 (رقم 1002) — حقوق محفوظة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "cat-109": {
+    "rights_basis": "كتاب أكاديمي معاصر (حقوق محفوظة)",
+    "rights_verified": true,
+    "needs_rights_review": false
+  }
+}
