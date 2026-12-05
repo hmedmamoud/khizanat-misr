@@ -1,0 +1,4059 @@
+[
+  {
+    "id": "sh-17",
+    "title": "موسوعة مصر القديمة (ج17): الأدب المصري القديم — القصة والحكم والأمثال والرسائل",
+    "author": "د. سليم حسن",
+    "departmentId": "lang",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "encyclopedia",
+    "rights": "public_domain",
+    "year": "1945",
+    "publisher": "مكتبة الأسرة / الهيئة المصرية العامة للكتاب",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "سليم حسن",
+      "الأدب المصري القديم",
+      "الحكم والأمثال",
+      "قصص مصرية قديمة"
+    ],
+    "description": "الجزء السابع عشر من موسوعة مصر القديمة للعلامة سليم حسن، يجمع روائع الأدب المصري القديم في القصة والحكم والنصائح والرسائل الأدبية مع الشرح والتحليل التاريخي.",
+    "featured": true,
+    "pages": 426,
+    "sizeMB": 12.9,
+    "coverUrl": "/covers/sh-17.jpg",
+    "fileName": "17.الأدب المصرى القديم [فى القصة والحكم والأمثال والتأملات والرسائل الأدبية].pdf",
+    "originalSizeMB": 12.9
+  },
+  {
+    "id": "sh-18",
+    "title": "موسوعة مصر القديمة (ج18): الأدب المصري القديم — الشعر وفنونه والمسرح",
+    "author": "د. سليم حسن",
+    "departmentId": "lang",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "encyclopedia",
+    "rights": "public_domain",
+    "year": "1945",
+    "publisher": "مكتبة الأسرة / الهيئة المصرية العامة للكتاب",
+    "sites": [
+      "مصر القديمة",
+      "طيبة",
+      "أبيدوس"
+    ],
+    "tags": [
+      "سليم حسن",
+      "الشعر المصري القديم",
+      "المسرح الديني",
+      "الأناشيد"
+    ],
+    "description": "الجزء الثامن عشر من موسوعة مصر القديمة، يتناول الشعر الغنائي والديني وأناشيد الآلهة والملوك وبواكير الدراما والمسرح الديني في مصر الفرعونية.",
+    "featured": false,
+    "pages": 276,
+    "sizeMB": 12.3,
+    "coverUrl": "/covers/sh-18.jpg",
+    "fileName": "18.الأدب المصرى القديم [فى الشعر وفنونه والمسرحِ].pdf",
+    "originalSizeMB": 12.3
+  },
+  {
+    "id": "lang-drioton",
+    "title": "Annales du Service des Antiquités de l'Égypte (ASAE 40, 1940)",
+    "titleAr": "حوليات مصلحة الآثار المصرية — إيتيان دريوتون (1940)",
+    "author": "Étienne Drioton",
+    "departmentId": "lang",
+    "eraId": "pharaonic-all",
+    "language": "fr",
+    "type": "reference",
+    "rights": "public_domain",
+    "year": "1940",
+    "publisher": "Service des Antiquités de l'Égypte — Cairo",
+    "sites": [
+      "القاهرة",
+      "طيبة",
+      "سقارة"
+    ],
+    "tags": [
+      "دريوتون",
+      "ASAE",
+      "نصوص هيروغليفية",
+      "حوليات الآثار"
+    ],
+    "description": "المجلد الأربعون (الجزء الأول) من حوليات مصلحة الآثار المصرية لعام 1940 بإسهامات العالم الفرنسي إيتيان دريوتون مدير مصلحة الآثار المصرية الأسبق.",
+    "featured": false,
+    "pages": 219,
+    "sizeMB": 32.7,
+    "coverUrl": "/covers/lang-drioton.jpg",
+    "fileName": "Dritoon ASAE 40,1 (1940) LR.pdf",
+    "originalSizeMB": 44.8
+  },
+  {
+    "id": "lang-letters-dead",
+    "title": "Egyptian Letters to the Dead (Mainly from the Old and Middle Kingdoms)",
+    "titleAr": "رسائل المصريين القدماء إلى الموتى — جاردنر وزيته",
+    "author": "Sir Alan H. Gardiner & Kurt Sethe",
+    "departmentId": "lang",
+    "eraId": "old-kingdom",
+    "language": "en",
+    "type": "reference",
+    "rights": "public_domain",
+    "year": "1928",
+    "publisher": "Egypt Exploration Society — London",
+    "sites": [
+      "سقارة",
+      "الجيزة",
+      "قاو الكبير",
+      "أبيدوس"
+    ],
+    "tags": [
+      "رسائل إلى الموتى",
+      "جاردنر",
+      "كورت زيته",
+      "هيراطيقي"
+    ],
+    "description": "النشر العلمي الكلاسيكي لرسائل المصريين القدماء المكتوبة على أواني الفخار والكتان والموجهة لأرواح الموتى في الدولتين القديمة والوسطى.",
+    "featured": false,
+    "pages": 64,
+    "sizeMB": 28.1,
+    "coverUrl": "/covers/lang-letters-dead.jpg",
+    "fileName": "Gardiner, Alan H. and Kurt Sethe - Egyptian Letters to the Dead.pdf",
+    "originalSizeMB": 28.5
+  },
+  {
+    "id": "lang-late-stories",
+    "title": "Late-Egyptian Stories (Bibliotheca Aegyptiaca I)",
+    "titleAr": "قصص العصر المصري المتأخر — سير آلان جاردنر",
+    "author": "Sir Alan H. Gardiner",
+    "departmentId": "lang",
+    "eraId": "new-kingdom",
+    "language": "en",
+    "type": "reference",
+    "rights": "public_domain",
+    "year": "1932",
+    "publisher": "Fondation Égyptologique Reine Élisabeth — Brussels",
+    "sites": [
+      "طيبة",
+      "دير المدينة"
+    ],
+    "tags": [
+      "جاردنر",
+      "الأخوين",
+      "الأمير المسحور",
+      "ون آمون",
+      "هيروغليفي"
+    ],
+    "description": "النسخ الهيروغليفي المعتمد لأشهر قصص الدولة الحديثة (قصة الأخوين، صراع حورس وست، رحلة ون آمون، الأمير المسحور) من تحقيق سير آلان جاردنر.",
+    "featured": false,
+    "pages": 219,
+    "sizeMB": 12.4,
+    "coverUrl": "/covers/lang-late-stories.jpg",
+    "fileName": "Gardiner-Late-Egyptian-Stories-pdf.pdf",
+    "originalSizeMB": 17.4
+  },
+  {
+    "id": "lang-gardiner",
+    "title": "Egyptian Grammar: Being an Introduction to the Study of Hieroglyphs",
+    "titleAr": "قواعد اللغة المصرية القديمة (جاردنر — المرجع الكامل)",
+    "author": "Sir Alan H. Gardiner",
+    "departmentId": "lang",
+    "eraId": "middle-kingdom",
+    "language": "en",
+    "type": "reference",
+    "rights": "public_domain",
+    "year": "1957",
+    "publisher": "Griffith Institute, Oxford",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "جاردنر",
+      "هيروغليفي",
+      "المصرية الوسطى",
+      "قواعد اللغة"
+    ],
+    "description": "أهم كتاب مرجعي في تاريخ علم المصريات لتعلم اللغة المصرية الوسطى والخط الهيروغليفي، ويضم القواعد والتمارين وقائمة العلامات العالمية.",
+    "featured": true,
+    "pages": 684,
+    "sizeMB": 39.9,
+    "coverUrl": "/covers/lang-gardiner.jpg",
+    "fileName": "Gardiner. Egyptian Grammar.pdf",
+    "originalSizeMB": 42.9
+  },
+  {
+    "id": "lang-gutbub",
+    "title": "Les inscriptions dédicatoires du trésor dans le temple d'Edfou (BIFAO 52)",
+    "titleAr": "دراسة نصوص المعابد — مجلة المعهد الفرنسي BIFAO 52",
+    "author": "Adolphe Gutbub (IFAO)",
+    "departmentId": "lang",
+    "eraId": "greco-roman",
+    "language": "fr",
+    "type": "reference",
+    "rights": "open_access",
+    "year": "1953",
+    "publisher": "Institut français d'archéologie orientale (IFAO)",
+    "sites": [
+      "معبد إدفو",
+      "كوم أمبو"
+    ],
+    "tags": [
+      "IFAO",
+      "BIFAO",
+      "وصول مفتوح",
+      "معبد إدفو",
+      "نصوص بطلمية"
+    ],
+    "description": "بحث كلاسيكي منشور بنظام الوصول المفتوح عبر مجلة المعهد العلمي الفرنسي للآثار الشرقية بالقاهرة (BIFAO) حول النصوص الدينية والهيروغليفية.",
+    "featured": false,
+    "pages": 46,
+    "sizeMB": 3.9,
+    "coverUrl": "/covers/lang-gutbub.jpg",
+    "fileName": "Gutbub BiFAO 52.pdf",
+    "originalSizeMB": 4.0
+  },
+  {
+    "id": "lang-moller",
+    "title": "Hieratische Paläographie (Band I)",
+    "titleAr": "باليوجرافيا الخط الهيراطيقي — جورج مولر (المجلد الأول)",
+    "author": "Georg Möller",
+    "departmentId": "lang",
+    "eraId": "old-kingdom",
+    "language": "de",
+    "type": "dictionary",
+    "rights": "public_domain",
+    "year": "1909",
+    "publisher": "J. C. Hinrichs'sche Buchhandlung — Leipzig",
+    "sites": [
+      "أبو صير",
+      "سقارة",
+      "إلفنتين"
+    ],
+    "tags": [
+      "جورج مولر",
+      "هيراطيقي",
+      "باليوجرافيا",
+      "تطور الخط"
+    ],
+    "description": "المرجع التأسيسي الأول عالمياً لتطور أشكال العلامات الهيراطيقية ومقابلاتها الهيروغليفية من الدولة القديمة وحتى الأسرة الثامنة عشرة.",
+    "featured": false,
+    "pages": 110,
+    "sizeMB": 6.5,
+    "coverUrl": "/covers/lang-moller.jpg",
+    "fileName": "Möller I-1.pdf",
+    "originalSizeMB": 6.5
+  },
+  {
+    "id": "lang-signlist",
+    "title": "Gardiner's Sign List (قائمة العلامات الهيروغليفية)",
+    "titleAr": "قائمة جاردنر للعلامات الهيروغليفية المصنّفة",
+    "author": "Sir Alan H. Gardiner",
+    "departmentId": "lang",
+    "eraId": "pharaonic-all",
+    "language": "en",
+    "type": "dictionary",
+    "rights": "public_domain",
+    "year": "1957",
+    "publisher": "Griffith Institute, Oxford",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "قائمة جاردنر",
+      "Sign List",
+      "هيروغليفي",
+      "علامات"
+    ],
+    "description": "مستخرج مستقل وسريع التصفح لقائمة جاردنر القياسية للعلامات الهيروغليفية (من A إلى Z) مع الرموز الصوتية والمخصصات لكل علامة.",
+    "featured": false,
+    "pages": 108,
+    "sizeMB": 11.5,
+    "coverUrl": "/covers/lang-signlist.jpg",
+    "fileName": "Sign List (Gardiner).pdf",
+    "originalSizeMB": 11.5
+  },
+  {
+    "id": "lang-westcar",
+    "title": "Papyrus Westcar — Hieroglyphic Transcription & Text",
+    "titleAr": "نص بردية وستكار (قصص السحرة في بلاط الملك خوفو)",
+    "author": "نصوص مصرية قديمة (طبعة أكاديمية)",
+    "departmentId": "lang",
+    "eraId": "middle-kingdom",
+    "language": "en",
+    "type": "reference",
+    "rights": "public_domain",
+    "year": "1950",
+    "publisher": "النص الهيروغليفي الأكاديمي",
+    "sites": [
+      "الجيزة",
+      "منف",
+      "هليوبوليس"
+    ],
+    "tags": [
+      "بردية وستكار",
+      "الملك خوفو",
+      "المصرية الوسطى",
+      "نصوص"
+    ],
+    "description": "النص الهيروغليفي المنسوخ لبردية وستكار الشهيرة التي تروي عجائب السحرة أمام الملك خوفو وبشارة ولادة ملوك الأسرة الخامسة.",
+    "featured": false,
+    "pages": 59,
+    "sizeMB": 0.4,
+    "coverUrl": "/covers/lang-westcar.jpg",
+    "fileName": "Westcar.pdf",
+    "originalSizeMB": 0.5
+  },
+  {
+    "id": "lang-two-brothers",
+    "title": "حكاية الأخوين (بردية أوربيني بالمتحف البريطاني — النص الهيراطيقي والنسخ الهيروغليفي)",
+    "author": "طبعة أرشيف الإنترنت الكلاسيكية",
+    "departmentId": "lang",
+    "eraId": "new-kingdom",
+    "language": "en",
+    "type": "reference",
+    "rights": "public_domain",
+    "year": "1910",
+    "publisher": "Internet Archive Classic Edition",
+    "sites": [
+      "طيبة",
+      "المتحف البريطاني"
+    ],
+    "tags": [
+      "قصة الأخوين",
+      "بردية أوربيني",
+      "هيراطيقي",
+      "أدب مصري"
+    ],
+    "description": "نشر كلاسيكي لبردية قصة الأخوين (أنوبيس وباتا) يضم النص الهيراطيقي الأصلي مع النسخ الهيروغليفي المقابل للدراسة اللغوية.",
+    "featured": false,
+    "pages": 196,
+    "sizeMB": 4.7,
+    "coverUrl": "/covers/lang-two-brothers.jpg",
+    "fileName": "حكاية الأخوين قصة خيالية لمصر القديمة برد يلحروف الهيراطيقية بالمتحف البريطاني النص الهيراطيقي النسخ الهيروغليفي 2.pdf",
+    "originalSizeMB": 4.7
+  },
+  {
+    "id": "lang-demotic-isac",
+    "title": "Thus Wrote 'Onchsheshonqy: An Introductory Grammar of Demotic (SAOC 45)",
+    "titleAr": "مدخل إلى قواعد اللغة الديموطيقية — جانيت جونسون (جامعة شيكاغو)",
+    "author": "Janet H. Johnson (Oriental Institute / ISAC)",
+    "departmentId": "lang",
+    "eraId": "greco-roman",
+    "language": "en",
+    "type": "book",
+    "rights": "open_access",
+    "year": "2000",
+    "publisher": "The Oriental Institute of the University of Chicago (Open Access)",
+    "sites": [
+      "مصر القديمة",
+      "العصر المتأخر والبطلمي"
+    ],
+    "tags": [
+      "ديموطيقي",
+      "جامعة شيكاغو",
+      "وصول مفتوح",
+      "Janet Johnson",
+      "SAOC 45"
+    ],
+    "description": "أفضل كتاب عالمي لتعلم قواعد الخط الديموطيقي للمبتدئين والباحثين، منشور مجاناً ورسمياً بنظام الوصول المفتوح من المعهد الشرقي بجامعة شيكاغو.",
+    "featured": true,
+    "pages": 126,
+    "sizeMB": 1.6,
+    "coverUrl": "/covers/lang-demotic-isac.jpg",
+    "fileName": "ديموطيقي 3.pdf",
+    "originalSizeMB": 1.7
+  },
+  {
+    "id": "lang-wb-dict",
+    "title": "Wörterbuch der ägyptischen Sprache (قاموس برلين — المجلد الأول والمقدمة)",
+    "titleAr": "قاموس برلين الكبير للغة المصرية القديمة (إرمان وجرابو)",
+    "author": "Adolf Erman & Hermann Grapow",
+    "departmentId": "lang",
+    "eraId": "pharaonic-all",
+    "language": "de",
+    "type": "dictionary",
+    "rights": "public_domain",
+    "year": "1926",
+    "publisher": "Akademie-Verlag — Berlin",
+    "sites": [
+      "برلين",
+      "مصر القديمة"
+    ],
+    "tags": [
+      "قاموس برلين",
+      "Wb",
+      "أدولف إرمان",
+      "هيرمان جرابو",
+      "معجم"
+    ],
+    "description": "أضخم معجم علمي في تاريخ علم المصريات (قاموس برلين Wb)؛ يعرض هذا المدخل مقدمة المجلد الأول وحرف الألف من أصل 29 ملفاً تغطي الأجزاء الستة في الأرشيف.",
+    "featured": true,
+    "pages": 22,
+    "sizeMB": 1.2,
+    "coverUrl": "/covers/lang-wb-dict.jpg",
+    "fileName": "Wb.I-Vorwort-A.pdf",
+    "originalSizeMB": 1.2
+  },
+  {
+    "id": "lang-sobhy",
+    "title": "كتاب قواعد اللغة المصرية القديمة (للمدارس والجامعات)",
+    "author": "د. جورجي صبحي بك",
+    "departmentId": "lang",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "public_domain",
+    "year": "1925",
+    "publisher": "مطبعة المعهد العلمي الفرنسي / القاهرة",
+    "sites": [
+      "القاهرة",
+      "مصر القديمة"
+    ],
+    "tags": [
+      "جورجي صبحي",
+      "قواعد الهيروغليفية",
+      "رواد علم المصريات"
+    ],
+    "description": "من أوائل الكتب الرائدة باللغة العربية في شرح قواعد اللغة المصرية القديمة والخط الهيروغليفي بقلم العالم المصري الكبير د. جورجي صبحي (توفي 1964).",
+    "featured": false,
+    "pages": 261,
+    "sizeMB": 10.4,
+    "coverUrl": "/covers/lang-sobhy.jpg",
+    "fileName": "قواعد اللغة المصريه. جورجي صبحي.pdf",
+    "originalSizeMB": 10.9
+  },
+  {
+    "id": "lang-zekry",
+    "title": "مفتاح اللغة المصرية القديمة",
+    "author": "أنطون زكري",
+    "departmentId": "lang",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "public_domain",
+    "year": "1922",
+    "publisher": "مطبعة المعارف ومكتبتها بمصر",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "أنطون زكري",
+      "هيروغليفي",
+      "تعلم المصرية القديمة"
+    ],
+    "description": "عمل تأسيسي كلاسيكي مبكر للمؤرخ واللغوي أنطون زكري (توفي 1950) يقدّم مفتاحاً ميسّراً لقراءة النقوش الهيروغليفية ومفرداتها باللغة العربية.",
+    "featured": false,
+    "pages": 159,
+    "sizeMB": 3.6,
+    "coverUrl": "/covers/lang-zekry.jpg",
+    "fileName": "مفتاح اللغة المصرية القديمة 3.pdf",
+    "originalSizeMB": 3.6
+  },
+  {
+    "id": "arch-sphinx",
+    "title": "أبو الهول: تاريخه في ضوء الكشوف الحديثة",
+    "author": "د. سليم حسن",
+    "departmentId": "arch",
+    "eraId": "old-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "public_domain",
+    "year": "1951",
+    "publisher": "دار المعارف / مكتبة الأسرة",
+    "sites": [
+      "الجيزة",
+      "هضبة الأهرام",
+      "معبد أبو الهول"
+    ],
+    "tags": [
+      "أبو الهول",
+      "سليم حسن",
+      "حفائر الجيزة",
+      "الدولة القديمة"
+    ],
+    "description": "المرجع الكلاسيكي الذي دوّن فيه عالم الآثار المصري سليم حسن نتائج حفائره التاريخية الكبرى حول تمثال أبو الهول ولوحة الحلم وتطور عبادته عبر العصور.",
+    "featured": true,
+    "pages": 208,
+    "sizeMB": 8.9,
+    "coverUrl": "/covers/arch-sphinx.jpg",
+    "fileName": "أبو الهول.pdf",
+    "originalSizeMB": 9.2
+  },
+  {
+    "id": "sh-01",
+    "title": "موسوعة مصر القديمة (ج1): من ما قبل التاريخ إلى نهاية العصر الإهناسي",
+    "author": "د. سليم حسن",
+    "departmentId": "history",
+    "eraId": "old-kingdom",
+    "language": "ar",
+    "type": "encyclopedia",
+    "rights": "public_domain",
+    "year": "1940",
+    "publisher": "مطبعة كوستاتسوماس / الهيئة المصرية العامة للكتاب",
+    "sites": [
+      "منف",
+      "سقارة",
+      "الجيزة",
+      "أبيدوس",
+      "إهناسيا"
+    ],
+    "tags": [
+      "سليم حسن",
+      "موسوعة مصر القديمة",
+      "الدولة القديمة",
+      "بناة الأهرام"
+    ],
+    "description": "المجلد الأول من أعظم موسوعة عربية في تاريخ مصر الفرعونية؛ يغطي عصور ما قبل التاريخ وتوحيد القطرين وعصر بناة الأهرام حتى نهاية العصر الإهناسي.",
+    "featured": true,
+    "pages": 472,
+    "sizeMB": 6.8,
+    "coverUrl": "/covers/sh-01.jpg",
+    "fileName": "1.فى عصر ما قبل التاريخ الى نهاية العصر الإهناسى.pdf",
+    "originalSizeMB": 7.0
+  },
+  {
+    "id": "sh-02",
+    "title": "موسوعة مصر القديمة (ج2): الدولة القديمة وعصر الانتقال الأول",
+    "author": "د. سليم حسن",
+    "departmentId": "history",
+    "eraId": "old-kingdom",
+    "language": "ar",
+    "type": "encyclopedia",
+    "rights": "public_domain",
+    "year": "1941",
+    "publisher": "الهيئة المصرية العامة للكتاب",
+    "sites": [
+      "سقارة",
+      "الجيزة",
+      "منف",
+      "دهشور"
+    ],
+    "tags": [
+      "سليم حسن",
+      "موسوعة مصر القديمة",
+      "الدولة القديمة"
+    ],
+    "description": "المجلد الثاني من موسوعة مصر القديمة للعلامة د. سليم حسن، يواصل توثيق حضارة الدولة القديمة ومظاهرها السياسية والاجتماعية والدينية.",
+    "featured": false,
+    "pages": 430,
+    "sizeMB": 11.1,
+    "coverUrl": "/covers/sh-02.jpg",
+    "fileName": "185 (1)_250203_053751.pdf",
+    "originalSizeMB": 11.1
+  },
+  {
+    "id": "sh-03",
+    "title": "موسوعة مصر القديمة (ج3): تاريخ الدولة الوسطى ومدنيتها وعلاقاتها الخارجية",
+    "author": "د. سليم حسن",
+    "departmentId": "history",
+    "eraId": "middle-kingdom",
+    "language": "ar",
+    "type": "encyclopedia",
+    "rights": "public_domain",
+    "year": "1942",
+    "publisher": "مطبعة كوستاتسوماس / الهيئة العامة للكتاب",
+    "sites": [
+      "اللشت",
+      "الفيوم",
+      "النوبة",
+      "بني حسن"
+    ],
+    "tags": [
+      "سليم حسن",
+      "الدولة الوسطى",
+      "سنوسرت",
+      "أمنمحات",
+      "النوبة"
+    ],
+    "description": "يتناول عصر الرخاء الاقتصادي في الدولة الوسطى والأسرة الثانية عشرة، وعلاقات مصر التاريخية بالسودان والنوبة والأقطار الآسيوية.",
+    "featured": false,
+    "pages": 623,
+    "sizeMB": 9.8,
+    "coverUrl": "/covers/sh-03.jpg",
+    "fileName": "3.فى تاريخ الدولة الوسطى ومدنيتها وعلاقتها بالسودان والأقطار الأسيوية والعربية.pdf",
+    "originalSizeMB": 10.1
+  },
+  {
+    "id": "sh-04",
+    "title": "موسوعة مصر القديمة (ج4): عصر الهكسوس وتأسيس الإمبراطورية",
+    "author": "د. سليم حسن",
+    "departmentId": "history",
+    "eraId": "new-kingdom",
+    "language": "ar",
+    "type": "encyclopedia",
+    "rights": "public_domain",
+    "year": "1944",
+    "publisher": "الهيئة المصرية العامة للكتاب",
+    "sites": [
+      "أواريس",
+      "طيبة",
+      "الكرنك",
+      "الدير البحري"
+    ],
+    "tags": [
+      "سليم حسن",
+      "الهكسوس",
+      "أحمس",
+      "حتشبسوت",
+      "تحتمس الثالث"
+    ],
+    "description": "يؤرخ لحرب التحرير ضد الهكسوس بقيادة أمراء طيبة، وتأسيس الأسرة الثامنة عشرة وبداية عصر الإمبراطورية المصرية الذهبي.",
+    "featured": false,
+    "pages": 736,
+    "sizeMB": 6.7,
+    "coverUrl": "/covers/sh-04.jpg",
+    "fileName": "موسوعة_مصر_القديمة_(الجزء_الرابع).pdf",
+    "originalSizeMB": 6.8
+  },
+  {
+    "id": "sh-05",
+    "title": "موسوعة مصر القديمة (ج5): عصر أخناتون وتوت عنخ آمون ونهاية الأسرة 18",
+    "author": "د. سليم حسن",
+    "departmentId": "history",
+    "eraId": "new-kingdom",
+    "language": "ar",
+    "type": "encyclopedia",
+    "rights": "public_domain",
+    "year": "1946",
+    "publisher": "الهيئة المصرية العامة للكتاب",
+    "sites": [
+      "تل العمارنة",
+      "طيبة",
+      "وادي الملوك"
+    ],
+    "tags": [
+      "سليم حسن",
+      "أخناتون",
+      "توت عنخ آمون",
+      "العمارنة",
+      "حورمحب"
+    ],
+    "description": "توثيق موسوعي لثورة أخناتون الدينية في تل العمارنة، وعهد توت عنخ آمون واكتشاف مقبرته، وإصلاحات حورمحب في نهاية الأسرة الثامنة عشرة.",
+    "featured": true,
+    "pages": 584,
+    "sizeMB": 3.3,
+    "coverUrl": "/covers/sh-05.jpg",
+    "fileName": "موسوعة_مصر_القديمة_(الجزء_الخامس).pdf",
+    "originalSizeMB": 38.3
+  },
+  {
+    "id": "sh-06",
+    "title": "موسوعة مصر القديمة (ج6): عصر رمسيس الثاني وقيام الإمبراطورية الثانية",
+    "author": "د. سليم حسن",
+    "departmentId": "history",
+    "eraId": "new-kingdom",
+    "language": "ar",
+    "type": "encyclopedia",
+    "rights": "public_domain",
+    "year": "1948",
+    "publisher": "مطبعة مصر / الهيئة العامة للكتاب",
+    "sites": [
+      "أبو سمبل",
+      "الرمسيوم",
+      "بر رعمسيس",
+      "قادش"
+    ],
+    "tags": [
+      "سليم حسن",
+      "رمسيس الثاني",
+      "معركة قادش",
+      "الأسرة 19"
+    ],
+    "description": "يغطي حكم رمسيس الثاني ومعركة قادش وأول معاهدة سلام دولية في التاريخ ومنجزاته المعمارية الخالدة في أبو سمبل وطيبة والدلتا.",
+    "featured": true,
+    "pages": 792,
+    "sizeMB": 18.2,
+    "coverUrl": "/covers/sh-06.jpg",
+    "fileName": "6.عصر رعمسيس الثانى وقيام الأمبراطورية الثانية.pdf",
+    "originalSizeMB": 18.3
+  },
+  {
+    "id": "sh-07",
+    "title": "موسوعة مصر القديمة (ج7): عصر مرنبتاح ورمسيس الثالث ولمحة في تاريخ ليبيا",
+    "author": "د. سليم حسن",
+    "departmentId": "history",
+    "eraId": "new-kingdom",
+    "language": "ar",
+    "type": "encyclopedia",
+    "rights": "public_domain",
+    "year": "1949",
+    "publisher": "الهيئة المصرية العامة للكتاب",
+    "sites": [
+      "مدينة هابو",
+      "البر الغربي",
+      "الدلتا"
+    ],
+    "tags": [
+      "سليم حسن",
+      "مرنبتاح",
+      "رمسيس الثالث",
+      "شعوب البحر",
+      "مدينة هابو"
+    ],
+    "description": "يرصد صد غزوات شعوب البحر والقبائل الليبية في عهدي مرنبتاح ورمسيس الثالث، وأهم نقوش معبد مدينة هابو وبردية هاريس الكبرى.",
+    "featured": false,
+    "pages": 698,
+    "sizeMB": 10.6,
+    "coverUrl": "/covers/sh-07.jpg",
+    "fileName": "7.عصر مرنبتاح ورعمسيس الثالث ولمحة فى تاريخ لوبية.pdf",
+    "originalSizeMB": 11.2
+  },
+  {
+    "id": "sh-08",
+    "title": "موسوعة مصر القديمة (ج8): نهاية عصر الرعامسة وقيام دولة الكهنة بطيبة (الأسرة 21)",
+    "author": "د. سليم حسن",
+    "departmentId": "history",
+    "eraId": "new-kingdom",
+    "language": "ar",
+    "type": "encyclopedia",
+    "rights": "public_domain",
+    "year": "1950",
+    "publisher": "الهيئة المصرية العامة للكتاب",
+    "sites": [
+      "تانيس",
+      "طيبة",
+      "الدير البحري"
+    ],
+    "tags": [
+      "سليم حسن",
+      "الرعامسة",
+      "الأسرة 21",
+      "خبيئة المومياوات",
+      "تانيس"
+    ],
+    "description": "يتناول أواخر عصر الرعامسة، وانقسام الحكم بين ملوك تانيس في الشمال وكهنة آمون في طيبة، وقصة إنقاذ المومياوات الملكية في الخبيئة.",
+    "featured": false,
+    "pages": 858,
+    "sizeMB": 17.8,
+    "coverUrl": "/covers/sh-08.jpg",
+    "fileName": "8.نهاية عصر الرعامسة وقيام دولة الكهنة بطيبة فى عهد الأسرة 21.pdf",
+    "originalSizeMB": 17.9
+  },
+  {
+    "id": "sh-09",
+    "title": "موسوعة مصر القديمة (ج9): حكم الأسرة الليبية حتى بداية العهد الكوشي",
+    "author": "د. سليم حسن",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "encyclopedia",
+    "rights": "public_domain",
+    "year": "1951",
+    "publisher": "الهيئة المصرية العامة للكتاب",
+    "sites": [
+      "تل بسطة",
+      "تانيس",
+      "منف",
+      "طيبة"
+    ],
+    "tags": [
+      "سليم حسن",
+      "شيشنق",
+      "الأسرة 22",
+      "العصر المتأخر"
+    ],
+    "description": "يستعرض عهد الملك شيشنق الأول وملوك الأسرتين 22 و23 حتى مطلع الأسرة الخامسة والعشرين وعلاقات مصر ببلاد الشام وجوارها.",
+    "featured": false,
+    "pages": 679,
+    "sizeMB": 12.8,
+    "coverUrl": "/covers/sh-09.jpg",
+    "fileName": "9.نهاية الأسرة 21 وحكم دولة اللوبيين لمصر حتى بداية العهد الأثيوبى ولمحة فى تاريخ العبرانيين.pdf",
+    "originalSizeMB": 12.8
+  },
+  {
+    "id": "sh-12",
+    "title": "موسوعة مصر القديمة (ج12): عصر النهضة الصاوية ولمحة في تاريخ الإغريق",
+    "author": "د. سليم حسن",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "encyclopedia",
+    "rights": "public_domain",
+    "year": "1955",
+    "publisher": "الهيئة المصرية العامة للكتاب",
+    "sites": [
+      "صا الحجر",
+      "منف",
+      "نقراطيس"
+    ],
+    "tags": [
+      "سليم حسن",
+      "الأسرة 26",
+      "بسماتيك",
+      "النهضة الصاوية",
+      "الإغريق"
+    ],
+    "description": "يؤرخ لعصر النهضة الفنية والثقافية في الأسرة السادسة والعشرين (العصر الصاوي) وبداية الاحتكاك الحضاري الواسع بين مصر وبلاد الإغريق.",
+    "featured": false,
+    "pages": 598,
+    "sizeMB": 2.9,
+    "coverUrl": "/covers/sh-12.jpg",
+    "fileName": "12.عصر النهضة المصرية ولمحة فى تاريخ الإغريق.pdf",
+    "originalSizeMB": 36.8
+  },
+  {
+    "id": "hist-akhenaten",
+    "title": "إخناتون",
+    "author": "د. عبد المنعم أبو بكر",
+    "departmentId": "history",
+    "eraId": "new-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "public_domain",
+    "year": "1961",
+    "publisher": "المكتبة الثقافية (العدد 35) — دار القلم",
+    "sites": [
+      "تل العمارنة",
+      "أخت آتون",
+      "طيبة"
+    ],
+    "tags": [
+      "أخناتون",
+      "عبد المنعم أبو بكر",
+      "آتون",
+      "المكتبة الثقافية"
+    ],
+    "description": "دراسة مركّزة وعميقة بقلم رائد الآثار المصرية د. عبد المنعم أبو بكر (توفي 1976) حول شخصية أخناتون ودعوته الدينية والفنية في تل العمارنة.",
+    "featured": false,
+    "pages": 66,
+    "sizeMB": 3.3,
+    "coverUrl": "/covers/hist-akhenaten.jpg",
+    "fileName": "إخناتون.pdf",
+    "originalSizeMB": 3.3
+  },
+  {
+    "id": "hist-medicine",
+    "title": "الطب والتحنيط في عهد الفراعنة",
+    "author": "د. يوليوس جياد ود. لويس ريتر (تعريب أنطون زكري)",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "public_domain",
+    "year": "1926",
+    "publisher": "مطبعة التوفيق بمصر",
+    "sites": [
+      "طيبة",
+      "منف"
+    ],
+    "tags": [
+      "الطب المصري القديم",
+      "التحنيط",
+      "البرديات الطبية",
+      "أنطون زكري"
+    ],
+    "description": "كتاب كلاسيكي نادر عرّبه أنطون زكري (توفي 1950) يتناول البرديات الطبية وممارسات الأطباء وأسرار وخطوات التحنيط في مصر القديمة.",
+    "featured": false,
+    "pages": 216,
+    "sizeMB": 21.8,
+    "coverUrl": "/covers/hist-medicine.jpg",
+    "fileName": "الطب والتحنيط فى عهد الفراعنة [الطب.د.يوليوس جياد-التحنيط.د.لويس ريتر] تعريب(أنطون زكرى).pdf",
+    "originalSizeMB": 21.8
+  },
+  {
+    "id": "hist-fakhry",
+    "title": "مصر الفرعونية: موجز تاريخ مصر منذ أقدم العصور حتى عام 332 ق.م",
+    "author": "د. أحمد فخري",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "public_domain",
+    "year": "1957",
+    "publisher": "مكتبة الأنجلو المصرية",
+    "sites": [
+      "الجيزة",
+      "دهشور",
+      "الواحات",
+      "طيبة",
+      "سقارة"
+    ],
+    "tags": [
+      "أحمد فخري",
+      "مصر الفرعونية",
+      "تاريخ مصر القديم",
+      "الأهرامات"
+    ],
+    "description": "أحد أمتع وأدق الكتب التأسيسية في تاريخ مصر القديمة بقلم العلامة الآثاري د. أحمد فخري (توفي 1973)، جامعاً بين الرصانة العلمية وسلاسة العرض.",
+    "featured": true,
+    "pages": 405,
+    "sizeMB": 10.2,
+    "coverUrl": "/covers/hist-fakhry.jpg",
+    "fileName": "مصر الفرعونيه د احمد فخري.pdf",
+    "originalSizeMB": 10.6
+  },
+  {
+    "id": "rel-horus-edfu",
+    "title": "The Myth of Horus at Edfu: The Triumph of Horus over His Enemies (JEA 1942–1944)",
+    "titleAr": "أسطورة انتصار حورس في معبد إدفو — بلاكمان وفيرمان",
+    "author": "A. M. Blackman & H. W. Fairman",
+    "departmentId": "religion",
+    "eraId": "greco-roman",
+    "language": "en",
+    "type": "reference",
+    "rights": "public_domain",
+    "year": "1942",
+    "publisher": "The Journal of Egyptian Archaeology (Vols. 28–30)",
+    "sites": [
+      "معبد إدفو",
+      "أسوان"
+    ],
+    "tags": [
+      "حورس",
+      "ست",
+      "معبد إدفو",
+      "الدراما المقدسة",
+      "JEA"
+    ],
+    "description": "الدراسة الكلاسيكية الأشهر لترجمة وتحليل نص «الدراما المقدسة لانتصار حورس على أعدائه» المنقوش على جدران معبد إدفو.",
+    "featured": false,
+    "pages": 67,
+    "sizeMB": 5.5,
+    "coverUrl": "/covers/rel-horus-edfu.jpg",
+    "fileName": "The Myth of Horus at Edfu II. C. The Triumph of Horus over His Enemies, A Sacred Drama (all volumes) - A. M. Blackman and H. W. Fairman - The Journal of Egyptian Archaeology (1942-dec vol. 28 to 1944-dec vol. 30).pdf",
+    "originalSizeMB": 5.5
+  },
+  {
+    "id": "rel-steindorff-1923",
+    "title": "ديانة قدماء المصريين (الطبعة الأولى 1923)",
+    "author": "الأستاذ جورج إشتيندورف (تعريب د. سليم حسن)",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "public_domain",
+    "year": "1923",
+    "publisher": "مطبعة المعارف بشارع الفجالة بمصر",
+    "sites": [
+      "هليوبوليس",
+      "منف",
+      "طيبة",
+      "أبيدوس"
+    ],
+    "tags": [
+      "سليم حسن",
+      "إشتيندورف",
+      "الديانة المصرية",
+      "طبعة 1923 نادرة"
+    ],
+    "description": "طبعة تاريخية نادرة (1923) من مكتبة الجامعة الأمريكية ببيروت لمحاضرات عالم المصريات الألماني جورج إشتيندورف بتعريب العلامة سليم حسن في بدايات مسيرته.",
+    "featured": true,
+    "pages": 164,
+    "sizeMB": 53.7,
+    "coverUrl": "/covers/rel-steindorff-1923.jpg",
+    "fileName": "ديانة قدماء المصريين 2.pdf",
+    "originalSizeMB": 80.9
+  },
+  {
+    "id": "sh-14",
+    "title": "موسوعة مصر القديمة (ج14): الإسكندر الأكبر وبداية عهد البطالمة",
+    "author": "د. سليم حسن",
+    "departmentId": "greco-roman",
+    "eraId": "greco-roman",
+    "language": "ar",
+    "type": "encyclopedia",
+    "rights": "public_domain",
+    "year": "1957",
+    "publisher": "الهيئة المصرية العامة للكتاب",
+    "sites": [
+      "الإسكندرية",
+      "واحة سيوة",
+      "منف"
+    ],
+    "tags": [
+      "الإسكندر الأكبر",
+      "البطالمة",
+      "بطليموس الأول",
+      "سليم حسن"
+    ],
+    "description": "يوثّق دخول الإسكندر الأكبر مصر وزيارته لمعبد آمون بسيوة وتأسيس مدينة الإسكندرية وقيام دولة البطالمة.",
+    "featured": true,
+    "pages": 746,
+    "sizeMB": 11.1,
+    "coverUrl": "/covers/sh-14.jpg",
+    "fileName": "موسوعة_مصر_القديمة_(الجزء_الرابع_عشر).pdf",
+    "originalSizeMB": 23.1
+  },
+  {
+    "id": "sh-15",
+    "title": "موسوعة مصر القديمة (ج15): من أواخر بطليموس الثاني إلى بطليموس الرابع",
+    "author": "د. سليم حسن",
+    "departmentId": "greco-roman",
+    "eraId": "greco-roman",
+    "language": "ar",
+    "type": "encyclopedia",
+    "rights": "public_domain",
+    "year": "1958",
+    "publisher": "الهيئة المصرية العامة للكتاب",
+    "sites": [
+      "الإسكندرية",
+      "إدفو",
+      "الفيوم"
+    ],
+    "tags": [
+      "البطالمة",
+      "مكتبة الإسكندرية",
+      "معركة رفح",
+      "سليم حسن"
+    ],
+    "description": "يتناول ذروة القوة الثقافية والسياسية لمملكة البطالمة وازدهار مكتبة الإسكندرية ومشاركة المصريين في معركة رفح.",
+    "featured": false,
+    "pages": 588,
+    "sizeMB": 3.6,
+    "coverUrl": "/covers/sh-15.jpg",
+    "fileName": "موسوعة_مصر_القديمة_(الجزء_الخامس_عشر).pdf",
+    "originalSizeMB": 3.7
+  },
+  {
+    "id": "sh-16",
+    "title": "موسوعة مصر القديمة (ج16): بطليموس الخامس – السابع وعبادة الحيوان",
+    "author": "د. سليم حسن",
+    "departmentId": "greco-roman",
+    "eraId": "greco-roman",
+    "language": "ar",
+    "type": "encyclopedia",
+    "rights": "public_domain",
+    "year": "1960",
+    "publisher": "الهيئة المصرية العامة للكتاب",
+    "sites": [
+      "رشيد",
+      "منف",
+      "سقارة",
+      "الإسكندرية"
+    ],
+    "tags": [
+      "حجر رشيد",
+      "بطليموس الخامس",
+      "عبادة الحيوان",
+      "سليم حسن"
+    ],
+    "description": "يعرض مرسوم منف الشهير (حجر رشيد) في عهد بطليموس الخامس، وأوضاع مصر البطلمية، مع دراسة مستفيضة لظاهرة تقديس الحيوانات في العهود المتأخرة.",
+    "featured": false,
+    "pages": 972,
+    "sizeMB": 19.9,
+    "coverUrl": "/covers/sh-16.jpg",
+    "fileName": "16.من عهد بطليموس الخامس إلى نهاية عهد بطليموس السابع مع فصل فى عبادة الحيوان فى العهود المتأخرة.pdf",
+    "originalSizeMB": 20.0
+  },
+  {
+    "id": "gr-herakles",
+    "title": "Euripides: Herakles — Text und Commentar (Berlin, 1889)",
+    "titleAr": "يوربيديس: مسرحية هرقل (النص والشرح الكلاسيكي — برلين 1889)",
+    "author": "Ulrich von Wilamowitz-Moellendorff",
+    "departmentId": "greco-roman",
+    "eraId": "greco-roman",
+    "language": "de",
+    "type": "reference",
+    "rights": "public_domain",
+    "year": "1889",
+    "publisher": "Weidmannsche Buchhandlung — Berlin",
+    "sites": [
+      "أثينا",
+      "حوض المتوسط"
+    ],
+    "tags": [
+      "يوربيديس",
+      "هرقل",
+      "الأدب الكلاسيكي",
+      "طبعة 1889"
+    ],
+    "description": "الطبعة الأكاديمية الكلاسيكية التاريخية لعالم الفيلولوجيا الألماني فيلاموفيتس (برلين 1889) لنص وشرح مسرحية «هرقل» ليوربيديس.",
+    "featured": false,
+    "pages": 317,
+    "sizeMB": 14.0,
+    "coverUrl": "/covers/gr-herakles.jpg",
+    "fileName": "هرقل 2.pdf",
+    "originalSizeMB": 14.0
+  },
+  {
+    "id": "isl-atlas",
+    "title": "أطلس الفنون الزخرفية والتصاوير الإسلامية",
+    "author": "أ.د. زكي محمد حسن",
+    "departmentId": "islamic",
+    "eraId": "islamic",
+    "language": "ar",
+    "type": "reference",
+    "rights": "public_domain",
+    "year": "1956",
+    "publisher": "جامعة بغداد / مطبعة الرابطة",
+    "sites": [
+      "القاهرة التاريخية",
+      "الفسطاط",
+      "المتحف الإسلامي"
+    ],
+    "tags": [
+      "زكي محمد حسن",
+      "الفن الإسلامي",
+      "الزخرفة",
+      "المنمنمات"
+    ],
+    "description": "أطلس مصوّر نادر وفريد لرائد دراسات الفنون الإسلامية د. زكي محمد حسن (توفي 1957)، يجمع روائع الزخرفة والتصوير والتحف الإسلامية.",
+    "featured": true,
+    "pages": 581,
+    "sizeMB": 75.3,
+    "coverUrl": "/covers/isl-atlas.jpg",
+    "fileName": "أطلس الفنون الزخرفية والتصاوير الإسلامية.pdf",
+    "originalSizeMB": 78.6
+  },
+  {
+    "id": "isl-ibn-hisham",
+    "title": "السيرة النبوية لابن هشام",
+    "author": "أبو محمد عبد الملك بن هشام المعافري (ت 218 هـ)",
+    "departmentId": "islamic",
+    "eraId": "islamic",
+    "language": "ar",
+    "type": "book",
+    "rights": "public_domain",
+    "year": "1936",
+    "publisher": "طبعة تراثية قديمة",
+    "sites": [
+      "مكة",
+      "المدينة المنورة",
+      "الجزيرة العربية"
+    ],
+    "tags": [
+      "ابن هشام",
+      "التاريخ الإسلامي المبكر",
+      "تراث عربي"
+    ],
+    "description": "المصدر التراثي الأقدم والأشهر في السيرة النبوية والتاريخ الإسلامي المبكر، المعتمد كمرجع أساسي لمؤرخي صدر الإسلام.",
+    "featured": false,
+    "pages": 528,
+    "sizeMB": 12.5,
+    "coverUrl": "/covers/isl-ibn-hisham.jpg",
+    "fileName": "السيرة النبوية لابن هشام 2.pdf",
+    "originalSizeMB": 12.6
+  },
+  {
+    "id": "isl-ottoman",
+    "title": "تاريخ الدولة العلية العثمانية",
+    "author": "محمد فريد بك المحامي",
+    "departmentId": "islamic",
+    "eraId": "islamic",
+    "language": "ar",
+    "type": "book",
+    "rights": "public_domain",
+    "year": "1896",
+    "publisher": "مطبعة محمد أفندي مصطفى بمصر",
+    "sites": [
+      "القاهرة",
+      "إسطنبول",
+      "الشرق الأدنى"
+    ],
+    "tags": [
+      "محمد فريد بك",
+      "الدولة العثمانية",
+      "التاريخ العثماني"
+    ],
+    "description": "المؤلَّف التاريخي الشهير للزعيم والمؤرخ المصري محمد فريد بك (توفي 1919)، يرصد نشأة وتاريخ الدولة العثمانية وعلاقتها بمصر والعالم العربي.",
+    "featured": false,
+    "pages": 572,
+    "sizeMB": 10.7,
+    "coverUrl": "/covers/isl-ottoman.jpg",
+    "fileName": "تاريخ_الدولة_العلية_العثمانية.pdf",
+    "originalSizeMB": 10.7
+  },
+  {
+    "id": "isl-mohamed-ali-1939",
+    "title": "تاريخ ووصف مسجد محمد علي باشا الكبير بالقلعة (1939)",
+    "author": "محمود أحمد (مدير إدارة حفظ الآثار العربية)",
+    "departmentId": "islamic",
+    "eraId": "islamic",
+    "language": "ar",
+    "type": "reference",
+    "rights": "public_domain",
+    "year": "1939",
+    "publisher": "وزارة المعارف العمومية — مطبعة دار الكتب المصرية",
+    "sites": [
+      "قلعة صلاح الدين",
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "مسجد محمد علي",
+      "القلعة",
+      "إدارة حفظ الآثار العربية",
+      "طبعة 1939"
+    ],
+    "description": "إصدار أثري وتوثيقي رسمي نادر صدر عام 1939 بمناسبة إتمام ترميم مسجد محمد علي بالقلعة، يضم الوصف المعماري والزخرفي واللوحات التاريخية.",
+    "featured": true,
+    "pages": 48,
+    "sizeMB": 1.7,
+    "coverUrl": "/covers/isl-mohamed-ali-1939.jpg",
+    "fileName": "مسجد محمد علي باشا في القلعه.pdf",
+    "originalSizeMB": 1.7
+  },
+  {
+    "id": "cop-diehl",
+    "title": "شخصيات بيزنطية (Figures Byzantines)",
+    "author": "شارل ديل (Charles Diehl)",
+    "departmentId": "coptic",
+    "eraId": "coptic",
+    "language": "ar",
+    "type": "book",
+    "rights": "public_domain",
+    "year": "1940",
+    "publisher": "نسخة أرشيف الإنترنت الكلاسيكية",
+    "sites": [
+      "الإسكندرية",
+      "القسطنطينية",
+      "مصر البيزنطية"
+    ],
+    "tags": [
+      "شارل ديل",
+      "التاريخ البيزنطي",
+      "مصر البيزنطية",
+      "العصر القبطي"
+    ],
+    "description": "عمل تاريخي كلاسيكي لرائد الدراسات البيزنطية الفرنسي شارل ديل (توفي 1944)، يصور أبرز الشخصيات والحياة الاجتماعية في الإمبراطورية البيزنطية.",
+    "featured": true,
+    "pages": 372,
+    "sizeMB": 15.2,
+    "coverUrl": "/covers/cop-diehl.jpg",
+    "fileName": "شخصيات بيزنطية 2.pdf",
+    "originalSizeMB": 15.2
+  },
+  {
+    "id": "mod-treaty-1936",
+    "title": "معاهدة الصداقة والتحالف بين مصر وبريطانيا العظمى (26 أغسطس 1936)",
+    "author": "وثيقة رسمية — المملكة المصرية (البرلمان المصري)",
+    "departmentId": "near-east",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "reference",
+    "rights": "public_domain",
+    "year": "1936",
+    "publisher": "المطبعة الأميرية ببولاق — القاهرة",
+    "sites": [
+      "القاهرة",
+      "قناة السويس",
+      "الإسكندرية",
+      "السودان"
+    ],
+    "tags": [
+      "معاهدة 1936",
+      "وثائق تاريخية",
+      "تاريخ مصر الحديث",
+      "المطبعة الأميرية"
+    ],
+    "description": "النص الرسمي الكامل والمذكرات التفسيرية والملاحق التاريخية لمعاهدة 26 أغسطس 1936 الصادرة عن المطبعة الأميرية بالقاهرة كوثيقة مصدرية أولية.",
+    "featured": true,
+    "pages": 74,
+    "sizeMB": 22.3,
+    "coverUrl": "/covers/mod-treaty-1936.jpg",
+    "fileName": "معاهدة تحالف بين مصر وبريطانيا العظمى 26 أغسطس سنة 1936 2.pdf",
+    "originalSizeMB": 23.5
+  },
+  {
+    "id": "cat-001",
+    "title": "زي أمراء المئين في عصر سلاطين المماليك",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "islamic",
+    "eraId": "islamic",
+    "language": "ar",
+    "type": "thesis",
+    "rights": "thesis_catalog",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "رسالة علمية",
+      "القاهرة التاريخية",
+      "فهرس خزانة مصر"
+    ],
+    "description": "رسالة علمية أو دراسة أكاديمية موثّقة (670 صفحة) ضمن قسم الآثار والفنون والتاريخ الإسلامي. مُدرجة في فهرس خزانة مصر مع بيانات التوثيق الأكاديمي الجاهز، ويمكن إتاحة نصها الكامل فور موافقة الباحث.",
+    "featured": false,
+    "pages": 670,
+    "sizeMB": 9.0,
+    "coverUrl": "/covers/cat-001.jpg",
+    "fileName": "زي_أمراء_المئين_في_عصر_سلاطين_المماليك.pdf"
+  },
+  {
+    "id": "cat-002",
+    "title": "الثالوث فى مصر القديمة حتى نهاية الدولة الدولة الحديثة ناصف،هبة عبد المنصف",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "religion",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "thesis",
+    "rights": "thesis_catalog",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "معابد ومقابر مصر القديمة"
+    ],
+    "tags": [
+      "رسالة علمية",
+      "معابد ومقابر مصر القديمة",
+      "فهرس خزانة مصر"
+    ],
+    "description": "رسالة علمية أو دراسة أكاديمية موثّقة (582 صفحة) ضمن قسم الديانة والأساطير المصرية القديمة. مُدرجة في فهرس خزانة مصر مع بيانات التوثيق الأكاديمي الجاهز، ويمكن إتاحة نصها الكامل فور موافقة الباحث.",
+    "featured": false,
+    "pages": 582,
+    "sizeMB": 7.88,
+    "coverUrl": "/covers/cat-002.jpg",
+    "fileName": "7708-الثالوث فى مصر القديمة حتى نهاية الدولة الدولة الحديثة_ناصف،هبة عبد المنصف.pdf"
+  },
+  {
+    "id": "cat-003",
+    "title": "منصور النوبي منصور، مناظر الأعياد في مقابر أفراد الدولة الحديثة",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "arch",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "thesis",
+    "rights": "thesis_catalog",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "المواقع الأثرية المصرية"
+    ],
+    "tags": [
+      "رسالة علمية",
+      "المواقع الأثرية المصرية",
+      "فهرس خزانة مصر"
+    ],
+    "description": "رسالة علمية أو دراسة أكاديمية موثّقة (388 صفحة) ضمن قسم آثار وعمارة وفنون مصر القديمة. مُدرجة في فهرس خزانة مصر مع بيانات التوثيق الأكاديمي الجاهز، ويمكن إتاحة نصها الكامل فور موافقة الباحث.",
+    "featured": false,
+    "pages": 388,
+    "sizeMB": 48.23,
+    "coverUrl": "/covers/cat-003.jpg",
+    "fileName": "منصور_النوبي_منصور،_مناظر_الأعياد_في_مقابر_أفراد_الدولة_الحديثة.pdf"
+  },
+  {
+    "id": "cat-004",
+    "title": "الرسالة كاملة الماجستير",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "thesis",
+    "rights": "thesis_catalog",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "المواقع الأثرية المصرية"
+    ],
+    "tags": [
+      "رسالة علمية",
+      "المواقع الأثرية المصرية",
+      "فهرس خزانة مصر"
+    ],
+    "description": "رسالة علمية أو دراسة أكاديمية موثّقة (385 صفحة) ضمن قسم آثار وعمارة وفنون مصر القديمة. مُدرجة في فهرس خزانة مصر مع بيانات التوثيق الأكاديمي الجاهز، ويمكن إتاحة نصها الكامل فور موافقة الباحث.",
+    "featured": false,
+    "pages": 385,
+    "sizeMB": 59.86,
+    "coverUrl": "/covers/cat-004.jpg",
+    "fileName": "الرسالة+كاملة+الماجستير.pdf"
+  },
+  {
+    "id": "cat-005",
+    "title": "النقش والنحت الآتوني بين التأثير والتأثر - ماجستير",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "arch",
+    "eraId": "new-kingdom",
+    "language": "ar",
+    "type": "thesis",
+    "rights": "thesis_catalog",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "المواقع الأثرية المصرية"
+    ],
+    "tags": [
+      "رسالة علمية",
+      "المواقع الأثرية المصرية",
+      "فهرس خزانة مصر"
+    ],
+    "description": "رسالة علمية أو دراسة أكاديمية موثّقة (210 صفحة) ضمن قسم آثار وعمارة وفنون مصر القديمة. مُدرجة في فهرس خزانة مصر مع بيانات التوثيق الأكاديمي الجاهز، ويمكن إتاحة نصها الكامل فور موافقة الباحث.",
+    "featured": false,
+    "pages": 210,
+    "sizeMB": 39.44,
+    "coverUrl": "/covers/cat-005.jpg",
+    "fileName": "النقش والنحت الآتوني بين التأثير والتأثر - ماجستير.pdf"
+  },
+  {
+    "id": "cat-006",
+    "title": "دليل آثار الإسكندرية",
+    "author": "د. هنري رياض وآخرون",
+    "departmentId": "greco-roman",
+    "eraId": "greco-roman",
+    "language": "ar",
+    "type": "reference",
+    "rights": "thesis_catalog",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "الإسكندرية"
+    ],
+    "tags": [
+      "الإسكندرية",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "رسالة علمية أو دراسة أكاديمية موثّقة (170 صفحة) ضمن قسم الآثار والتاريخ اليوناني والروماني والبطلمي وبحر إيجة. مُدرجة في فهرس خزانة مصر مع بيانات التوثيق الأكاديمي الجاهز، ويمكن إتاحة نصها الكامل فور موافقة الباحث.",
+    "featured": false,
+    "pages": 170,
+    "sizeMB": 3.52,
+    "coverUrl": "/covers/cat-006.jpg",
+    "fileName": "دليل آثار الاسكندرية 3.pdf"
+  },
+  {
+    "id": "cat-007",
+    "title": "منف القديمة وجوانب شتى عنها في كتابات أحمد باشا كمال - د. باسم سمير الشرقاوي",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "arch",
+    "eraId": "old-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "thesis_catalog",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "سقارة"
+    ],
+    "tags": [
+      "سقارة",
+      "فهرس خزانة مصر"
+    ],
+    "description": "رسالة علمية أو دراسة أكاديمية موثّقة (99 صفحة) ضمن قسم آثار وعمارة وفنون مصر القديمة. مُدرجة في فهرس خزانة مصر مع بيانات التوثيق الأكاديمي الجاهز، ويمكن إتاحة نصها الكامل فور موافقة الباحث.",
+    "featured": false,
+    "pages": 99,
+    "sizeMB": 2.82,
+    "coverUrl": "/covers/cat-007.jpg",
+    "fileName": "51-منف القديمة وجوانب شتى عنها في كتابات أحمد باشا كمال - د. باسم سمير الشرقاوي.pdf"
+  },
+  {
+    "id": "cat-008",
+    "title": "جولة من داخل المتحف المصري",
+    "author": "محمود رضا البحيري",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "reference",
+    "rights": "thesis_catalog",
+    "year": "2019",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "القاهرة التاريخية",
+      "محمود",
+      "فهرس خزانة مصر"
+    ],
+    "description": "رسالة علمية أو دراسة أكاديمية موثّقة (74 صفحة) ضمن قسم آثار وعمارة وفنون مصر القديمة. مُدرجة في فهرس خزانة مصر مع بيانات التوثيق الأكاديمي الجاهز، ويمكن إتاحة نصها الكامل فور موافقة الباحث.",
+    "featured": false,
+    "pages": 74,
+    "sizeMB": 2.43,
+    "coverUrl": "/covers/cat-008.jpg",
+    "fileName": "المتحف المصري (1).pdf"
+  },
+  {
+    "id": "cat-009",
+    "title": "حكم الملك احمس فى ابيدوس",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "history",
+    "eraId": "new-kingdom",
+    "language": "ar",
+    "type": "thesis",
+    "rights": "thesis_catalog",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "أبيدوس"
+    ],
+    "tags": [
+      "رسالة علمية",
+      "أبيدوس",
+      "فهرس خزانة مصر"
+    ],
+    "description": "رسالة علمية أو دراسة أكاديمية موثّقة (653 صفحة) ضمن قسم تاريخ وحضارة مصر القديمة. مُدرجة في فهرس خزانة مصر مع بيانات التوثيق الأكاديمي الجاهز، ويمكن إتاحة نصها الكامل فور موافقة الباحث.",
+    "featured": false,
+    "pages": 653,
+    "sizeMB": 24.65,
+    "coverUrl": "/covers/cat-009.jpg",
+    "fileName": "حكم الملك احمس فى ابيدوس.pdf"
+  },
+  {
+    "id": "cat-010",
+    "title": "الدلالات الرمزية والقيم الفنية لتيجان الآلهة",
+    "author": "نهى محمود نايل",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "thesis",
+    "rights": "thesis_catalog",
+    "year": "2003",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "رسالة علمية",
+      "مصر القديمة",
+      "نهى",
+      "فهرس خزانة مصر"
+    ],
+    "description": "رسالة علمية أو دراسة أكاديمية موثّقة (294 صفحة) ضمن قسم تاريخ وحضارة مصر القديمة. مُدرجة في فهرس خزانة مصر مع بيانات التوثيق الأكاديمي الجاهز، ويمكن إتاحة نصها الكامل فور موافقة الباحث.",
+    "featured": false,
+    "pages": 294,
+    "sizeMB": 5.66,
+    "coverUrl": "/covers/cat-010.jpg",
+    "fileName": "رموز التيجان.pdf"
+  },
+  {
+    "id": "cat-011",
+    "title": "الأجانب في مصر الفرعونية في عصر الدولة الحديثة",
+    "author": "أمينة عبد الفتاح السواح",
+    "departmentId": "history",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "thesis",
+    "rights": "thesis_catalog",
+    "year": "1992",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "رسالة علمية",
+      "مصر القديمة",
+      "أمينة",
+      "فهرس خزانة مصر"
+    ],
+    "description": "رسالة علمية أو دراسة أكاديمية موثّقة (224 صفحة) ضمن قسم تاريخ وحضارة مصر القديمة. مُدرجة في فهرس خزانة مصر مع بيانات التوثيق الأكاديمي الجاهز، ويمكن إتاحة نصها الكامل فور موافقة الباحث.",
+    "featured": false,
+    "pages": 224,
+    "sizeMB": 92.18,
+    "coverUrl": "/covers/cat-011.jpg",
+    "fileName": "الأجانب في مصر الفرعونية فى عصر الدولة الحديثة.pdf"
+  },
+  {
+    "id": "cat-012",
+    "title": "رسالة حراس الحدود فى مصر القديمة",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "thesis",
+    "rights": "thesis_catalog",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "رسالة علمية",
+      "مصر القديمة",
+      "فهرس خزانة مصر"
+    ],
+    "description": "رسالة علمية أو دراسة أكاديمية موثّقة (187 صفحة) ضمن قسم تاريخ وحضارة مصر القديمة. مُدرجة في فهرس خزانة مصر مع بيانات التوثيق الأكاديمي الجاهز، ويمكن إتاحة نصها الكامل فور موافقة الباحث.",
+    "featured": false,
+    "pages": 187,
+    "sizeMB": 28.15,
+    "coverUrl": "/covers/cat-012.jpg",
+    "fileName": "رسالة حراس الحدود فى مصر القديمة.pdf"
+  },
+  {
+    "id": "cat-013",
+    "title": "الأرض-والفلاح-فى-مصر-على-مر-العصور-الجمعية-المصرية-للدراسات-التاريخية-عام-1974م-1",
+    "author": "الجمعية المصرية للدراسات التاريخية 1974",
+    "departmentId": "near-east",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "book",
+    "rights": "thesis_catalog",
+    "year": "1974",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر والشرق الأدنى"
+    ],
+    "tags": [
+      "مصر والشرق الأدنى",
+      "فهرس خزانة مصر"
+    ],
+    "description": "رسالة علمية أو دراسة أكاديمية موثّقة (164 صفحة) ضمن قسم تاريخ الشرق الأدنى القديم وأوروبا ومصر الحديثة. مُدرجة في فهرس خزانة مصر مع بيانات التوثيق الأكاديمي الجاهز، ويمكن إتاحة نصها الكامل فور موافقة الباحث.",
+    "featured": false,
+    "pages": 164,
+    "sizeMB": 20.5,
+    "coverUrl": "/covers/cat-013.jpg",
+    "fileName": "الأرض-والفلاح-فى-مصر-على-مر-العصور-الجمعية-المصرية-للدراسات-التاريخية-عام-1974م-1.pdf"
+  },
+  {
+    "id": "cat-014",
+    "title": "تأثير حملة نابليون بونابرت على مصر",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "near-east",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "thesis",
+    "rights": "thesis_catalog",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر والشرق الأدنى"
+    ],
+    "tags": [
+      "رسالة علمية",
+      "مصر والشرق الأدنى",
+      "فهرس خزانة مصر"
+    ],
+    "description": "رسالة علمية أو دراسة أكاديمية موثّقة (72 صفحة) ضمن قسم تاريخ الشرق الأدنى القديم وأوروبا ومصر الحديثة. مُدرجة في فهرس خزانة مصر مع بيانات التوثيق الأكاديمي الجاهز، ويمكن إتاحة نصها الكامل فور موافقة الباحث.",
+    "featured": false,
+    "pages": 72,
+    "sizeMB": 2.52,
+    "coverUrl": "/covers/cat-014.jpg",
+    "fileName": "تأثير حملة نابليون بونابرت على مصر.pdf"
+  },
+  {
+    "id": "cat-015",
+    "title": "ديانة مصر القديمة أدولف أرمان",
+    "author": "أدولف إرمان",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1937",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "معابد ومقابر مصر القديمة"
+    ],
+    "tags": [
+      "معابد ومقابر مصر القديمة",
+      "أدولف",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع كلاسيكي مترجم (540 صفحة) في الديانة والأساطير المصرية القديمة. مُدرج حالياً كبطاقة فهرسة وتوثيق أكاديمي لحين استكمال التحقق القانوني من حقوق الترجمة العربية.",
+    "featured": false,
+    "pages": 540,
+    "sizeMB": 10.27,
+    "coverUrl": "/covers/cat-015.jpg",
+    "fileName": "ديانة مصر القديمة أدولف أرمان 3.pdf"
+  },
+  {
+    "id": "cat-016",
+    "title": "الديانة المصرية القديمة",
+    "author": "ياروسلاف تشرني",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1970",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "معابد ومقابر مصر القديمة"
+    ],
+    "tags": [
+      "معابد ومقابر مصر القديمة",
+      "ياروسلاف",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع كلاسيكي مترجم (356 صفحة) في الديانة والأساطير المصرية القديمة. مُدرج حالياً كبطاقة فهرسة وتوثيق أكاديمي لحين استكمال التحقق القانوني من حقوق الترجمة العربية.",
+    "featured": false,
+    "pages": 356,
+    "sizeMB": 11.06,
+    "coverUrl": "/covers/cat-016.jpg",
+    "fileName": "الديانة المصرية القديمة 3.pdf"
+  },
+  {
+    "id": "cat-017",
+    "title": "الموتى الفرعونى عن بردية آنى بالمتحف البريطانى",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "reference",
+    "rights": "catalog_only",
+    "year": "1934",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "معابد ومقابر مصر القديمة"
+    ],
+    "tags": [
+      "معابد ومقابر مصر القديمة",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع كلاسيكي مترجم (308 صفحة) في الديانة والأساطير المصرية القديمة. مُدرج حالياً كبطاقة فهرسة وتوثيق أكاديمي لحين استكمال التحقق القانوني من حقوق الترجمة العربية.",
+    "featured": false,
+    "pages": 308,
+    "sizeMB": 22.37,
+    "coverUrl": "/covers/cat-017.jpg",
+    "fileName": "الموتى الفرعونى عن بردية آنى بالمتحف البريطانى.pdf"
+  },
+  {
+    "id": "cat-018",
+    "title": "وصف قلعة الجبل تأليف كريزويل",
+    "author": "ك. أ. س. كريزويل",
+    "departmentId": "islamic",
+    "eraId": "islamic",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1974",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "القاهرة التاريخية",
+      "ك.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع كلاسيكي مترجم (136 صفحة) في الآثار والفنون والتاريخ الإسلامي. مُدرج حالياً كبطاقة فهرسة وتوثيق أكاديمي لحين استكمال التحقق القانوني من حقوق الترجمة العربية.",
+    "featured": false,
+    "pages": 136,
+    "sizeMB": 2.68,
+    "coverUrl": "/covers/cat-018.jpg",
+    "fileName": "وصف قلعة الجبل تأليف كريزويل 3.pdf"
+  },
+  {
+    "id": "cat-019",
+    "title": "الكنائس القبطية القديمة في القاهرة",
+    "author": "ألفريد بتلر",
+    "departmentId": "coptic",
+    "eraId": "coptic",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1936",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "القاهرة التاريخية",
+      "ألفريد",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع كلاسيكي مترجم (113 صفحة) في الآثار والتاريخ القبطي والبيزنطي. مُدرج حالياً كبطاقة فهرسة وتوثيق أكاديمي لحين استكمال التحقق القانوني من حقوق الترجمة العربية.",
+    "featured": false,
+    "pages": 113,
+    "sizeMB": 16.91,
+    "coverUrl": "/covers/cat-019.jpg",
+    "fileName": "الكنائس_القبطية_القديمة_في_القاهرة.pdf"
+  },
+  {
+    "id": "cat-020",
+    "title": "تاريخ المماليك في مصر",
+    "author": "وليم موير",
+    "departmentId": "islamic",
+    "eraId": "islamic",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1905",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "القاهرة التاريخية",
+      "وليم",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع كلاسيكي مترجم (108 صفحة) في الآثار والفنون والتاريخ الإسلامي. مُدرج حالياً كبطاقة فهرسة وتوثيق أكاديمي لحين استكمال التحقق القانوني من حقوق الترجمة العربية.",
+    "featured": false,
+    "pages": 108,
+    "sizeMB": 2.24,
+    "coverUrl": "/covers/cat-020.jpg",
+    "fileName": "تاريخ المماليك في مصر.pdf"
+  },
+  {
+    "id": "cat-021",
+    "title": "فتح مصر",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "islamic",
+    "eraId": "islamic",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "القاهرة التاريخية",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع كلاسيكي مترجم (80 صفحة) في الآثار والفنون والتاريخ الإسلامي. مُدرج حالياً كبطاقة فهرسة وتوثيق أكاديمي لحين استكمال التحقق القانوني من حقوق الترجمة العربية.",
+    "featured": false,
+    "pages": 80,
+    "sizeMB": 2.45,
+    "coverUrl": "/covers/cat-021.jpg",
+    "fileName": "فتح مصر.pdf"
+  },
+  {
+    "id": "cat-022",
+    "title": "المواد والصناعات عند قدماء المصريين",
+    "author": "ألفريد لوكاس",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1945",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "ألفريد",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع كلاسيكي مترجم (826 صفحة) في تاريخ وحضارة مصر القديمة. مُدرج حالياً كبطاقة فهرسة وتوثيق أكاديمي لحين استكمال التحقق القانوني من حقوق الترجمة العربية.",
+    "featured": false,
+    "pages": 826,
+    "sizeMB": 23.27,
+    "coverUrl": "/covers/cat-022.jpg",
+    "fileName": "المواد والصناعات عند قدماء المصريين.pdf"
+  },
+  {
+    "id": "cat-023",
+    "title": "مصر الفراعنة-سير آلن جردنر",
+    "author": "سير آلان جاردنر",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1963",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "سير",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع كلاسيكي مترجم (544 صفحة) في تاريخ وحضارة مصر القديمة. مُدرج حالياً كبطاقة فهرسة وتوثيق أكاديمي لحين استكمال التحقق القانوني من حقوق الترجمة العربية.",
+    "featured": false,
+    "pages": 544,
+    "sizeMB": 20.3,
+    "coverUrl": "/covers/cat-023.jpg",
+    "fileName": "مصر_الفراعنة-سير_آلن_جردنر.pdf"
+  },
+  {
+    "id": "cat-024",
+    "title": "جيمس بيكي الجزء 5",
+    "author": "جيمس بيكي",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1931",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "جيمس",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع كلاسيكي مترجم (344 صفحة) في تاريخ وحضارة مصر القديمة. مُدرج حالياً كبطاقة فهرسة وتوثيق أكاديمي لحين استكمال التحقق القانوني من حقوق الترجمة العربية.",
+    "featured": false,
+    "pages": 344,
+    "sizeMB": 12.01,
+    "coverUrl": "/covers/cat-024.jpg",
+    "fileName": "جيمس بيكي الجزء 5.pdf"
+  },
+  {
+    "id": "cat-025",
+    "title": "جيمس بيكي الجزء",
+    "author": "جيمس بيكي",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1931",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "جيمس",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع كلاسيكي مترجم (340 صفحة) في تاريخ وحضارة مصر القديمة. مُدرج حالياً كبطاقة فهرسة وتوثيق أكاديمي لحين استكمال التحقق القانوني من حقوق الترجمة العربية.",
+    "featured": false,
+    "pages": 340,
+    "sizeMB": 10.2,
+    "coverUrl": "/covers/cat-025.jpg",
+    "fileName": "جيمس بيكي الجزء 2.pdf"
+  },
+  {
+    "id": "cat-026",
+    "title": "قاموس أحمد بدوي & هيرمن كيس",
+    "author": "أحمد بدوي",
+    "departmentId": "lang",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "dictionary",
+    "rights": "catalog_only",
+    "year": "1980",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "أحمد",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع كلاسيكي مترجم (311 صفحة) في اللغة المصرية القديمة والخطوط القديمة. مُدرج حالياً كبطاقة فهرسة وتوثيق أكاديمي لحين استكمال التحقق القانوني من حقوق الترجمة العربية.",
+    "featured": false,
+    "pages": 311,
+    "sizeMB": 45.84,
+    "coverUrl": "/covers/cat-026.jpg",
+    "fileName": "قاموس أحمد بدوي & هيرمن كيس.pdf"
+  },
+  {
+    "id": "cat-027",
+    "title": "طيبة كلير لالويت",
+    "author": "كلير لالويت",
+    "departmentId": "arch",
+    "eraId": "new-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "الأقصر"
+    ],
+    "tags": [
+      "الأقصر",
+      "كلير",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (778 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 778,
+    "sizeMB": 18.5,
+    "coverUrl": "/covers/cat-027.jpg",
+    "fileName": "طيبة كلير لالويت 2.pdf"
+  },
+  {
+    "id": "cat-028",
+    "title": "آثار الإسكندرية القديمة",
+    "author": "أ.د. عزت زكي حامد قادوس",
+    "departmentId": "greco-roman",
+    "eraId": "greco-roman",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2000",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "الإسكندرية"
+    ],
+    "tags": [
+      "الإسكندرية",
+      "أ.د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (728 صفحة) ضمن الآثار والتاريخ اليوناني والروماني والبطلمي وبحر إيجة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 728,
+    "sizeMB": 30.13,
+    "coverUrl": "/covers/cat-028.jpg",
+    "fileName": "آثار الإسكندرية القديمة.pdf"
+  },
+  {
+    "id": "cat-029",
+    "title": "آلهة المصريين",
+    "author": "واليس بدج / ترجمة محمد حسين يونس",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1998",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "معابد ومقابر مصر القديمة"
+    ],
+    "tags": [
+      "معابد ومقابر مصر القديمة",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (652 صفحة) ضمن الديانة والأساطير المصرية القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 652,
+    "sizeMB": 30.58,
+    "coverUrl": "/covers/cat-029.jpg",
+    "fileName": "الهة المصريين.pdf"
+  },
+  {
+    "id": "cat-030",
+    "title": "الموت والعالم الآخر في مصر القديمة ج1",
+    "author": "يان أسمان / ترجمة محمود قاسم",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "معابد ومقابر مصر القديمة"
+    ],
+    "tags": [
+      "معابد ومقابر مصر القديمة",
+      "يان",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (643 صفحة) ضمن الديانة والأساطير المصرية القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 643,
+    "sizeMB": 16.67,
+    "coverUrl": "/covers/cat-030.jpg",
+    "fileName": "الموت والعالم الاّخر فى مصر القديمة ج1.pdf"
+  },
+  {
+    "id": "cat-031",
+    "title": "المعبودات د عبد الحليم نور الدين",
+    "author": "أ.د. عبد الحليم نور الدين",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2016",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "معابد ومقابر مصر القديمة"
+    ],
+    "tags": [
+      "معابد ومقابر مصر القديمة",
+      "أ.د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (636 صفحة) ضمن الديانة والأساطير المصرية القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 636,
+    "sizeMB": 15.33,
+    "coverUrl": "/covers/cat-031.jpg",
+    "fileName": "المعبودات د عبد الحليم نور الدين 3 (1).pdf"
+  },
+  {
+    "id": "cat-032",
+    "title": "المعالم الآثرية والسياحية فى مصر",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "المواقع الأثرية المصرية"
+    ],
+    "tags": [
+      "المواقع الأثرية المصرية",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (621 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 621,
+    "sizeMB": 17.05,
+    "coverUrl": "/covers/cat-032.jpg",
+    "fileName": "المعالم الآثرية والسياحية فى مصر.pdf"
+  },
+  {
+    "id": "cat-033",
+    "title": "حميدة القماطى آثار مصر في العصرين اليوناني والروماني",
+    "author": "د. حميدة القماطي",
+    "departmentId": "greco-roman",
+    "eraId": "greco-roman",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "الإسكندرية وحوض المتوسط"
+    ],
+    "tags": [
+      "الإسكندرية وحوض المتوسط",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (598 صفحة) ضمن الآثار والتاريخ اليوناني والروماني والبطلمي وبحر إيجة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 598,
+    "sizeMB": 52.72,
+    "coverUrl": "/covers/cat-033.jpg",
+    "fileName": "حميدة القماطى _ آثار مصر في العصرين اليوناني والروماني.pdf"
+  },
+  {
+    "id": "cat-034",
+    "title": "الخروج للنهار، كتاب الموتى، التراث الجنائزي لمصر القديمة شريف الصيفي",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "معابد ومقابر مصر القديمة"
+    ],
+    "tags": [
+      "معابد ومقابر مصر القديمة",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (571 صفحة) ضمن الديانة والأساطير المصرية القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 571,
+    "sizeMB": 6.91,
+    "coverUrl": "/covers/cat-034.jpg",
+    "fileName": "الخروج_للنهار،_كتاب_الموتى،_التراث_الجنائزي_لمصر_القديمة_شريف_الصيفي.pdf"
+  },
+  {
+    "id": "cat-035",
+    "title": "بحوث ودراسات في العمارة الإسلامية ج1",
+    "author": "د. محمد حمزة الحداد",
+    "departmentId": "islamic",
+    "eraId": "islamic",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2000",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "القاهرة التاريخية",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (562 صفحة) ضمن الآثار والفنون والتاريخ الإسلامي. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 562,
+    "sizeMB": 13.38,
+    "coverUrl": "/covers/cat-035.jpg",
+    "fileName": "بحوث_ودراسات_في_العمارة_الإسلامية.pdf"
+  },
+  {
+    "id": "cat-036",
+    "title": "العمارة في مصر القديمة لمحمد شكري",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "المواقع الأثرية المصرية"
+    ],
+    "tags": [
+      "المواقع الأثرية المصرية",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (556 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 556,
+    "sizeMB": 23.53,
+    "coverUrl": "/covers/cat-036.jpg",
+    "fileName": "العمارة في مصر القديمة لمحمد شكري.PDF"
+  },
+  {
+    "id": "cat-037",
+    "title": "متون الأهرام المصرية القديمة",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "الجيزة"
+    ],
+    "tags": [
+      "الجيزة",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (508 صفحة) ضمن الديانة والأساطير المصرية القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 508,
+    "sizeMB": 12.32,
+    "coverUrl": "/covers/cat-037.jpg",
+    "fileName": "متون الأهرام المصرية القديمة (1).pdf"
+  },
+  {
+    "id": "cat-038",
+    "title": "مساجد مصر واولياؤها الصالحون الجزء الثالث",
+    "author": "د. سعاد ماهر",
+    "departmentId": "islamic",
+    "eraId": "islamic",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1996",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "القاهرة التاريخية",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (496 صفحة) ضمن الآثار والفنون والتاريخ الإسلامي. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 496,
+    "sizeMB": 23.33,
+    "coverUrl": "/covers/cat-038.jpg",
+    "fileName": "مساجد مصر واولياؤها الصالحون الجزء الثالث 3.pdf"
+  },
+  {
+    "id": "cat-039",
+    "title": "حضارة مصر القديمة وآثارها-1",
+    "author": "أ.د. عبد العزيز صالح",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2006",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "المواقع الأثرية المصرية"
+    ],
+    "tags": [
+      "المواقع الأثرية المصرية",
+      "أ.د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (485 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 485,
+    "sizeMB": 59.55,
+    "coverUrl": "/covers/cat-039.jpg",
+    "fileName": "حضارة مصر القديمة وآثارها-1.pdf"
+  },
+  {
+    "id": "cat-040",
+    "title": "تاريخ العمارة في مصر القديمة الاقصر د.سيد توفيق",
+    "author": "أ.د. سيد توفيق",
+    "departmentId": "arch",
+    "eraId": "new-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "الأقصر"
+    ],
+    "tags": [
+      "الأقصر",
+      "أ.د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (463 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 463,
+    "sizeMB": 94.49,
+    "coverUrl": "/covers/cat-040.jpg",
+    "fileName": "تاريخ العمارة في مصر القديمة الاقصر د.سيد توفيق.pdf"
+  },
+  {
+    "id": "cat-041",
+    "title": "السحر والسحرة عند الفراعنة ايفان كونج",
+    "author": "إيفان كونيج",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "معابد ومقابر مصر القديمة"
+    ],
+    "tags": [
+      "معابد ومقابر مصر القديمة",
+      "إيفان",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (463 صفحة) ضمن الديانة والأساطير المصرية القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 463,
+    "sizeMB": 173.76,
+    "coverUrl": "/covers/cat-041.jpg",
+    "fileName": "السحر والسحرة عند الفراعنة ايفان كونج 3.pdf"
+  },
+  {
+    "id": "cat-042",
+    "title": "الديانه المصرية القديمة الجزء الاول المعبودات",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "معابد ومقابر مصر القديمة"
+    ],
+    "tags": [
+      "معابد ومقابر مصر القديمة",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (456 صفحة) ضمن الديانة والأساطير المصرية القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 456,
+    "sizeMB": 86.27,
+    "coverUrl": "/covers/cat-042.jpg",
+    "fileName": "الديانه_المصرية_القديمة_الجزء_الاول_المعبودات.pdf"
+  },
+  {
+    "id": "cat-043",
+    "title": "الإمبراطورية البيزنطية",
+    "author": "نورمان بينز / تعريب د. حسين مؤنس",
+    "departmentId": "coptic",
+    "eraId": "coptic",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1950",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة والأديرة المصرية"
+    ],
+    "tags": [
+      "مصر القديمة والأديرة المصرية",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (441 صفحة) ضمن الآثار والتاريخ القبطي والبيزنطي. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 441,
+    "sizeMB": 10.44,
+    "coverUrl": "/covers/cat-043.jpg",
+    "fileName": "الامبراطورية البيزنطية.pdf"
+  },
+  {
+    "id": "cat-044",
+    "title": "تاريخ مصر في عصر البطالمة ج2",
+    "author": "د. إبراهيم نصحي",
+    "departmentId": "greco-roman",
+    "eraId": "greco-roman",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "الإسكندرية وحوض المتوسط"
+    ],
+    "tags": [
+      "الإسكندرية وحوض المتوسط",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (427 صفحة) ضمن الآثار والتاريخ اليوناني والروماني والبطلمي وبحر إيجة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 427,
+    "sizeMB": 12.03,
+    "coverUrl": "/covers/cat-044.jpg",
+    "fileName": "تاريخ مصر في عصر البطالمه 2.pdf"
+  },
+  {
+    "id": "cat-045",
+    "title": "أساطير معبد إدفو",
+    "author": "ترجمة محسن لطفي السيد / مراجعة د. محمد صالح",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2003",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "إدفو"
+    ],
+    "tags": [
+      "إدفو",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (410 صفحة) ضمن الديانة والأساطير المصرية القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 410,
+    "sizeMB": 49.37,
+    "coverUrl": "/covers/cat-045.jpg",
+    "fileName": "أساطير معبد ادفو.pdf"
+  },
+  {
+    "id": "cat-046",
+    "title": "وادي الملوك: أفق الأبدية",
+    "author": "إيريك هورنونج / ترجمة محمود ماهر طه",
+    "departmentId": "arch",
+    "eraId": "new-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "وادي الملوك"
+    ],
+    "tags": [
+      "وادي الملوك",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (384 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 384,
+    "sizeMB": 29.31,
+    "coverUrl": "/covers/cat-046.jpg",
+    "fileName": "وادى الملوك.pdf"
+  },
+  {
+    "id": "cat-047",
+    "title": "مصر في العصر البيزنطي",
+    "author": "د. رأفت عبد الحميد ود. طارق منصور",
+    "departmentId": "coptic",
+    "eraId": "coptic",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة والأديرة المصرية"
+    ],
+    "tags": [
+      "مصر القديمة والأديرة المصرية",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (376 صفحة) ضمن الآثار والتاريخ القبطي والبيزنطي. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 376,
+    "sizeMB": 7.74,
+    "coverUrl": "/covers/cat-047.jpg",
+    "fileName": "مصر في العصر البيزنطى 3.pdf"
+  },
+  {
+    "id": "cat-048",
+    "title": "اليونان مقدمة في التاريخ الحضاري ل لطفي عبد الوهاب يحي",
+    "author": "د. لطفي عبد الوهاب يحيى",
+    "departmentId": "greco-roman",
+    "eraId": "greco-roman",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "الإسكندرية وحوض المتوسط"
+    ],
+    "tags": [
+      "الإسكندرية وحوض المتوسط",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (360 صفحة) ضمن الآثار والتاريخ اليوناني والروماني والبطلمي وبحر إيجة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 360,
+    "sizeMB": 11.93,
+    "coverUrl": "/covers/cat-048.jpg",
+    "fileName": "اليونان مقدمة في التاريخ الحضاري ل لطفي عبد الوهاب يحي.pdf"
+  },
+  {
+    "id": "cat-049",
+    "title": "دراسات في تاريخ مصر ج1: عصر البطالمة",
+    "author": "د. لطفي عبد الوهاب يحيى",
+    "departmentId": "greco-roman",
+    "eraId": "greco-roman",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2000",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "الإسكندرية وحوض المتوسط"
+    ],
+    "tags": [
+      "الإسكندرية وحوض المتوسط",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (343 صفحة) ضمن الآثار والتاريخ اليوناني والروماني والبطلمي وبحر إيجة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 343,
+    "sizeMB": 6.4,
+    "coverUrl": "/covers/cat-049.jpg",
+    "fileName": "تاريخ مصر البطلمي.pdf"
+  },
+  {
+    "id": "cat-050",
+    "title": "The Illustrated Guide to the Egyptian Museum",
+    "author": "AUC Press / White Star",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "en",
+    "type": "reference",
+    "rights": "catalog_only",
+    "year": "2001",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "القاهرة التاريخية",
+      "AUC",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (314 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 314,
+    "sizeMB": 163.44,
+    "coverUrl": "/covers/cat-050.jpg",
+    "fileName": "The Illustrated Guide to the Egyptian Museum.pdf"
+  },
+  {
+    "id": "cat-051",
+    "title": "الدليل الموجز لأهم الآثار الإسلامية والقبطية في القاهرة",
+    "author": "د. رأفت النبراوي",
+    "departmentId": "islamic",
+    "eraId": "islamic",
+    "language": "ar",
+    "type": "reference",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "القاهرة التاريخية",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (309 صفحة) ضمن الآثار والفنون والتاريخ الإسلامي. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 309,
+    "sizeMB": 7.51,
+    "coverUrl": "/covers/cat-051.jpg",
+    "fileName": "الدليل_الموجز_لأهم_الآثار_الإسلامية.pdf"
+  },
+  {
+    "id": "cat-052",
+    "title": "الرمز والأسطورة فى مصر القديمة",
+    "author": "ر. ت. راندل كلارك / ترجمة أحمد صليحة",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "معابد ومقابر مصر القديمة"
+    ],
+    "tags": [
+      "معابد ومقابر مصر القديمة",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (297 صفحة) ضمن الديانة والأساطير المصرية القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 297,
+    "sizeMB": 8.71,
+    "coverUrl": "/covers/cat-052.jpg",
+    "fileName": "الرمز والأسطورة فى مصر القديمة.pdf"
+  },
+  {
+    "id": "cat-053",
+    "title": "آثار الأقصر",
+    "author": "د. محمد عبد القادر",
+    "departmentId": "arch",
+    "eraId": "new-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "الأقصر"
+    ],
+    "tags": [
+      "الأقصر",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (287 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 287,
+    "sizeMB": 35.88,
+    "coverUrl": "/covers/cat-053.jpg",
+    "fileName": "آثار_الأقصر.pdf"
+  },
+  {
+    "id": "cat-054",
+    "title": "دراسات في تاريخ الحضارات القديمة: اليونان",
+    "author": "د. حسين الشيخ",
+    "departmentId": "greco-roman",
+    "eraId": "greco-roman",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1992",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "الإسكندرية وحوض المتوسط"
+    ],
+    "tags": [
+      "الإسكندرية وحوض المتوسط",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (272 صفحة) ضمن الآثار والتاريخ اليوناني والروماني والبطلمي وبحر إيجة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 272,
+    "sizeMB": 6.8,
+    "coverUrl": "/covers/cat-054.jpg",
+    "fileName": "حضاره اليونان القديمة.pdf"
+  },
+  {
+    "id": "cat-055",
+    "title": "الفن القبطي في مصر: 2000 عام من المسيحية",
+    "author": "معهد العالم العربي وGallimard",
+    "departmentId": "coptic",
+    "eraId": "coptic",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2000",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة والأديرة المصرية"
+    ],
+    "tags": [
+      "مصر القديمة والأديرة المصرية",
+      "معهد",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (258 صفحة) ضمن الآثار والتاريخ القبطي والبيزنطي. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 258,
+    "sizeMB": 37.05,
+    "coverUrl": "/covers/cat-055.jpg",
+    "fileName": "الفنالقبطي في مصر.pdf"
+  },
+  {
+    "id": "cat-056",
+    "title": "المعابد المصرية (عبد الرحمن)-1",
+    "author": "د. عبد الرحمن",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "المواقع الأثرية المصرية"
+    ],
+    "tags": [
+      "المواقع الأثرية المصرية",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (256 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 256,
+    "sizeMB": 79.38,
+    "coverUrl": "/covers/cat-056.jpg",
+    "fileName": "المعابد المصرية (عبد الرحمن)-1.pdf"
+  },
+  {
+    "id": "cat-057",
+    "title": "الآثار المصرية في وادي النيل ج4",
+    "author": "جيمس بيكي / ترجمة نور الدين الزراري",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1998",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "المواقع الأثرية المصرية"
+    ],
+    "tags": [
+      "المواقع الأثرية المصرية",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (253 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 253,
+    "sizeMB": 3.13,
+    "coverUrl": "/covers/cat-057.jpg",
+    "fileName": "الاثار الصريه فى وادى النيل الجزء الرابع.pdf"
+  },
+  {
+    "id": "cat-058",
+    "title": "مقبرة عبريا: كشف في سقارة",
+    "author": "ألان زيفي / ترجمة عماد عدلي",
+    "departmentId": "arch",
+    "eraId": "old-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1995",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "سقارة"
+    ],
+    "tags": [
+      "سقارة",
+      "ألان",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (244 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 244,
+    "sizeMB": 16.44,
+    "coverUrl": "/covers/cat-058.jpg",
+    "fileName": "history07848_كشف في سقارة مقبرة عبريا.pdf"
+  },
+  {
+    "id": "cat-059",
+    "title": "دراسات في تاريخ مصر في عهد البطالمة",
+    "author": "د. إبراهيم نصحي",
+    "departmentId": "greco-roman",
+    "eraId": "greco-roman",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1959",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "الإسكندرية وحوض المتوسط"
+    ],
+    "tags": [
+      "الإسكندرية وحوض المتوسط",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (244 صفحة) ضمن الآثار والتاريخ اليوناني والروماني والبطلمي وبحر إيجة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 244,
+    "sizeMB": 8.64,
+    "coverUrl": "/covers/cat-059.jpg",
+    "fileName": "تاريخ البطالمه.pdf"
+  },
+  {
+    "id": "cat-060",
+    "title": "التاريخ اليوناني (العصر الهيلادوي)",
+    "author": "د. عبد اللطيف أحمد علي",
+    "departmentId": "greco-roman",
+    "eraId": "greco-roman",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1976",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "الإسكندرية وحوض المتوسط"
+    ],
+    "tags": [
+      "الإسكندرية وحوض المتوسط",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (236 صفحة) ضمن الآثار والتاريخ اليوناني والروماني والبطلمي وبحر إيجة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 236,
+    "sizeMB": 4.89,
+    "coverUrl": "/covers/cat-060.jpg",
+    "fileName": "التاريخ اليونانى 3.pdf"
+  },
+  {
+    "id": "cat-061",
+    "title": "أساطير إغريقية 1 أساطير البشر عبد المعطي شعراوي",
+    "author": "د. عبد المعطي شعراوي",
+    "departmentId": "greco-roman",
+    "eraId": "greco-roman",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2004",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "الإسكندرية وحوض المتوسط"
+    ],
+    "tags": [
+      "الإسكندرية وحوض المتوسط",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (224 صفحة) ضمن الآثار والتاريخ اليوناني والروماني والبطلمي وبحر إيجة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 224,
+    "sizeMB": 13.28,
+    "coverUrl": "/covers/cat-061.jpg",
+    "fileName": "أساطير إغريقية 1 أساطير البشر عبد المعطي شعراوي 3.pdf"
+  },
+  {
+    "id": "cat-062",
+    "title": "The Egyptian Museum By Mohamed Saleh",
+    "author": "Mohamed Saleh & Hourig Sourouzian",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "en",
+    "type": "reference",
+    "rights": "catalog_only",
+    "year": "1987",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "القاهرة التاريخية",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (200 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 200,
+    "sizeMB": 36.16,
+    "coverUrl": "/covers/cat-062.jpg",
+    "fileName": "The Egyptian Museum By Mohamed Saleh.pdf"
+  },
+  {
+    "id": "cat-063",
+    "title": "الدولة الأيوبية في تاريخ مصر الإسلامية",
+    "author": "أ.د. عبد المنعم ماجد",
+    "departmentId": "islamic",
+    "eraId": "islamic",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1997",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "القاهرة التاريخية",
+      "أ.د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (196 صفحة) ضمن الآثار والفنون والتاريخ الإسلامي. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 196,
+    "sizeMB": 5.29,
+    "coverUrl": "/covers/cat-063.jpg",
+    "fileName": "الدولة الأيوبية في تاريخ مصر الإسلامية 797 3.pdf"
+  },
+  {
+    "id": "cat-064",
+    "title": "تاريخ الفن في العالم القديم",
+    "author": "د. ثروت عكاشة",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2012",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "المواقع الأثرية المصرية"
+    ],
+    "tags": [
+      "المواقع الأثرية المصرية",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (186 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 186,
+    "sizeMB": 51.45,
+    "coverUrl": "/covers/cat-064.jpg",
+    "fileName": "تاريخ الفن في العالم القديم.pdf"
+  },
+  {
+    "id": "cat-065",
+    "title": "آلهة مصر القديمة وأساطيرها",
+    "author": "روبرت آرمور / ترجمة مروة الفقي",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2005",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "معابد ومقابر مصر القديمة"
+    ],
+    "tags": [
+      "معابد ومقابر مصر القديمة",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (182 صفحة) ضمن الديانة والأساطير المصرية القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 182,
+    "sizeMB": 6.63,
+    "coverUrl": "/covers/cat-065.jpg",
+    "fileName": "الهة مصر القديمة واساطيرها.pdf"
+  },
+  {
+    "id": "cat-066",
+    "title": "الفكر الديني عند اليونان عصمت نصار",
+    "author": "د. عصمت نصار",
+    "departmentId": "greco-roman",
+    "eraId": "greco-roman",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "الإسكندرية وحوض المتوسط"
+    ],
+    "tags": [
+      "الإسكندرية وحوض المتوسط",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (172 صفحة) ضمن الآثار والتاريخ اليوناني والروماني والبطلمي وبحر إيجة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 172,
+    "sizeMB": 3.26,
+    "coverUrl": "/covers/cat-066.jpg",
+    "fileName": "الفكر الديني عند اليونان عصمت نصار.pdf"
+  },
+  {
+    "id": "cat-067",
+    "title": "الأساطير المصرية ل دون ناردو 1",
+    "author": "دون ناردو",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "معابد ومقابر مصر القديمة"
+    ],
+    "tags": [
+      "معابد ومقابر مصر القديمة",
+      "دون",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (166 صفحة) ضمن الديانة والأساطير المصرية القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 166,
+    "sizeMB": 3.37,
+    "coverUrl": "/covers/cat-067.jpg",
+    "fileName": "الأساطير_المصرية_ل_دون_ناردو_1.pdf"
+  },
+  {
+    "id": "cat-068",
+    "title": "المتحف المصري",
+    "author": "المجلس الأعلى للآثار",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "reference",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "القاهرة التاريخية",
+      "المجلس",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (152 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 152,
+    "sizeMB": 30.49,
+    "coverUrl": "/covers/cat-068.jpg",
+    "fileName": "المتحف المصري.pdf"
+  },
+  {
+    "id": "cat-069",
+    "title": "أخميم بوابة المريخ",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "المواقع الأثرية المصرية"
+    ],
+    "tags": [
+      "المواقع الأثرية المصرية",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (146 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 146,
+    "sizeMB": 0.78,
+    "coverUrl": "/covers/cat-069.jpg",
+    "fileName": "أخميم بوابة المريخ.pdf"
+  },
+  {
+    "id": "cat-070",
+    "title": "سمير اديب اهم المعالم الأثرية بسقارة وميت رهينة",
+    "author": "د. سمير أديب",
+    "departmentId": "arch",
+    "eraId": "old-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "سقارة"
+    ],
+    "tags": [
+      "سقارة",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (145 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 145,
+    "sizeMB": 1.42,
+    "coverUrl": "/covers/cat-070.jpg",
+    "fileName": "سمير اديب اهم المعالم الأثرية بسقارة وميت رهينة.pdf"
+  },
+  {
+    "id": "cat-071",
+    "title": "المتحف المصري (النسخة العربية)",
+    "author": "د. محمد صالح وهوريج سوروزيان",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "reference",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "القاهرة التاريخية",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (136 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 136,
+    "sizeMB": 58.83,
+    "coverUrl": "/covers/cat-071.jpg",
+    "fileName": "المتحف المصرى.pdf"
+  },
+  {
+    "id": "cat-072",
+    "title": "الكلام الذي يسعد القلب",
+    "author": "حسن صابر",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "معابد ومقابر مصر القديمة"
+    ],
+    "tags": [
+      "معابد ومقابر مصر القديمة",
+      "حسن",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (134 صفحة) ضمن الديانة والأساطير المصرية القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 134,
+    "sizeMB": 3.54,
+    "coverUrl": "/covers/cat-072.jpg",
+    "fileName": "الكلام الذي يسعد القلب.pdf"
+  },
+  {
+    "id": "cat-073",
+    "title": "عبد الغفار شديد، مقبرة الفنان سن نجم",
+    "author": "د. عبد الغفار شديد",
+    "departmentId": "arch",
+    "eraId": "new-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "وادي الملوك"
+    ],
+    "tags": [
+      "وادي الملوك",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (130 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 130,
+    "sizeMB": 43.18,
+    "coverUrl": "/covers/cat-073.jpg",
+    "fileName": "عبد الغفار شديد، مقبرة الفنان سن نجم.pdf"
+  },
+  {
+    "id": "cat-074",
+    "title": "أبو سمبل: معابد الشمس المشرقة",
+    "author": "د. زاهي حواس",
+    "departmentId": "arch",
+    "eraId": "new-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "أبو سمبل"
+    ],
+    "tags": [
+      "أبو سمبل",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (116 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 116,
+    "sizeMB": 16.2,
+    "coverUrl": "/covers/cat-074.jpg",
+    "fileName": "history08632_أبو_سمبل_معابد_الشمس.pdf"
+  },
+  {
+    "id": "cat-075",
+    "title": "مقابر بني حسن في مصر الوسطى",
+    "author": "د. عبد الغفار شديد",
+    "departmentId": "arch",
+    "eraId": "middle-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2016",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "المنيا / بني حسن"
+    ],
+    "tags": [
+      "المنيا / بني حسن",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (112 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 112,
+    "sizeMB": 107.78,
+    "coverUrl": "/covers/cat-075.jpg",
+    "fileName": "مقابر بني حسن في مصر الوسطي 3 (1).pdf"
+  },
+  {
+    "id": "cat-076",
+    "title": "أهم المعالم الأثرية في منطقة الجيزة",
+    "author": "د. سمير أديب",
+    "departmentId": "arch",
+    "eraId": "old-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1997",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "الجيزة"
+    ],
+    "tags": [
+      "الجيزة",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (112 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 112,
+    "sizeMB": 2.3,
+    "coverUrl": "/covers/cat-076.jpg",
+    "fileName": "أهم_المعالم_الأثرية_فى_منطقة_الجيزة.pdf"
+  },
+  {
+    "id": "cat-077",
+    "title": "مقابر بني حسن الدكتور زاهي حواس",
+    "author": "د. زاهي حواس",
+    "departmentId": "arch",
+    "eraId": "middle-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "المنيا / بني حسن"
+    ],
+    "tags": [
+      "المنيا / بني حسن",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (104 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 104,
+    "sizeMB": 18.55,
+    "coverUrl": "/covers/cat-077.jpg",
+    "fileName": "مقابر بني حسن الدكتور زاهي حواس 3.pdf"
+  },
+  {
+    "id": "cat-078",
+    "title": "جامع أحمد بن طولون",
+    "author": "المشروع القومي لتسجيل الآثار",
+    "departmentId": "islamic",
+    "eraId": "islamic",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2012",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "القاهرة التاريخية",
+      "المشروع",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (82 صفحة) ضمن الآثار والفنون والتاريخ الإسلامي. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 82,
+    "sizeMB": 5.44,
+    "coverUrl": "/covers/cat-078.jpg",
+    "fileName": "احمد بن طولون.pdf"
+  },
+  {
+    "id": "cat-079",
+    "title": "إدفو.. حضارة لها تاريخ",
+    "author": "محمد فتحي محمد فوزي",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "إدفو"
+    ],
+    "tags": [
+      "إدفو",
+      "محمد",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (81 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 81,
+    "sizeMB": 29.26,
+    "coverUrl": "/covers/cat-079.jpg",
+    "fileName": "إدفو حضارة لها تاريخ.pdf"
+  },
+  {
+    "id": "cat-080",
+    "title": "المومياوات الملكية في المتحف المصري",
+    "author": "المجلس الأعلى للآثار",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "reference",
+    "rights": "catalog_only",
+    "year": "1999",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "القاهرة التاريخية",
+      "المجلس",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (80 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 80,
+    "sizeMB": 6.04,
+    "coverUrl": "/covers/cat-080.jpg",
+    "fileName": "المومياوات الملكيّة في المتحف المصري.pdf"
+  },
+  {
+    "id": "cat-081",
+    "title": "متحف مركب خوفو",
+    "author": "المجلس الأعلى للآثار",
+    "departmentId": "arch",
+    "eraId": "old-kingdom",
+    "language": "ar",
+    "type": "reference",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "الجيزة"
+    ],
+    "tags": [
+      "الجيزة",
+      "المجلس",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (55 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 55,
+    "sizeMB": 8.31,
+    "coverUrl": "/covers/cat-081.jpg",
+    "fileName": "متحف مركب حوفو.pdf"
+  },
+  {
+    "id": "cat-082",
+    "title": "فنون صناعة الحلي في مصر القديمة",
+    "author": "المتحف المصري",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "reference",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "المواقع الأثرية المصرية"
+    ],
+    "tags": [
+      "المواقع الأثرية المصرية",
+      "المتحف",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (54 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 54,
+    "sizeMB": 3.51,
+    "coverUrl": "/covers/cat-082.jpg",
+    "fileName": "فنون صناعة الحلي في مصر القديمة(2).pdf"
+  },
+  {
+    "id": "cat-083",
+    "title": "Egyptian Museum",
+    "author": "Thoth Artistic Production",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "en",
+    "type": "reference",
+    "rights": "catalog_only",
+    "year": "2013",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "القاهرة التاريخية"
+    ],
+    "tags": [
+      "القاهرة التاريخية",
+      "Thoth",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (52 صفحة) ضمن آثار وعمارة وفنون مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 52,
+    "sizeMB": 15.31,
+    "coverUrl": "/covers/cat-083.jpg",
+    "fileName": "EGYPTIAN MUSEUMPDF-1.pdf"
+  },
+  {
+    "id": "cat-084",
+    "title": "نشأة الرهبنة المسيحية في مصر وقوانين القديس باخوميوس",
+    "author": "د. عزيز سوريال عطية",
+    "departmentId": "coptic",
+    "eraId": "coptic",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1948",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة والأديرة المصرية"
+    ],
+    "tags": [
+      "مصر القديمة والأديرة المصرية",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (50 صفحة) ضمن الآثار والتاريخ القبطي والبيزنطي. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 50,
+    "sizeMB": 22.75,
+    "coverUrl": "/covers/cat-084.jpg",
+    "fileName": "نشأة الرهبنة المسيحية في مصر وقوانين القديس باخوميوس 2.pdf"
+  },
+  {
+    "id": "cat-085",
+    "title": "مقدمة في تاريخ الحضارات القديمة طه باقر",
+    "author": "طه باقر",
+    "departmentId": "near-east",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1984",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر والشرق الأدنى"
+    ],
+    "tags": [
+      "مصر والشرق الأدنى",
+      "طه",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (1471 صفحة) ضمن تاريخ الشرق الأدنى القديم وأوروبا ومصر الحديثة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 1471,
+    "sizeMB": 28.4,
+    "coverUrl": "/covers/cat-085.jpg",
+    "fileName": "مقدمة في تاريخ الحضارات القديمة طه باقر 3.pdf"
+  },
+  {
+    "id": "cat-086",
+    "title": "الشرق الأدنى القديم مصر والعراق عبد العزيز صالح",
+    "author": "أ.د. عبد العزيز صالح",
+    "departmentId": "near-east",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2006",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "بلاد الرافدين"
+    ],
+    "tags": [
+      "بلاد الرافدين",
+      "أ.د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (906 صفحة) ضمن تاريخ الشرق الأدنى القديم وأوروبا ومصر الحديثة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 906,
+    "sizeMB": 21.96,
+    "coverUrl": "/covers/cat-086.jpg",
+    "fileName": "الشرق الأدنى القديم مصر والعراق عبد العزيز صالح 3.pdf"
+  },
+  {
+    "id": "cat-087",
+    "title": "موسوعه الحضارة المصريه",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "encyclopedia",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (888 صفحة) ضمن تاريخ وحضارة مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 888,
+    "sizeMB": 35.78,
+    "coverUrl": "/covers/cat-087.jpg",
+    "fileName": "موسوعه الحضارة المصريه 3.pdf"
+  },
+  {
+    "id": "cat-088",
+    "title": "تاريخ مصر ج 1 رمضان عبده",
+    "author": "أ.د. رمضان عبده علي",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "أ.د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (738 صفحة) ضمن تاريخ وحضارة مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 738,
+    "sizeMB": 20.41,
+    "coverUrl": "/covers/cat-088.jpg",
+    "fileName": "تاريخ مصر ج 1 رمضان عبده 3.pdf"
+  },
+  {
+    "id": "cat-089",
+    "title": "مراسلات العمارنة الدولية",
+    "author": "د. فاروق إسماعيل",
+    "departmentId": "history",
+    "eraId": "new-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2010",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "المنيا / بني حسن"
+    ],
+    "tags": [
+      "المنيا / بني حسن",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (683 صفحة) ضمن تاريخ وحضارة مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 683,
+    "sizeMB": 38.58,
+    "coverUrl": "/covers/cat-089.jpg",
+    "fileName": "رسائل تل العمارنة.pdf"
+  },
+  {
+    "id": "cat-090",
+    "title": "حتشبسوت: عظمة وسحر وغموض",
+    "author": "كريستيان ديروش نوبلكور",
+    "departmentId": "history",
+    "eraId": "new-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2005",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "كريستيان",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (656 صفحة) ضمن تاريخ وحضارة مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 656,
+    "sizeMB": 47.6,
+    "coverUrl": "/covers/cat-090.jpg",
+    "fileName": "حتشبسوت 3.pdf"
+  },
+  {
+    "id": "cat-091",
+    "title": "موجز تاريخ مصر من العصر الفرعوني إلي العصر الجمهوري",
+    "author": "محمد عرموش",
+    "departmentId": "near-east",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر والشرق الأدنى"
+    ],
+    "tags": [
+      "مصر والشرق الأدنى",
+      "محمد",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (646 صفحة) ضمن تاريخ الشرق الأدنى القديم وأوروبا ومصر الحديثة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 646,
+    "sizeMB": 7.04,
+    "coverUrl": "/covers/cat-091.jpg",
+    "fileName": "موجز تاريخ مصر من العصر الفرعوني إلي العصر الجمهوري.pdf"
+  },
+  {
+    "id": "cat-092",
+    "title": "المناجم والمحاجر في مصر القديمة أمينة عبد الفتاح محمد السودانى",
+    "author": "د. أمينة عبد الفتاح السوداني",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (614 صفحة) ضمن تاريخ وحضارة مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 614,
+    "sizeMB": 9.46,
+    "coverUrl": "/covers/cat-092.jpg",
+    "fileName": "المناجم والمحاجر في مصر القديمة_ أمينة عبد الفتاح محمد السودانى.pdf"
+  },
+  {
+    "id": "cat-093",
+    "title": "اللغة المصرية القديمة - عبد الحليم نور الدين",
+    "author": "أ.د. عبد الحليم نور الدين",
+    "departmentId": "lang",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2016",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "أ.د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (573 صفحة) ضمن اللغة المصرية القديمة والخطوط القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 573,
+    "sizeMB": 22.97,
+    "coverUrl": "/covers/cat-093.jpg",
+    "fileName": "اللغة المصرية القديمة - عبد الحليم نور الدين.pdf"
+  },
+  {
+    "id": "cat-094",
+    "title": "موسوعة الحضارات القديمة الميسرة",
+    "author": "أ.د. محمد سهيل طقوش وآخرون",
+    "departmentId": "near-east",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "encyclopedia",
+    "rights": "catalog_only",
+    "year": "2011",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر والشرق الأدنى"
+    ],
+    "tags": [
+      "مصر والشرق الأدنى",
+      "أ.د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (568 صفحة) ضمن تاريخ الشرق الأدنى القديم وأوروبا ومصر الحديثة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 568,
+    "sizeMB": 15.09,
+    "coverUrl": "/covers/cat-094.jpg",
+    "fileName": "موسوعة الحضارات القديمة الميسرة.pdf"
+  },
+  {
+    "id": "cat-095",
+    "title": "دراسات في تاريخ الشرق الأدنى القديم: مصر العراق إيران",
+    "author": "د. أحمد أمين سليم",
+    "departmentId": "near-east",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "بلاد الرافدين"
+    ],
+    "tags": [
+      "بلاد الرافدين",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (544 صفحة) ضمن تاريخ الشرق الأدنى القديم وأوروبا ومصر الحديثة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 544,
+    "sizeMB": 22.4,
+    "coverUrl": "/covers/cat-095.jpg",
+    "fileName": "دراسات في تاريخ الشرق الأدني القديم مصر العراق ايران 2.pdf"
+  },
+  {
+    "id": "cat-096",
+    "title": "تاريخ مصر القديم",
+    "author": "أ.د. عبد العزيز صالح",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "أ.د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (536 صفحة) ضمن تاريخ وحضارة مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 536,
+    "sizeMB": 12.26,
+    "coverUrl": "/covers/cat-096.jpg",
+    "fileName": "تاريخ مصر القديم.pdf"
+  },
+  {
+    "id": "cat-097",
+    "title": "رمضان عبده الجزء الثاني",
+    "author": "أ.د. رمضان عبده علي",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "أ.د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (518 صفحة) ضمن تاريخ وحضارة مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 518,
+    "sizeMB": 12.9,
+    "coverUrl": "/covers/cat-097.jpg",
+    "fileName": "رمضان عبده الجزء الثاني.pdf"
+  },
+  {
+    "id": "cat-098",
+    "title": "Faulkner, Middle Egyptian(Boris)",
+    "author": "Raymond Faulkner",
+    "departmentId": "lang",
+    "eraId": "middle-kingdom",
+    "language": "en",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1982",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "Raymond",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (500 صفحة) ضمن اللغة المصرية القديمة والخطوط القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 500,
+    "sizeMB": 21.76,
+    "coverUrl": "/covers/cat-098.jpg",
+    "fileName": "Faulkner, Middle Egyptian(Boris).pdf"
+  },
+  {
+    "id": "cat-099",
+    "title": "الحضارة المصرية القديمة 1 بيومي مهران",
+    "author": "أ.د. محمد بيومي مهران",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "أ.د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (494 صفحة) ضمن تاريخ وحضارة مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 494,
+    "sizeMB": 12.0,
+    "coverUrl": "/covers/cat-099.jpg",
+    "fileName": "الحضارة المصرية القديمة 1 بيومي مهران 709 3.pdf"
+  },
+  {
+    "id": "cat-100",
+    "title": "Allen. Middle Egyptian Literature",
+    "author": "James P. Allen",
+    "departmentId": "lang",
+    "eraId": "middle-kingdom",
+    "language": "en",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2015",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "James",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (446 صفحة) ضمن اللغة المصرية القديمة والخطوط القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 446,
+    "sizeMB": 15.53,
+    "coverUrl": "/covers/cat-100.jpg",
+    "fileName": "Allen._Middle_Egyptian_Literature.pdf"
+  },
+  {
+    "id": "cat-101",
+    "title": "Coptic Etymological Dictionary",
+    "author": "Jaroslav Černý",
+    "departmentId": "lang",
+    "eraId": "pharaonic-all",
+    "language": "en",
+    "type": "dictionary",
+    "rights": "catalog_only",
+    "year": "1976",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "Jaroslav",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (405 صفحة) ضمن اللغة المصرية القديمة والخطوط القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 405,
+    "sizeMB": 29.53,
+    "coverUrl": "/covers/cat-101.jpg",
+    "fileName": "88-Coptic Etymological Dictionary.pdf"
+  },
+  {
+    "id": "cat-102",
+    "title": "العصور الحجرية وما قبل الأسرات في مصر والشرق الأدنى القديم - أحمد أمين سليم",
+    "author": "د. أحمد أمين سليم",
+    "departmentId": "near-east",
+    "eraId": "old-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر والشرق الأدنى"
+    ],
+    "tags": [
+      "مصر والشرق الأدنى",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (380 صفحة) ضمن تاريخ الشرق الأدنى القديم وأوروبا ومصر الحديثة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 380,
+    "sizeMB": 10.55,
+    "coverUrl": "/covers/cat-102.jpg",
+    "fileName": "العصور الحجرية وما قبل الأسرات في مصر والشرق الأدنى القديم - أحمد أمين سليم.pdf"
+  },
+  {
+    "id": "cat-103",
+    "title": "هراطيقى عبد الحليم نور الدين",
+    "author": "أ.د. عبد الحليم نور الدين",
+    "departmentId": "lang",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2016",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "أ.د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (349 صفحة) ضمن اللغة المصرية القديمة والخطوط القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 349,
+    "sizeMB": 105.87,
+    "coverUrl": "/covers/cat-103.jpg",
+    "fileName": "هراطيقى عبد الحليم نور الدين.pdf"
+  },
+  {
+    "id": "cat-104",
+    "title": "مصر في العصور الوسطى",
+    "author": "د. محمود محمد الحويري",
+    "departmentId": "near-east",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2002",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر والشرق الأدنى"
+    ],
+    "tags": [
+      "مصر والشرق الأدنى",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (341 صفحة) ضمن تاريخ الشرق الأدنى القديم وأوروبا ومصر الحديثة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 341,
+    "sizeMB": 10.67,
+    "coverUrl": "/covers/cat-104.jpg",
+    "fileName": "مصر فى العصور الوسطى.pdf"
+  },
+  {
+    "id": "cat-105",
+    "title": "تاريخ وحضارة مصر القديمة",
+    "author": "د. سمير أديب",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (336 صفحة) ضمن تاريخ وحضارة مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 336,
+    "sizeMB": 5.4,
+    "coverUrl": "/covers/cat-105.jpg",
+    "fileName": "تاريخ وحضارة مصر القديمة 3.pdf"
+  },
+  {
+    "id": "cat-106",
+    "title": "اخناتون - سيريل الدريد",
+    "author": "سيريل ألدريد",
+    "departmentId": "history",
+    "eraId": "new-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1991",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "سيريل",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (326 صفحة) ضمن تاريخ وحضارة مصر القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 326,
+    "sizeMB": 17.4,
+    "coverUrl": "/covers/cat-106.jpg",
+    "fileName": "اخناتون - سيريل الدريد.pdf"
+  },
+  {
+    "id": "cat-107",
+    "title": "سمات وأسس الخط الهيراطيقى",
+    "author": "د. عبد الرحمن أبو زيد",
+    "departmentId": "lang",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "مصر القديمة",
+      "د.",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (293 صفحة) ضمن اللغة المصرية القديمة والخطوط القديمة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 293,
+    "sizeMB": 12.3,
+    "coverUrl": "/covers/cat-107.jpg",
+    "fileName": "سمات وأسس الخط الهيراطيقى.pdf"
+  },
+  {
+    "id": "cat-108",
+    "title": "تاريخ مصر الحديث",
+    "author": "ماسيمو كامبانيني / ترجمة عماد البغدادي",
+    "departmentId": "near-east",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2006",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "مصر والشرق الأدنى"
+    ],
+    "tags": [
+      "مصر والشرق الأدنى",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (290 صفحة) ضمن تاريخ الشرق الأدنى القديم وأوروبا ومصر الحديثة. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 290,
+    "sizeMB": 8.01,
+    "coverUrl": "/covers/cat-108.jpg",
+    "fileName": "تاريخ مصر الحديث 3.pdf"
+  },
+  {
+    "id": "cat-109",
+    "title": "دراسات علمية فى ترميم وصيانة الآثار غير العضوية",
+    "author": "مؤلف متخصص (فهرس مكتبة خزانة مصر)",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "معاصر",
+    "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
+    "sites": [
+      "المواقع الأثرية المصرية"
+    ],
+    "tags": [
+      "المواقع الأثرية المصرية",
+      "فهرس خزانة مصر"
+    ],
+    "description": "مرجع متخصص موثّق (287 صفحة) ضمن دراسة جامعية وامتحانات وإرشاد سياحي. يعرض الموقع بطاقته الببليوجرافية الكاملة والتوثيق الأكاديمي الجاهز مع رابط للبحث عن النسخة الرسمية احتراماً لحقوق المؤلف والناشر.",
+    "featured": false,
+    "pages": 287,
+    "sizeMB": 6.52,
+    "coverUrl": "/covers/cat-109.jpg",
+    "fileName": "دراسات علمية فى ترميم وصيانة الآثار غير العضوية 3.pdf"
+  }
+]
