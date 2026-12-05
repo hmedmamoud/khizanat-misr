@@ -1,0 +1,65 @@
+import type { Metadata } from 'next';
+import { Amiri, Cairo } from 'next/font/google';
+import './globals.css';
+
+const cairo = Cairo({
+  subsets: ['arabic', 'latin'],
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-cairo',
+  display: 'swap',
+});
+
+const amiri = Amiri({
+  subsets: ['arabic', 'latin'],
+  weight: ['400', '700'],
+  variable: '--font-amiri',
+  display: 'swap',
+});
+
+export const metadata: Metadata = {
+  title: {
+    default: 'خزانة مصر | المكتبة الرقمية والفهرس المتخصص في التاريخ والآثار المصرية',
+    template: '%s | خزانة مصر',
+  },
+  description:
+    'خزانة مصر: أول مكتبة وفهرس رقمي متخصص في التاريخ والآثار المصرية عبر العصور — قراءة وتحميل مباشر لكتب الملكية العامة والمراجع المفتوحة مع توثيق أكاديمي فوري.',
+  openGraph: {
+    title: 'خزانة مصر | المكتبة الرقمية للتاريخ والآثار المصرية',
+    description:
+      '150 مرجعاً مصنّفاً عبر العصور المصرية الثمانية: 41 كتاباً متاحاً للقراءة والتحميل المباشر و109 بطاقة فهرسة وتوثيق أكاديمي.',
+    type: 'website',
+    locale: 'ar_EG',
+  },
+};
+
+const themeInitScript = `
+(function() {
+  try {
+    if (localStorage.getItem('khizanat_theme') === 'dark') {
+      document.documentElement.classList.add('dark');
+    }
+  } catch (e) {}
+})();
+`;
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html
+      lang="ar"
+      dir="rtl"
+      suppressHydrationWarning
+      className={`${cairo.variable} ${amiri.variable}`}
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
+      <body className="antialiased selection:bg-amber-200/70 selection:text-slate-900">
+        {children}
+      </body>
+    </html>
+  );
+}
