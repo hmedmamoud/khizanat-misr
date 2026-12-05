@@ -34,7 +34,10 @@ export function mapDbEraRow(row: DbEraRow): Era {
   };
 }
 
-export function mapDbBookRow(row: DbBookRow): Book {
+export function mapDbBookRow(
+  row: DbBookRow,
+  options?: { exposeUpstreamDownloadUrl?: boolean }
+): Book {
   const base = {
     rights: row.rights,
     rightsVerified: Boolean(row.rights_verified),
@@ -42,6 +45,10 @@ export function mapDbBookRow(row: DbBookRow): Book {
     rightsBasis: row.rights_basis,
   };
   const authorized = canBookExposePdf(base);
+  const upstreamDownloadUrl = sanitizeAuthorizedUrl(row.download_url, authorized);
+  const publicDownloadUrl = upstreamDownloadUrl
+    ? `/api/download/${encodeURIComponent(row.id)}`
+    : null;
 
   return {
     id: row.id,
@@ -71,12 +78,14 @@ export function mapDbBookRow(row: DbBookRow): Book {
     rightsVerified: base.rightsVerified,
     needsRightsReview: base.needsRightsReview,
     readUrl: sanitizeAuthorizedUrl(row.read_url, authorized),
-    downloadUrl: sanitizeAuthorizedUrl(row.download_url, authorized),
+    downloadUrl: options?.exposeUpstreamDownloadUrl ? upstreamDownloadUrl : publicDownloadUrl,
     searchNormalized: row.search_normalized || '',
   };
 }
 
-export async function getCatalogSnapshot(): Promise<CatalogSnapshot> {
+export async function getCatalogSnapshot(
+  options?: { exposeUpstreamDownloadUrl?: boolean }
+): Promise<CatalogSnapshot> {
   const supabase = createPublicSupabaseClient();
 
   const [deptRes, eraRes, bookRes, pathRes, pathBooksRes] = await Promise.all([
@@ -97,7 +106,7 @@ export async function getCatalogSnapshot(): Promise<CatalogSnapshot> {
 
   const departments = ((deptRes.data ?? []) as DbDepartmentRow[]).map(mapDbDepartmentRow);
   const eras = ((eraRes.data ?? []) as DbEraRow[]).map(mapDbEraRow);
-  const books = ((bookRes.data ?? []) as DbBookRow[]).map(mapDbBookRow);
+  const books = ((bookRes.data ?? []) as DbBookRow[]).map((row) => mapDbBookRow(row, options));
 
   const pathBooksByPath = new Map<string, string[]>();
   for (const link of (pathBooksRes.data ?? []) as DbReadingPathBookRow[]) {
@@ -118,7 +127,10 @@ export async function getCatalogSnapshot(): Promise<CatalogSnapshot> {
   return { departments, eras, books, readingPaths };
 }
 
-export async function getBookById(id: string): Promise<Book | null> {
+export async function getBookById(
+  id: string,
+  options?: { exposeUpstreamDownloadUrl?: boolean }
+): Promise<Book | null> {
   const supabase = createPublicSupabaseClient();
   const { data, error } = await supabase
     .from('books')
@@ -129,7 +141,17 @@ export async function getBookById(id: string): Promise<Book | null> {
   if (error) {
     throw new Error(`Failed to fetch book ${id}: ${error.message}`);
   }
-  return data ? mapDbBookRow(data as DbBookRow) : null;
+  return data ? mapDbBookRow(data as DbBookRow, options) : null;
+}
+
+export async function getAuthorizedDownloadTarget(
+  id: string
+): Promise<{ book: Book; upstreamUrl: string } | null> {
+  const book = await getBookById(id, { exposeUpstreamDownloadUrl: true });
+  if (!book || !canBookExposePdf(book) || !book.downloadUrl) {
+    return null;
+  }
+  return { book, upstreamUrl: book.downloadUrl };
 }
 
 export async function getAllBookIds(): Promise<string[]> {
@@ -160,5 +182,5 @@ export async function getRelatedBooks(
   if (error) {
     throw new Error(`Failed to fetch related books: ${error.message}`);
   }
-  return ((data ?? []) as DbBookRow[]).map(mapDbBookRow);
+  return ((data ?? []) as DbBookRow[]).map((row) => mapDbBookRow(row));
 }

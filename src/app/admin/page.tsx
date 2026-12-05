@@ -55,7 +55,7 @@ export default async function AdminPage() {
     );
   }
 
-  const catalog = await getCatalogSnapshot();
+  const catalog = await getCatalogSnapshot({ exposeUpstreamDownloadUrl: true });
 
   return (
     <div className="min-h-screen bg-[#F7F3EA] text-stone-900 dark:bg-[#0C1320] dark:text-slate-100">

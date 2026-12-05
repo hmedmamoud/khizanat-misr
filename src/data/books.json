@@ -915,7 +915,7 @@
   {
     "id": "rel-steindorff-1923",
     "title": "ديانة قدماء المصريين (الطبعة الأولى 1923)",
-    "author": "الأستاذ جورج إشتيندورف (تعريب د. سليم حسن)",
+    "author": "جورج إشتيندورف (ترجمة: د. سليم حسن)",
     "departmentId": "religion",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -1662,7 +1662,7 @@
   {
     "id": "cat-017",
     "title": "كتاب الموتى الفرعوني (برت إم هرو — عن بردية آني بالمتحف البريطاني)",
-    "author": "والس بدج (ترجمة د. فيليب عطية)",
+    "author": "والس بدج (ترجمة: د. فيليب عطية)",
     "departmentId": "religion",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -1842,7 +1842,7 @@
   {
     "id": "cat-024",
     "title": "الآثار المصرية في وادي النيل — الجزء الخامس (من فيلة إلى الخرطوم)",
-    "author": "جيمس بيكي (ترجمة نور الدين الزراري)",
+    "author": "جيمس بيكي (ترجمة: نور الدين الزراري)",
     "departmentId": "history",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -1868,7 +1868,7 @@
   {
     "id": "cat-025",
     "title": "الآثار المصرية في وادي النيل — الجزء الثاني",
-    "author": "جيمس بيكي (ترجمة لبيب حبشي وشفيق فريد)",
+    "author": "جيمس بيكي (ترجمة: لبيب حبشي وشفيق فريد)",
     "departmentId": "history",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -1972,7 +1972,7 @@
   {
     "id": "cat-029",
     "title": "آلهة المصريين",
-    "author": "واليس بدج / ترجمة محمد حسين يونس",
+    "author": "والس بدج (ترجمة: محمد حسين يونس)",
     "departmentId": "religion",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -1997,7 +1997,7 @@
   {
     "id": "cat-030",
     "title": "الموت والعالم الآخر في مصر القديمة ج1",
-    "author": "يان أسمان / ترجمة محمود قاسم",
+    "author": "يان أسمان (ترجمة: محمود قاسم)",
     "departmentId": "religion",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -2330,7 +2330,7 @@
   {
     "id": "cat-043",
     "title": "الإمبراطورية البيزنطية",
-    "author": "نورمان بينز / تعريب د. حسين مؤنس",
+    "author": "نورمان بينز (ترجمة: د. حسين مؤنس)",
     "departmentId": "coptic",
     "eraId": "coptic",
     "language": "ar",
@@ -2381,7 +2381,7 @@
   {
     "id": "cat-045",
     "title": "أساطير معبد إدفو",
-    "author": "ترجمة محسن لطفي السيد / مراجعة د. محمد صالح",
+    "author": "ترجمة: محسن لطفي السيد (مراجعة: د. محمد صالح)",
     "departmentId": "religion",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -2406,7 +2406,7 @@
   {
     "id": "cat-046",
     "title": "وادي الملوك: أفق الأبدية",
-    "author": "إيريك هورنونج / ترجمة محمود ماهر طه",
+    "author": "إيريك هورنونج (ترجمة: محمود ماهر طه)",
     "departmentId": "arch",
     "eraId": "new-kingdom",
     "language": "ar",
@@ -2560,7 +2560,7 @@
   {
     "id": "cat-052",
     "title": "الرمز والأسطورة فى مصر القديمة",
-    "author": "ر. ت. راندل كلارك / ترجمة أحمد صليحة",
+    "author": "ر. ت. راندل كلارك (ترجمة: أحمد صليحة)",
     "departmentId": "religion",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -2662,14 +2662,14 @@
   },
   {
     "id": "cat-056",
-    "title": "المعابد المصرية (عبد الرحمن)-1",
-    "author": "د. عبد الرحمن",
+    "title": "المعابد المصرية في العصرين البطلمي والروماني (الجزءان الأول والثاني)",
+    "author": "د. عبد الرحمن علي عبد الرحمن",
     "departmentId": "arch",
     "eraId": "pharaonic-all",
     "language": "ar",
     "type": "book",
     "rights": "catalog_only",
-    "year": "معاصر",
+    "year": "2012",
     "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
     "sites": [
       "المواقع الأثرية المصرية"
@@ -2689,7 +2689,7 @@
   {
     "id": "cat-057",
     "title": "الآثار المصرية في وادي النيل ج4",
-    "author": "جيمس بيكي / ترجمة نور الدين الزراري",
+    "author": "جيمس بيكي (ترجمة: نور الدين الزراري)",
     "departmentId": "arch",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -2714,7 +2714,7 @@
   {
     "id": "cat-058",
     "title": "مقبرة عبريا: كشف في سقارة",
-    "author": "ألان زيفي / ترجمة عماد عدلي",
+    "author": "ألان زيفي (ترجمة: عماد عدلي)",
     "departmentId": "arch",
     "eraId": "old-kingdom",
     "language": "ar",
@@ -2895,7 +2895,7 @@
   {
     "id": "cat-065",
     "title": "آلهة مصر القديمة وأساطيرها",
-    "author": "روبرت آرمور / ترجمة مروة الفقي",
+    "author": "روبرت آرمور (ترجمة: مروة الفقي)",
     "departmentId": "religion",
     "eraId": "pharaonic-all",
     "language": "ar",
@@ -3749,14 +3749,14 @@
   },
   {
     "id": "cat-098",
-    "title": "Faulkner, Middle Egyptian(Boris)",
-    "author": "Raymond Faulkner",
+    "title": "A Concise Dictionary of Middle Egyptian",
+    "author": "Raymond O. Faulkner (Modernized by Boris Jegorović)",
     "departmentId": "lang",
     "eraId": "middle-kingdom",
     "language": "en",
     "type": "book",
     "rights": "catalog_only",
-    "year": "1982",
+    "year": "2017",
     "publisher": "بطاقة فهرسة — راجع بيانات الطبعة الرسمية",
     "sites": [
       "مصر القديمة"
@@ -3771,7 +3771,8 @@
     "pages": 500,
     "sizeMB": 21.76,
     "coverUrl": "/covers/cat-098.jpg",
-    "fileName": "Faulkner, Middle Egyptian(Boris).pdf"
+    "fileName": "Faulkner, Middle Egyptian(Boris).pdf",
+    "titleAr": "معجم اللغة المصرية الوسطى المختصر"
   },
   {
     "id": "cat-099",
@@ -4010,7 +4011,7 @@
   {
     "id": "cat-108",
     "title": "تاريخ مصر الحديث",
-    "author": "ماسيمو كامبانيني / ترجمة عماد البغدادي",
+    "author": "ماسيمو كامبانيني (ترجمة: عماد البغدادي)",
     "departmentId": "near-east",
     "eraId": "modern",
     "language": "ar",

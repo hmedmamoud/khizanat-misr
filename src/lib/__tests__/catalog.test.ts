@@ -93,7 +93,11 @@ describe('Copyright & PDF authorization guardrails', () => {
     const valid = mapDbBookRow(makeDbBookRow());
     expect(canBookExposePdf(valid)).toBe(true);
     expect(valid.readUrl).toContain('sh-05.pdf');
-    expect(valid.downloadUrl).toContain('sh-05.pdf');
+    expect(valid.downloadUrl).toBe('/api/download/sh-05');
+    expect(valid.downloadUrl).not.toContain('hmedmamoud');
+
+    const withUpstream = mapDbBookRow(makeDbBookRow(), { exposeUpstreamDownloadUrl: true });
+    expect(withUpstream.downloadUrl).toContain('sh-05.pdf');
 
     const openAccess = mapDbBookRow(
       makeDbBookRow({

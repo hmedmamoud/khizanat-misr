@@ -1,6 +1,5 @@
 import { NextResponse } from 'next/server';
-import { getBookById } from '@/lib/catalog';
-import { canBookExposePdf } from '@/lib/rights';
+import { getAuthorizedDownloadTarget, getBookById } from '@/lib/catalog';
 
 export const dynamic = 'force-dynamic';
 
@@ -17,21 +16,23 @@ interface RouteContext {
  */
 export async function GET(_request: Request, { params }: RouteContext) {
   const { id } = await params;
-  const book = await getBookById(id);
+  const target = await getAuthorizedDownloadTarget(id);
 
-  if (!book) {
-    return NextResponse.json({ error: 'Book not found' }, { status: 404 });
-  }
-
-  if (!canBookExposePdf(book) || !book.downloadUrl) {
+  if (!target) {
+    const exists = await getBookById(id);
+    if (!exists) {
+      return NextResponse.json({ error: 'Book not found' }, { status: 404 });
+    }
     return NextResponse.json(
       { error: 'This record is catalog-only and not authorized for PDF download.' },
       { status: 403 }
     );
   }
 
+  const { book, upstreamUrl } = target;
+
   try {
-    const upstream = await fetch(book.downloadUrl, {
+    const upstream = await fetch(upstreamUrl, {
       method: 'GET',
       redirect: 'manual',
       headers: {

@@ -1,7 +1,7 @@
 import { createBrowserSupabaseClient } from '@/lib/supabase/client';
 import type { UserRole } from '@/types/catalog';
 
-export const SHELF_STORAGE_KEY = 'khizanat_shelf_v3';
+export const SHELF_STORAGE_KEY = 'khizanat_shelf_v4';
 
 export interface ClientSessionState {
   userId: string;
