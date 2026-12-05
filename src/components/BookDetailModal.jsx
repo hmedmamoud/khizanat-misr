@@ -21,19 +21,25 @@ import {
 import { DEPARTMENTS, ERAS, RIGHTS_META, BOOK_TYPES } from '../data/taxonomy';
 import { generateCitations } from '../utils/arabicSearch';
 
-const ARCHIVE_BASE = 'https://archive.org/download/khizanat-misr-egyptology-v1';
+const ARCHIVE_DIRECT_READ = 'https://ia601000.us.archive.org/22/items/khizanat-misr-egyptology-v1';
+const GITHUB_CDN_DOWNLOAD = 'https://github.com/hmedmamoud/khizanat-misr/releases/download/v1.0-books';
 
 export function getBookPdfUrl(bookId, download = false) {
+  const safeId = encodeURIComponent(bookId);
   if (download) {
-    return `/api/download?id=${encodeURIComponent(bookId)}`;
+    if (import.meta.env.PROD) {
+      const dlBase = (import.meta.env.VITE_DOWNLOAD_BASE_URL || GITHUB_CDN_DOWNLOAD).replace(/\/$/, '');
+      return `${dlBase}/${safeId}.pdf`;
+    }
+    return `/api/pdf/${safeId}?download=1`;
   }
-  const cloudBase = (
-    import.meta.env.VITE_PDF_BASE_URL || (import.meta.env.PROD ? ARCHIVE_BASE : '')
+  const readBase = (
+    import.meta.env.VITE_PDF_BASE_URL || (import.meta.env.PROD ? ARCHIVE_DIRECT_READ : '')
   ).replace(/\/$/, '');
-  if (cloudBase) {
-    return `${cloudBase}/${bookId}.pdf`;
+  if (readBase) {
+    return `${readBase}/${safeId}.pdf`;
   }
-  return `/api/pdf/${bookId}`;
+  return `/api/pdf/${safeId}`;
 }
 
 export default function BookDetailModal({
