@@ -6,6 +6,7 @@ import { ArrowRight, Bookmark, Trash2, BookOpen, User } from 'lucide-react';
 import BookCard from '@/components/BookCard';
 import BookDetailModal from '@/components/BookDetailModal';
 import PdfReaderModal from '@/components/PdfReaderModal';
+import BrandLogo from '@/components/BrandLogo';
 import {
   getClientSession,
   persistCloudShelfToggle,
@@ -94,13 +95,16 @@ export default function ShelfClient({ books, departments, eras }: ShelfClientPro
     <div className="min-h-screen bg-[#F7F3EA] text-stone-900 dark:bg-[#0C1320] dark:text-slate-100">
       <header className="sticky top-0 z-40 border-b border-stone-200/80 bg-[#F7F3EA]/92 backdrop-blur-md dark:border-slate-800/80 dark:bg-[#0C1320]/92">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
-          <Link
-            href="/"
-            className="inline-flex items-center gap-2 text-xs font-bold text-stone-700 transition-colors hover:text-amber-800 dark:text-slate-300 dark:hover:text-amber-400"
-          >
-            <ArrowRight className="h-4 w-4" />
-            العودة إلى فهرس خزانة مصر
-          </Link>
+          <div className="flex items-center gap-3">
+            <BrandLogo compact />
+            <Link
+              href="/"
+              className="hidden items-center gap-1.5 rounded-xl border border-stone-300 bg-white px-3 py-1.5 text-xs font-bold text-stone-700 transition-colors hover:border-amber-500 sm:inline-flex dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+            >
+              <ArrowRight className="h-3.5 w-3.5" />
+              الفهرس
+            </Link>
+          </div>
 
           <Link
             href="/auth"

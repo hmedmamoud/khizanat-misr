@@ -5,6 +5,7 @@ import { ArrowRight, ShieldAlert } from 'lucide-react';
 import { checkAdminAccess } from '@/lib/adminAuth';
 import { getCatalogSnapshot } from '@/lib/catalog';
 import AdminDashboardClient from '@/components/AdminDashboardClient';
+import BrandLogo from '@/components/BrandLogo';
 
 export const dynamic = 'force-dynamic';
 
@@ -61,13 +62,16 @@ export default async function AdminPage() {
     <div className="min-h-screen bg-[#F7F3EA] text-stone-900 dark:bg-[#0C1320] dark:text-slate-100">
       <header className="border-b border-stone-200/80 bg-[#F7F3EA]/90 backdrop-blur-md dark:border-slate-800/80 dark:bg-[#0C1320]/90">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
-          <Link
-            href="/"
-            className="inline-flex items-center gap-2 text-xs font-bold text-stone-700 transition-colors hover:text-amber-800 dark:text-slate-300 dark:hover:text-amber-400"
-          >
-            <ArrowRight className="h-4 w-4" />
-            العودة إلى واجهة المكتبة
-          </Link>
+          <div className="flex items-center gap-3">
+            <BrandLogo compact />
+            <Link
+              href="/"
+              className="hidden items-center gap-1.5 text-xs font-bold text-stone-700 transition-colors hover:text-amber-800 sm:inline-flex dark:text-slate-300 dark:hover:text-amber-400"
+            >
+              <ArrowRight className="h-3.5 w-3.5" />
+              الواجهة
+            </Link>
+          </div>
           <Link
             href="/auth"
             className="text-xs font-semibold text-stone-500 hover:text-amber-800 dark:text-slate-400"

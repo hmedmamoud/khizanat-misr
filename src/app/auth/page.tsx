@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { createServerSupabaseClient } from '@/lib/supabase/server';
 import AuthForm from '@/components/AuthForm';
+import BrandLogo from '@/components/BrandLogo';
 import type { UserRole } from '@/types/catalog';
 
 export const dynamic = 'force-dynamic';
@@ -51,16 +52,14 @@ export default async function AuthPage({ searchParams }: AuthPageProps) {
     <div className="min-h-screen bg-[#F7F3EA] text-stone-900 dark:bg-[#0C1320] dark:text-slate-100">
       <header className="border-b border-stone-200/80 bg-[#F7F3EA]/90 backdrop-blur-md dark:border-slate-800/80 dark:bg-[#0C1320]/90">
         <div className="mx-auto flex max-w-xl items-center justify-between px-4 py-3.5 sm:px-6">
+          <BrandLogo compact />
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-xs font-bold text-stone-700 transition-colors hover:text-amber-800 dark:text-slate-300 dark:hover:text-amber-400"
+            className="inline-flex items-center gap-1.5 text-xs font-bold text-stone-700 transition-colors hover:text-amber-800 dark:text-slate-300 dark:hover:text-amber-400"
           >
-            <ArrowRight className="h-4 w-4" />
-            العودة إلى خزانة مصر
+            <ArrowRight className="h-3.5 w-3.5" />
+            المكتبة
           </Link>
-          <span className="font-serif-ar text-sm font-bold text-[#13233a] dark:text-amber-400">
-            خزانة مصر
-          </span>
         </div>
       </header>
 

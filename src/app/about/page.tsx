@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, BookOpen, Compass, Mail, ShieldCheck, UserCheck, Users, Youtube } from 'lucide-react';
+import BrandLogo from '@/components/BrandLogo';
 
 export const metadata: Metadata = {
   title: 'عن خزانة مصر',
@@ -15,14 +16,17 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen bg-[#f7f3ea] text-stone-900 dark:bg-[#0c1320] dark:text-stone-100">
       <header className="border-b border-stone-200/80 bg-[#f7f3ea]/95 backdrop-blur-md dark:border-slate-800 dark:bg-[#0c1320]/95">
-        <div className="mx-auto flex max-w-4xl items-center justify-between px-4 py-4 sm:px-6">
-          <Link
-            href="/"
-            className="inline-flex items-center gap-2 rounded-xl border border-stone-300 bg-white px-3.5 py-2 text-xs font-bold text-stone-800 hover:border-amber-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
-          >
-            <ArrowRight className="h-4 w-4" />
-            العودة إلى خزانة مصر
-          </Link>
+        <div className="mx-auto flex max-w-4xl items-center justify-between px-4 py-3.5 sm:px-6">
+          <div className="flex items-center gap-3">
+            <BrandLogo compact />
+            <Link
+              href="/"
+              className="hidden items-center gap-1.5 rounded-xl border border-stone-300 bg-white px-3 py-1.5 text-xs font-bold text-stone-700 hover:border-amber-500 sm:inline-flex dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+            >
+              <ArrowRight className="h-3.5 w-3.5" />
+              المكتبة
+            </Link>
+          </div>
           <Link
             href="/dmca"
             className="text-xs font-bold text-emerald-800 hover:underline dark:text-emerald-300"

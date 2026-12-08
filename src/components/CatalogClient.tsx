@@ -41,6 +41,7 @@ import BookDetailModal from '@/components/BookDetailModal';
 import PdfReaderModal from '@/components/PdfReaderModal';
 import { AboutModal, DmcaModal } from '@/components/LegalModals';
 import ShelfToast, { type ToastMessage } from '@/components/ShelfToast';
+import BrandLogo from '@/components/BrandLogo';
 import type { Book, CatalogSnapshot } from '@/types/catalog';
 
 const QUICK_CHIPS = [
@@ -55,38 +56,6 @@ const QUICK_CHIPS = [
 ];
 
 const DEFAULT_SHELF: string[] = [];
-
-function BrandEmblem() {
-  return (
-    <svg viewBox="0 0 40 40" className="h-9 w-9 shrink-0 sm:h-10 sm:w-10" aria-hidden="true">
-      <rect
-        x="2"
-        y="2"
-        width="36"
-        height="36"
-        rx="10"
-        className="fill-[#13233a] dark:fill-amber-500"
-      />
-      <rect
-        x="11"
-        y="7"
-        width="18"
-        height="22"
-        rx="9"
-        fill="none"
-        strokeWidth="2"
-        className="stroke-amber-400 dark:stroke-slate-950"
-      />
-      <circle cx="20" cy="14" r="3.5" className="fill-amber-400 dark:fill-slate-950" />
-      <path
-        d="M15 21.5h10M13 31.5h14"
-        strokeWidth="2.2"
-        strokeLinecap="round"
-        className="stroke-amber-400 dark:stroke-slate-950"
-      />
-    </svg>
-  );
-}
 
 interface CatalogClientProps {
   initialData: CatalogSnapshot;
@@ -363,21 +332,15 @@ export default function CatalogClient({ initialData }: CatalogClientProps) {
       {/* Sticky Navbar */}
       <nav className="sticky top-0 z-40 border-b border-stone-200/80 bg-[#f7f3ea]/92 backdrop-blur-md dark:border-slate-800/80 dark:bg-[#0c1320]/92">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
-          <button
-            type="button"
-            onClick={resetFilters}
-            className="flex shrink-0 items-center gap-2.5 text-right"
-          >
-            <BrandEmblem />
-            <div>
-              <div className="font-serif-ar text-xl font-bold leading-none text-[#13233a] dark:text-amber-300">
-                خزانة مصر
-              </div>
-              <div className="mt-1 hidden text-[11px] font-medium text-stone-500 sm:block dark:text-slate-400">
-                المكتبة الرقمية للتاريخ والآثار المصرية
-              </div>
-            </div>
-          </button>
+          <BrandLogo
+            onClick={(e) => {
+              e.preventDefault();
+              resetFilters();
+              setMobileMenuOpen(false);
+              if (activeBook) openBook(null);
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+          />
 
           <div className="hidden items-center gap-5 whitespace-nowrap text-sm font-semibold text-stone-700 lg:flex dark:text-slate-300">
             <button
