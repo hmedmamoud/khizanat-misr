@@ -26,6 +26,9 @@ export const metadata: Metadata = {
   },
   description:
     'خزانة مصر: أول مكتبة وفهرس رقمي متخصص في التاريخ والآثار المصرية عبر العصور — قراءة وتحميل مباشر لكتب الملكية العامة والمراجع المفتوحة مع توثيق أكاديمي فوري.',
+  verification: {
+    google: 'X-TSuvK20IHlCaBGOBi5AlxB9WlhHnPK1pB3hQ8gYMw',
+  },
   openGraph: {
     title: 'خزانة مصر | المكتبة الرقمية للتاريخ والآثار المصرية',
     description:
