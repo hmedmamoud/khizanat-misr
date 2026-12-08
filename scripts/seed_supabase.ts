@@ -227,13 +227,13 @@ async function buildSeedPayload(): Promise<SeedPayload> {
       size_mb: b.sizeMB,
       original_size_mb: b.originalSizeMB ?? null,
       cover_url: b.coverUrl,
-      source_filename: b.fileName,
+      source_filename: b.fileName ?? '',
       rights: b.rights,
       rights_basis: manifestEntry.rights_basis,
       rights_verified: manifestEntry.rights_verified,
       needs_rights_review: manifestEntry.needs_rights_review,
-      read_url: isAuthorizedForPdf ? `${readBase}/${safeId}.pdf` : null,
-      download_url: isAuthorizedForPdf ? `${downloadBase}/${safeId}.pdf` : null,
+      read_url: isAuthorizedForPdf ? ((b as { readUrl?: string }).readUrl || `${readBase}/${safeId}.pdf`) : null,
+      download_url: isAuthorizedForPdf ? ((b as { downloadUrl?: string }).downloadUrl || `${downloadBase}/${safeId}.pdf`) : null,
     };
   });
 
@@ -273,8 +273,8 @@ function validateSeedPayload(payload: SeedPayload): void {
   if (payload.eras.length !== 8) {
     errors.push(`Expected 8 eras, got ${payload.eras.length}`);
   }
-  if (payload.books.length !== 150) {
-    errors.push(`Expected 150 legacy books, got ${payload.books.length}`);
+  if (payload.books.length !== 180) {
+    errors.push(`Expected 180 catalog books, got ${payload.books.length}`);
   }
 
   let authorizedPdfCount = 0;
@@ -341,11 +341,11 @@ function validateSeedPayload(payload: SeedPayload): void {
     }
   }
 
-  if (authorizedPdfCount !== 41) {
-    errors.push(`Expected exactly 41 authorized PDF books, got ${authorizedPdfCount}`);
+  if (authorizedPdfCount !== 56) {
+    errors.push(`Expected exactly 56 authorized PDF books, got ${authorizedPdfCount}`);
   }
-  if (catalogOnlyCount !== 109) {
-    errors.push(`Expected exactly 109 catalog/thesis records with NULL URLs, got ${catalogOnlyCount}`);
+  if (catalogOnlyCount !== 124) {
+    errors.push(`Expected exactly 124 catalog/thesis records with NULL URLs, got ${catalogOnlyCount}`);
   }
 
   if (errors.length > 0) {

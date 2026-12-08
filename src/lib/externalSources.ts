@@ -2,6 +2,29 @@ import type { Book } from '@/types/catalog';
 
 const HTTP_URL_RE = /^https?:\/\//i;
 
+/**
+ * Verified HTTP-200 official external links for Batch 2 Arabic books on Hindawi.
+ * Used as a seamless fallback until Migration 0007 (`external_url` column) is applied in Supabase SQL Editor.
+ * Strictly external links only — NEVER streamed inside PdfReaderModal.
+ */
+export const VERIFIED_EXTERNAL_SOURCES: Record<string, { url: string; label: string }> = {
+  'ar-hnd-selim-geo': { url: 'https://www.hindawi.org/books/84290462/', label: 'اقرأ وحمّل مجاناً على مؤسسة هنداوي' },
+  'ar-hnd-reid-pharaohs': { url: 'https://www.hindawi.org/books/72080313/', label: 'اقرأ وحمّل مجاناً على مؤسسة هنداوي' },
+  'ar-hnd-baikie-ancient': { url: 'https://www.hindawi.org/books/59607051/', label: 'اقرأ وحمّل مجاناً على مؤسسة هنداوي' },
+  'ar-hnd-animal-cult': { url: 'https://www.hindawi.org/books/42583682/', label: 'اقرأ وحمّل مجاناً على مؤسسة هنداوي' },
+  'ar-hnd-bahn-arch': { url: 'https://www.hindawi.org/books/58051617/', label: 'اقرأ وحمّل مجاناً على مؤسسة هنداوي' },
+  'ar-hnd-butler-conquest': { url: 'https://www.hindawi.org/books/74257591/', label: 'اقرأ وحمّل مجاناً على مؤسسة هنداوي' },
+  'ar-hnd-shayyal-egypt': { url: 'https://www.hindawi.org/books/80635758/', label: 'اقرأ وحمّل مجاناً على مؤسسة هنداوي' },
+  'ar-hnd-hanna-middle': { url: 'https://www.hindawi.org/books/31960926/', label: 'اقرأ وحمّل مجاناً على مؤسسة هنداوي' },
+  'ar-hnd-hanna-merchants': { url: 'https://www.hindawi.org/books/82064640/', label: 'اقرأ وحمّل مجاناً على مؤسسة هنداوي' },
+  'ar-hnd-shukri-french': { url: 'https://www.hindawi.org/books/84720948/', label: 'اقرأ وحمّل مجاناً على مؤسسة هنداوي' },
+  'ar-hnd-shukri-19th': { url: 'https://www.hindawi.org/books/86350571/', label: 'اقرأ وحمّل مجاناً على مؤسسة هنداوي' },
+  'ar-hnd-rafii-urabi': { url: 'https://www.hindawi.org/books/27518393/', label: 'اقرأ وحمّل مجاناً على مؤسسة هنداوي' },
+  'ar-hnd-scholch-1878': { url: 'https://www.hindawi.org/books/69642748/', label: 'اقرأ وحمّل مجاناً على مؤسسة هنداوي' },
+  'ar-hnd-shukri-sudan': { url: 'https://www.hindawi.org/books/59585097/', label: 'اقرأ وحمّل مجاناً على مؤسسة هنداوي' },
+  'ar-hnd-toussoun-bio': { url: 'https://www.hindawi.org/books/51595209/', label: 'اقرأ وحمّل مجاناً على مؤسسة هنداوي' },
+};
+
 export interface LegalSourceLink {
   id: string;
   label: string;

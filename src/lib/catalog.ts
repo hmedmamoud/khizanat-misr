@@ -1,6 +1,6 @@
 import { createPublicSupabaseClient } from '@/lib/supabase/server';
 import { canBookExposePdf, sanitizeAuthorizedUrl } from '@/lib/rights';
-import { sanitizeExternalUrl } from '@/lib/externalSources';
+import { sanitizeExternalUrl, VERIFIED_EXTERNAL_SOURCES } from '@/lib/externalSources';
 import type {
   Book,
   CatalogSnapshot,
@@ -99,8 +99,9 @@ export function mapDbBookRow(
     needsRightsReview: base.needsRightsReview,
     readUrl: sanitizeAuthorizedUrl(row.read_url, authorized),
     downloadUrl: options?.exposeUpstreamDownloadUrl ? upstreamDownloadUrl : publicDownloadUrl,
-    externalUrl: sanitizeExternalUrl(row.external_url),
-    externalSourceLabel: row.external_source_label?.trim() || null,
+    externalUrl: sanitizeExternalUrl(row.external_url) ?? VERIFIED_EXTERNAL_SOURCES[row.id]?.url ?? null,
+    externalSourceLabel:
+      row.external_source_label?.trim() || VERIFIED_EXTERNAL_SOURCES[row.id]?.label || null,
     searchNormalized: row.search_normalized || '',
   };
 }

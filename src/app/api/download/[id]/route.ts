@@ -31,6 +31,17 @@ export async function GET(_request: Request, { params }: RouteContext) {
 
   const { book, upstreamUrl } = target;
 
+  // For public institutional Open Access hosts (e.g. ISAC AWS S3, Archive.org) that do not
+  // contain personal usernames, redirect directly so Vercel consumes 0 KB bandwidth.
+  if (!upstreamUrl.toLowerCase().includes('github.com/')) {
+    return NextResponse.redirect(upstreamUrl, {
+      status: 302,
+      headers: {
+        'Cache-Control': 'public, max-age=3600',
+      },
+    });
+  }
+
   try {
     const upstream = await fetch(upstreamUrl, {
       method: 'GET',

@@ -748,5 +748,185 @@
     "rights_basis": "كتاب أكاديمي معاصر (حقوق محفوظة)",
     "rights_verified": true,
     "needs_rights_review": false
+  },
+  "isac-oimp31": {
+    "rights": "open_access",
+    "rights_basis": "Open Access — Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isac-oic7": {
+    "rights": "open_access",
+    "rights_basis": "Open Access — Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isac-saoc35": {
+    "rights": "open_access",
+    "rights_basis": "Open Access — Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isac-oimp33": {
+    "rights": "open_access",
+    "rights_basis": "Open Access — Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isac-oic5": {
+    "rights": "open_access",
+    "rights_basis": "Open Access — Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isac-saoc12": {
+    "rights": "open_access",
+    "rights_basis": "Open Access — Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isac-saoc19": {
+    "rights": "open_access",
+    "rights_basis": "Open Access — Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isac-day-life": {
+    "rights": "open_access",
+    "rights_basis": "Open Access — Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isac-oimp35": {
+    "rights": "open_access",
+    "rights_basis": "Open Access — Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isac-oic15": {
+    "rights": "open_access",
+    "rights_basis": "Open Access — Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isac-epigrapher": {
+    "rights": "open_access",
+    "rights_basis": "Open Access — Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isac-saoc36": {
+    "rights": "open_access",
+    "rights_basis": "Open Access — Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isac-saoc37": {
+    "rights": "open_access",
+    "rights_basis": "Open Access — Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isac-oic18": {
+    "rights": "open_access",
+    "rights_basis": "Open Access — Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "isac-saoc54": {
+    "rights": "open_access",
+    "rights_basis": "Open Access — Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "ar-hnd-selim-geo": {
+    "rights": "catalog_only",
+    "rights_basis": "بطاقة فهرسة وتوثيق مع رابط قراءة رسمي على مؤسسة هنداوي (https://www.hindawi.org/books/84290462/) — بدون بث PDF داخل المنصة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "ar-hnd-reid-pharaohs": {
+    "rights": "catalog_only",
+    "rights_basis": "بطاقة فهرسة وتوثيق مع رابط قراءة رسمي على مؤسسة هنداوي (https://www.hindawi.org/books/72080313/) — بدون بث PDF داخل المنصة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "ar-hnd-baikie-ancient": {
+    "rights": "catalog_only",
+    "rights_basis": "بطاقة فهرسة وتوثيق مع رابط قراءة رسمي على مؤسسة هنداوي (https://www.hindawi.org/books/59607051/) — بدون بث PDF داخل المنصة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "ar-hnd-animal-cult": {
+    "rights": "catalog_only",
+    "rights_basis": "بطاقة فهرسة وتوثيق مع رابط قراءة رسمي على مؤسسة هنداوي (https://www.hindawi.org/books/42583682/) — بدون بث PDF داخل المنصة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "ar-hnd-bahn-arch": {
+    "rights": "catalog_only",
+    "rights_basis": "بطاقة فهرسة وتوثيق مع رابط قراءة رسمي على مؤسسة هنداوي (https://www.hindawi.org/books/58051617/) — بدون بث PDF داخل المنصة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "ar-hnd-butler-conquest": {
+    "rights": "catalog_only",
+    "rights_basis": "بطاقة فهرسة وتوثيق مع رابط قراءة رسمي على مؤسسة هنداوي (https://www.hindawi.org/books/74257591/) — بدون بث PDF داخل المنصة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "ar-hnd-shayyal-egypt": {
+    "rights": "catalog_only",
+    "rights_basis": "بطاقة فهرسة وتوثيق مع رابط قراءة رسمي على مؤسسة هنداوي (https://www.hindawi.org/books/80635758/) — بدون بث PDF داخل المنصة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "ar-hnd-hanna-middle": {
+    "rights": "catalog_only",
+    "rights_basis": "بطاقة فهرسة وتوثيق مع رابط قراءة رسمي على مؤسسة هنداوي (https://www.hindawi.org/books/31960926/) — بدون بث PDF داخل المنصة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "ar-hnd-hanna-merchants": {
+    "rights": "catalog_only",
+    "rights_basis": "بطاقة فهرسة وتوثيق مع رابط قراءة رسمي على مؤسسة هنداوي (https://www.hindawi.org/books/82064640/) — بدون بث PDF داخل المنصة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "ar-hnd-shukri-french": {
+    "rights": "catalog_only",
+    "rights_basis": "بطاقة فهرسة وتوثيق مع رابط قراءة رسمي على مؤسسة هنداوي (https://www.hindawi.org/books/84720948/) — بدون بث PDF داخل المنصة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "ar-hnd-shukri-19th": {
+    "rights": "catalog_only",
+    "rights_basis": "بطاقة فهرسة وتوثيق مع رابط قراءة رسمي على مؤسسة هنداوي (https://www.hindawi.org/books/86350571/) — بدون بث PDF داخل المنصة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "ar-hnd-rafii-urabi": {
+    "rights": "catalog_only",
+    "rights_basis": "بطاقة فهرسة وتوثيق مع رابط قراءة رسمي على مؤسسة هنداوي (https://www.hindawi.org/books/27518393/) — بدون بث PDF داخل المنصة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "ar-hnd-scholch-1878": {
+    "rights": "catalog_only",
+    "rights_basis": "بطاقة فهرسة وتوثيق مع رابط قراءة رسمي على مؤسسة هنداوي (https://www.hindawi.org/books/69642748/) — بدون بث PDF داخل المنصة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "ar-hnd-shukri-sudan": {
+    "rights": "catalog_only",
+    "rights_basis": "بطاقة فهرسة وتوثيق مع رابط قراءة رسمي على مؤسسة هنداوي (https://www.hindawi.org/books/59585097/) — بدون بث PDF داخل المنصة",
+    "rights_verified": true,
+    "needs_rights_review": false
+  },
+  "ar-hnd-toussoun-bio": {
+    "rights": "catalog_only",
+    "rights_basis": "بطاقة فهرسة وتوثيق مع رابط قراءة رسمي على مؤسسة هنداوي (https://www.hindawi.org/books/51595209/) — بدون بث PDF داخل المنصة",
+    "rights_verified": true,
+    "needs_rights_review": false
   }
 }

@@ -4071,5 +4071,845 @@
     "sizeMB": 6.52,
     "coverUrl": "/covers/cat-109.jpg",
     "fileName": "دراسات علمية فى ترميم وصيانة الآثار غير العضوية 3.pdf"
+  },
+  {
+    "id": "isac-oimp31",
+    "title": "The Life of Meresamun: A Temple Singer in Ancient Egypt (OIMP 31)",
+    "titleAr": "حياة ميرس آمون: منشدة المعبد في مصر القديمة",
+    "author": "Emily Teeter & Janet H. Johnson (eds.)",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "en",
+    "type": "reference",
+    "rights": "open_access",
+    "year": "2009",
+    "publisher": "Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "ISAC",
+      "جامعة شيكاغو",
+      "وصول مفتوح",
+      "علم المصريات"
+    ],
+    "description": "مرجع أكاديمي مفتوح الوصول (144 صفحة) من إصدارات معهد دراسة الثقافات القديمة بجامعة شيكاغو (ISAC)، متاح رسمياً للقراءة المباشرة والتحميل المجاني.",
+    "featured": true,
+    "pages": 144,
+    "sizeMB": 4.91,
+    "coverUrl": "/covers/isac-oimp31.jpg",
+    "readUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/oimp31.pdf",
+    "downloadUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/oimp31.pdf"
+  },
+  {
+    "id": "isac-oic7",
+    "title": "Medinet Habu Studies 1928/29 (OIC 7)",
+    "titleAr": "دراسات معبد مدينة هابو (1928–1929)",
+    "author": "Uvo Hölscher & John A. Wilson",
+    "departmentId": "arch",
+    "eraId": "new-kingdom",
+    "language": "en",
+    "type": "reference",
+    "rights": "open_access",
+    "year": "1930",
+    "publisher": "Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "ISAC",
+      "جامعة شيكاغو",
+      "وصول مفتوح",
+      "علم المصريات"
+    ],
+    "description": "مرجع أكاديمي مفتوح الوصول (50 صفحة) من إصدارات معهد دراسة الثقافات القديمة بجامعة شيكاغو (ISAC)، متاح رسمياً للقراءة المباشرة والتحميل المجاني.",
+    "featured": false,
+    "pages": 50,
+    "sizeMB": 6.49,
+    "coverUrl": "/covers/isac-oic7.jpg",
+    "readUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/oic7.pdf",
+    "downloadUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/oic7.pdf"
+  },
+  {
+    "id": "isac-saoc35",
+    "title": "Studies in Honor of John A. Wilson (SAOC 35)",
+    "titleAr": "دراسات في المصريات تكريماً لجون ويلسون",
+    "author": "Oriental Institute (ed.)",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "en",
+    "type": "reference",
+    "rights": "open_access",
+    "year": "1969",
+    "publisher": "Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "ISAC",
+      "جامعة شيكاغو",
+      "وصول مفتوح",
+      "علم المصريات"
+    ],
+    "description": "مرجع أكاديمي مفتوح الوصول (144 صفحة) من إصدارات معهد دراسة الثقافات القديمة بجامعة شيكاغو (ISAC)، متاح رسمياً للقراءة المباشرة والتحميل المجاني.",
+    "featured": false,
+    "pages": 144,
+    "sizeMB": 9.8,
+    "coverUrl": "/covers/isac-saoc35.jpg",
+    "readUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/saoc35.pdf",
+    "downloadUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/saoc35.pdf"
+  },
+  {
+    "id": "isac-oimp33",
+    "title": "Before the Pyramids: The Origins of Egyptian Civilization (OIMP 33)",
+    "titleAr": "قبل الأهرامات: أصول الحضارة المصرية",
+    "author": "Emily Teeter (ed.)",
+    "departmentId": "history",
+    "eraId": "old-kingdom",
+    "language": "en",
+    "type": "book",
+    "rights": "open_access",
+    "year": "2011",
+    "publisher": "Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "ISAC",
+      "جامعة شيكاغو",
+      "وصول مفتوح",
+      "علم المصريات"
+    ],
+    "description": "مرجع أكاديمي مفتوح الوصول (288 صفحة) من إصدارات معهد دراسة الثقافات القديمة بجامعة شيكاغو (ISAC)، متاح رسمياً للقراءة المباشرة والتحميل المجاني.",
+    "featured": true,
+    "pages": 288,
+    "sizeMB": 11.1,
+    "coverUrl": "/covers/isac-oimp33.jpg",
+    "readUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/oimp33.pdf",
+    "downloadUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/oimp33.pdf"
+  },
+  {
+    "id": "isac-oic5",
+    "title": "Medinet Habu 1924–28 (OIC 5)",
+    "titleAr": "حفائر معبد مدينة هابو (1924–1928)",
+    "author": "Harold H. Nelson & Uvo Hölscher",
+    "departmentId": "arch",
+    "eraId": "new-kingdom",
+    "language": "en",
+    "type": "reference",
+    "rights": "open_access",
+    "year": "1929",
+    "publisher": "Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "ISAC",
+      "جامعة شيكاغو",
+      "وصول مفتوح",
+      "علم المصريات"
+    ],
+    "description": "مرجع أكاديمي مفتوح الوصول (78 صفحة) من إصدارات معهد دراسة الثقافات القديمة بجامعة شيكاغو (ISAC)، متاح رسمياً للقراءة المباشرة والتحميل المجاني.",
+    "featured": false,
+    "pages": 78,
+    "sizeMB": 12.53,
+    "coverUrl": "/covers/isac-oic5.jpg",
+    "readUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/oic5.pdf",
+    "downloadUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/oic5.pdf"
+  },
+  {
+    "id": "isac-saoc12",
+    "title": "Historical Records of Ramses III: The Texts in Medinet Habu (SAOC 12)",
+    "titleAr": "السجلات التاريخية لرمسيس الثالث: نصوص مدينة هابو",
+    "author": "William F. Edgerton & John A. Wilson",
+    "departmentId": "history",
+    "eraId": "new-kingdom",
+    "language": "en",
+    "type": "reference",
+    "rights": "open_access",
+    "year": "1936",
+    "publisher": "Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "ISAC",
+      "جامعة شيكاغو",
+      "وصول مفتوح",
+      "علم المصريات"
+    ],
+    "description": "مرجع أكاديمي مفتوح الوصول (176 صفحة) من إصدارات معهد دراسة الثقافات القديمة بجامعة شيكاغو (ISAC)، متاح رسمياً للقراءة المباشرة والتحميل المجاني.",
+    "featured": false,
+    "pages": 176,
+    "sizeMB": 12.94,
+    "coverUrl": "/covers/isac-saoc12.jpg",
+    "readUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/saoc12.pdf",
+    "downloadUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/saoc12.pdf"
+  },
+  {
+    "id": "isac-saoc19",
+    "title": "The Coregency of Ramses II with Seti I and the Date of the Great Hypostyle Hall at Karnak (SAOC 19)",
+    "titleAr": "الحكم المشترك لرمسيس الثاني وسيتي الأول وصالة الأعمدة بالكرنك",
+    "author": "Keith C. Seele",
+    "departmentId": "arch",
+    "eraId": "new-kingdom",
+    "language": "en",
+    "type": "reference",
+    "rights": "open_access",
+    "year": "1940",
+    "publisher": "Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "ISAC",
+      "جامعة شيكاغو",
+      "وصول مفتوح",
+      "علم المصريات"
+    ],
+    "description": "مرجع أكاديمي مفتوح الوصول (110 صفحة) من إصدارات معهد دراسة الثقافات القديمة بجامعة شيكاغو (ISAC)، متاح رسمياً للقراءة المباشرة والتحميل المجاني.",
+    "featured": false,
+    "pages": 110,
+    "sizeMB": 13.0,
+    "coverUrl": "/covers/isac-saoc19.jpg",
+    "readUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/saoc19.pdf",
+    "downloadUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/saoc19.pdf"
+  },
+  {
+    "id": "isac-day-life",
+    "title": "A Day in the Life of Ancient Egypt",
+    "titleAr": "يوم في حياة مصر القديمة",
+    "author": "ISAC Museum (University of Chicago)",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "en",
+    "type": "book",
+    "rights": "open_access",
+    "year": "2020",
+    "publisher": "Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "ISAC",
+      "جامعة شيكاغو",
+      "وصول مفتوح",
+      "علم المصريات"
+    ],
+    "description": "مرجع أكاديمي مفتوح الوصول (16 صفحة) من إصدارات معهد دراسة الثقافات القديمة بجامعة شيكاغو (ISAC)، متاح رسمياً للقراءة المباشرة والتحميل المجاني.",
+    "featured": false,
+    "pages": 16,
+    "sizeMB": 13.59,
+    "coverUrl": "/covers/isac-day-life.jpg",
+    "readUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/A_Day_in_the_Life.pdf",
+    "downloadUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/A_Day_in_the_Life.pdf"
+  },
+  {
+    "id": "isac-oimp35",
+    "title": "Between Heaven and Earth: Birds in Ancient Egypt (OIMP 35)",
+    "titleAr": "بين السماء والأرض: الطيور في مصر القديمة",
+    "author": "Rozenn Bailleul-LeSuer (ed.)",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "en",
+    "type": "book",
+    "rights": "open_access",
+    "year": "2012",
+    "publisher": "Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "ISAC",
+      "جامعة شيكاغو",
+      "وصول مفتوح",
+      "علم المصريات"
+    ],
+    "description": "مرجع أكاديمي مفتوح الوصول (232 صفحة) من إصدارات معهد دراسة الثقافات القديمة بجامعة شيكاغو (ISAC)، متاح رسمياً للقراءة المباشرة والتحميل المجاني.",
+    "featured": true,
+    "pages": 232,
+    "sizeMB": 14.46,
+    "coverUrl": "/covers/isac-oimp35.jpg",
+    "readUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/oimp35.pdf",
+    "downloadUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/oimp35.pdf"
+  },
+  {
+    "id": "isac-oic15",
+    "title": "Excavations at Ancient Thebes 1930/31 (OIC 15)",
+    "titleAr": "حفائر طيبة القديمة (1930–1931)",
+    "author": "Uvo Hölscher",
+    "departmentId": "arch",
+    "eraId": "new-kingdom",
+    "language": "en",
+    "type": "reference",
+    "rights": "open_access",
+    "year": "1932",
+    "publisher": "Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "ISAC",
+      "جامعة شيكاغو",
+      "وصول مفتوح",
+      "علم المصريات"
+    ],
+    "description": "مرجع أكاديمي مفتوح الوصول (86 صفحة) من إصدارات معهد دراسة الثقافات القديمة بجامعة شيكاغو (ISAC)، متاح رسمياً للقراءة المباشرة والتحميل المجاني.",
+    "featured": false,
+    "pages": 86,
+    "sizeMB": 18.43,
+    "coverUrl": "/covers/isac-oic15.jpg",
+    "readUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/oic15.pdf",
+    "downloadUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/oic15.pdf"
+  },
+  {
+    "id": "isac-epigrapher",
+    "title": "So You Want to Be an Epigrapher?",
+    "titleAr": "مدخل إلى علم النقوش والكتابات المصرية القديمة",
+    "author": "The Epigraphic Survey (Chicago House, Luxor)",
+    "departmentId": "lang",
+    "eraId": "new-kingdom",
+    "language": "en",
+    "type": "book",
+    "rights": "open_access",
+    "year": "2020",
+    "publisher": "Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "ISAC",
+      "جامعة شيكاغو",
+      "وصول مفتوح",
+      "علم المصريات"
+    ],
+    "description": "مرجع أكاديمي مفتوح الوصول (12 صفحة) من إصدارات معهد دراسة الثقافات القديمة بجامعة شيكاغو (ISAC)، متاح رسمياً للقراءة المباشرة والتحميل المجاني.",
+    "featured": false,
+    "pages": 12,
+    "sizeMB": 18.48,
+    "coverUrl": "/covers/isac-epigrapher.jpg",
+    "readUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/So_You_Want_to_Be_an_Epigrapher.pdf",
+    "downloadUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/So_You_Want_to_Be_an_Epigrapher.pdf"
+  },
+  {
+    "id": "isac-saoc36",
+    "title": "The Egyptian Book of the Dead: Documents in the Oriental Institute Museum (SAOC 36)",
+    "titleAr": "وثائق كتاب الموتى المصري في متحف المعهد الشرقي",
+    "author": "Thomas George Allen",
+    "departmentId": "religion",
+    "eraId": "new-kingdom",
+    "language": "en",
+    "type": "reference",
+    "rights": "open_access",
+    "year": "1960",
+    "publisher": "Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "ISAC",
+      "جامعة شيكاغو",
+      "وصول مفتوح",
+      "علم المصريات"
+    ],
+    "description": "مرجع أكاديمي مفتوح الوصول (388 صفحة) من إصدارات معهد دراسة الثقافات القديمة بجامعة شيكاغو (ISAC)، متاح رسمياً للقراءة المباشرة والتحميل المجاني.",
+    "featured": false,
+    "pages": 388,
+    "sizeMB": 21.19,
+    "coverUrl": "/covers/isac-saoc36.jpg",
+    "readUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/saoc36.pdf",
+    "downloadUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/saoc36.pdf"
+  },
+  {
+    "id": "isac-saoc37",
+    "title": "The Book of the Dead or Going Forth by Day (SAOC 37)",
+    "titleAr": "كتاب الموتى أو الخروج إلى النهار",
+    "author": "Thomas George Allen",
+    "departmentId": "religion",
+    "eraId": "new-kingdom",
+    "language": "en",
+    "type": "book",
+    "rights": "open_access",
+    "year": "1974",
+    "publisher": "Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "ISAC",
+      "جامعة شيكاغو",
+      "وصول مفتوح",
+      "علم المصريات"
+    ],
+    "description": "مرجع أكاديمي مفتوح الوصول (316 صفحة) من إصدارات معهد دراسة الثقافات القديمة بجامعة شيكاغو (ISAC)، متاح رسمياً للقراءة المباشرة والتحميل المجاني.",
+    "featured": false,
+    "pages": 316,
+    "sizeMB": 22.6,
+    "coverUrl": "/covers/isac-saoc37.jpg",
+    "readUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/saoc37.pdf",
+    "downloadUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/saoc37.pdf"
+  },
+  {
+    "id": "isac-oic18",
+    "title": "Work in Western Thebes, 1931–33 (OIC 18)",
+    "titleAr": "أعمال الحفائر في البر الغربي بطيبة (1931–1933)",
+    "author": "Harold H. Nelson & Uvo Hölscher",
+    "departmentId": "arch",
+    "eraId": "new-kingdom",
+    "language": "en",
+    "type": "reference",
+    "rights": "open_access",
+    "year": "1934",
+    "publisher": "Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "ISAC",
+      "جامعة شيكاغو",
+      "وصول مفتوح",
+      "علم المصريات"
+    ],
+    "description": "مرجع أكاديمي مفتوح الوصول (128 صفحة) من إصدارات معهد دراسة الثقافات القديمة بجامعة شيكاغو (ISAC)، متاح رسمياً للقراءة المباشرة والتحميل المجاني.",
+    "featured": false,
+    "pages": 128,
+    "sizeMB": 25.66,
+    "coverUrl": "/covers/isac-oic18.jpg",
+    "readUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/oic18.pdf",
+    "downloadUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/oic18.pdf"
+  },
+  {
+    "id": "isac-saoc54",
+    "title": "The Mechanics of Ancient Egyptian Magical Practice (SAOC 54)",
+    "titleAr": "آليات الممارسة السحرية في مصر القديمة",
+    "author": "Robert K. Ritner",
+    "departmentId": "religion",
+    "eraId": "pharaonic-all",
+    "language": "en",
+    "type": "book",
+    "rights": "open_access",
+    "year": "1993",
+    "publisher": "Institute for the Study of Ancient Cultures (ISAC), University of Chicago",
+    "sites": [
+      "مصر القديمة"
+    ],
+    "tags": [
+      "ISAC",
+      "جامعة شيكاغو",
+      "وصول مفتوح",
+      "علم المصريات"
+    ],
+    "description": "مرجع أكاديمي مفتوح الوصول (340 صفحة) من إصدارات معهد دراسة الثقافات القديمة بجامعة شيكاغو (ISAC)، متاح رسمياً للقراءة المباشرة والتحميل المجاني.",
+    "featured": true,
+    "pages": 340,
+    "sizeMB": 25.9,
+    "coverUrl": "/covers/isac-saoc54.jpg",
+    "readUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/saoc54.pdf",
+    "downloadUrl": "https://isac-assets.s3.amazonaws.com/isac-publications/saoc54.pdf"
+  },
+  {
+    "id": "ar-hnd-selim-geo",
+    "title": "أقسام مصر الجغرافية في العهد الفرعوني",
+    "author": "سليم حسن",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1944",
+    "publisher": "مؤسسة هنداوي للتعليم والثقافة",
+    "sites": [
+      "مصر"
+    ],
+    "tags": [
+      "تاريخ مصر",
+      "مؤسسة هنداوي",
+      "وصول قانوني"
+    ],
+    "description": "كتاب «أقسام مصر الجغرافية في العهد الفرعوني» للمؤلف سليم حسن، متاح للقراءة القانونية المجانية عبر مؤسسة هنداوي.",
+    "featured": true,
+    "pages": 0,
+    "sizeMB": 0,
+    "coverUrl": "/covers/ar-hnd-selim-geo.jpg",
+    "externalUrl": "https://www.hindawi.org/books/84290462/",
+    "externalSourceLabel": "اقرأ وحمّل مجاناً على مؤسسة هنداوي"
+  },
+  {
+    "id": "ar-hnd-reid-pharaohs",
+    "title": "فراعنة من؟: علم الآثار والمتاحف والهوية القومية المصرية من حملة نابليون حتى الحرب العالمية الأولى",
+    "author": "دونالد مالكولم ريد",
+    "departmentId": "arch",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2002",
+    "publisher": "مؤسسة هنداوي للتعليم والثقافة",
+    "sites": [
+      "مصر"
+    ],
+    "tags": [
+      "تاريخ مصر",
+      "مؤسسة هنداوي",
+      "وصول قانوني"
+    ],
+    "description": "كتاب «فراعنة من؟: علم الآثار والمتاحف والهوية القومية المصرية من حملة نابليون حتى الحرب العالمية الأولى» للمؤلف دونالد مالكولم ريد، متاح للقراءة القانونية المجانية عبر مؤسسة هنداوي.",
+    "featured": true,
+    "pages": 0,
+    "sizeMB": 0,
+    "coverUrl": "/covers/ar-hnd-reid-pharaohs.jpg",
+    "externalUrl": "https://www.hindawi.org/books/72080313/",
+    "externalSourceLabel": "اقرأ وحمّل مجاناً على مؤسسة هنداوي"
+  },
+  {
+    "id": "ar-hnd-baikie-ancient",
+    "title": "مصر القديمة",
+    "author": "جيمس بيكي",
+    "departmentId": "history",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1912",
+    "publisher": "مؤسسة هنداوي للتعليم والثقافة",
+    "sites": [
+      "مصر"
+    ],
+    "tags": [
+      "تاريخ مصر",
+      "مؤسسة هنداوي",
+      "وصول قانوني"
+    ],
+    "description": "كتاب «مصر القديمة» للمؤلف جيمس بيكي، متاح للقراءة القانونية المجانية عبر مؤسسة هنداوي.",
+    "featured": false,
+    "pages": 0,
+    "sizeMB": 0,
+    "coverUrl": "/covers/ar-hnd-baikie-ancient.jpg",
+    "externalUrl": "https://www.hindawi.org/books/59607051/",
+    "externalSourceLabel": "اقرأ وحمّل مجاناً على مؤسسة هنداوي"
+  },
+  {
+    "id": "ar-hnd-animal-cult",
+    "title": "العبادة الحيوانية بين الدفن والرمزية في مصر وبلاد الشام والعراق: في عصور ما قبل التاريخ",
+    "author": "زينب عبد التواب رياض",
+    "departmentId": "religion",
+    "eraId": "old-kingdom",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2018",
+    "publisher": "مؤسسة هنداوي للتعليم والثقافة",
+    "sites": [
+      "مصر"
+    ],
+    "tags": [
+      "تاريخ مصر",
+      "مؤسسة هنداوي",
+      "وصول قانوني"
+    ],
+    "description": "كتاب «العبادة الحيوانية بين الدفن والرمزية في مصر وبلاد الشام والعراق: في عصور ما قبل التاريخ» للمؤلف زينب عبد التواب رياض، متاح للقراءة القانونية المجانية عبر مؤسسة هنداوي.",
+    "featured": false,
+    "pages": 0,
+    "sizeMB": 0,
+    "coverUrl": "/covers/ar-hnd-animal-cult.jpg",
+    "externalUrl": "https://www.hindawi.org/books/42583682/",
+    "externalSourceLabel": "اقرأ وحمّل مجاناً على مؤسسة هنداوي"
+  },
+  {
+    "id": "ar-hnd-bahn-arch",
+    "title": "علم الآثار: مقدمة قصيرة جدًّا",
+    "author": "بول بان",
+    "departmentId": "arch",
+    "eraId": "pharaonic-all",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2012",
+    "publisher": "مؤسسة هنداوي للتعليم والثقافة",
+    "sites": [
+      "مصر"
+    ],
+    "tags": [
+      "تاريخ مصر",
+      "مؤسسة هنداوي",
+      "وصول قانوني"
+    ],
+    "description": "كتاب «علم الآثار: مقدمة قصيرة جدًّا» للمؤلف بول بان، متاح للقراءة القانونية المجانية عبر مؤسسة هنداوي.",
+    "featured": false,
+    "pages": 0,
+    "sizeMB": 0,
+    "coverUrl": "/covers/ar-hnd-bahn-arch.jpg",
+    "externalUrl": "https://www.hindawi.org/books/58051617/",
+    "externalSourceLabel": "اقرأ وحمّل مجاناً على مؤسسة هنداوي"
+  },
+  {
+    "id": "ar-hnd-butler-conquest",
+    "title": "فتح العرب لمصر",
+    "author": "ألفريد بتلر",
+    "departmentId": "islamic",
+    "eraId": "islamic",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1902",
+    "publisher": "مؤسسة هنداوي للتعليم والثقافة",
+    "sites": [
+      "مصر"
+    ],
+    "tags": [
+      "تاريخ مصر",
+      "مؤسسة هنداوي",
+      "وصول قانوني"
+    ],
+    "description": "كتاب «فتح العرب لمصر» للمؤلف ألفريد بتلر، متاح للقراءة القانونية المجانية عبر مؤسسة هنداوي.",
+    "featured": true,
+    "pages": 0,
+    "sizeMB": 0,
+    "coverUrl": "/covers/ar-hnd-butler-conquest.jpg",
+    "externalUrl": "https://www.hindawi.org/books/74257591/",
+    "externalSourceLabel": "اقرأ وحمّل مجاناً على مؤسسة هنداوي"
+  },
+  {
+    "id": "ar-hnd-shayyal-egypt",
+    "title": "مصر والشام بين دولتين",
+    "author": "جمال الدين الشيال",
+    "departmentId": "islamic",
+    "eraId": "islamic",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1960",
+    "publisher": "مؤسسة هنداوي للتعليم والثقافة",
+    "sites": [
+      "مصر"
+    ],
+    "tags": [
+      "تاريخ مصر",
+      "مؤسسة هنداوي",
+      "وصول قانوني"
+    ],
+    "description": "كتاب «مصر والشام بين دولتين» للمؤلف جمال الدين الشيال، متاح للقراءة القانونية المجانية عبر مؤسسة هنداوي.",
+    "featured": false,
+    "pages": 0,
+    "sizeMB": 0,
+    "coverUrl": "/covers/ar-hnd-shayyal-egypt.jpg",
+    "externalUrl": "https://www.hindawi.org/books/80635758/",
+    "externalSourceLabel": "اقرأ وحمّل مجاناً على مؤسسة هنداوي"
+  },
+  {
+    "id": "ar-hnd-hanna-middle",
+    "title": "ثقافة الطبقة الوسطى في مصر العثمانية (ق١٦م–ق١٨م)",
+    "author": "نللي حنا",
+    "departmentId": "islamic",
+    "eraId": "islamic",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "2003",
+    "publisher": "مؤسسة هنداوي للتعليم والثقافة",
+    "sites": [
+      "مصر"
+    ],
+    "tags": [
+      "تاريخ مصر",
+      "مؤسسة هنداوي",
+      "وصول قانوني"
+    ],
+    "description": "كتاب «ثقافة الطبقة الوسطى في مصر العثمانية (ق١٦م–ق١٨م)» للمؤلف نللي حنا، متاح للقراءة القانونية المجانية عبر مؤسسة هنداوي.",
+    "featured": false,
+    "pages": 0,
+    "sizeMB": 0,
+    "coverUrl": "/covers/ar-hnd-hanna-middle.jpg",
+    "externalUrl": "https://www.hindawi.org/books/31960926/",
+    "externalSourceLabel": "اقرأ وحمّل مجاناً على مؤسسة هنداوي"
+  },
+  {
+    "id": "ar-hnd-hanna-merchants",
+    "title": "تجار القاهرة في العصر العثماني: سيرة أبو طاقية شاهبندر التجار",
+    "author": "نللي حنا",
+    "departmentId": "islamic",
+    "eraId": "islamic",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1998",
+    "publisher": "مؤسسة هنداوي للتعليم والثقافة",
+    "sites": [
+      "مصر"
+    ],
+    "tags": [
+      "تاريخ مصر",
+      "مؤسسة هنداوي",
+      "وصول قانوني"
+    ],
+    "description": "كتاب «تجار القاهرة في العصر العثماني: سيرة أبو طاقية شاهبندر التجار» للمؤلف نللي حنا، متاح للقراءة القانونية المجانية عبر مؤسسة هنداوي.",
+    "featured": false,
+    "pages": 0,
+    "sizeMB": 0,
+    "coverUrl": "/covers/ar-hnd-hanna-merchants.jpg",
+    "externalUrl": "https://www.hindawi.org/books/82064640/",
+    "externalSourceLabel": "اقرأ وحمّل مجاناً على مؤسسة هنداوي"
+  },
+  {
+    "id": "ar-hnd-shukri-french",
+    "title": "الحملة الفرنسية وخروج الفرنسيين من مصر",
+    "author": "محمد فؤاد شكري",
+    "departmentId": "history",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1956",
+    "publisher": "مؤسسة هنداوي للتعليم والثقافة",
+    "sites": [
+      "مصر"
+    ],
+    "tags": [
+      "تاريخ مصر",
+      "مؤسسة هنداوي",
+      "وصول قانوني"
+    ],
+    "description": "كتاب «الحملة الفرنسية وخروج الفرنسيين من مصر» للمؤلف محمد فؤاد شكري، متاح للقراءة القانونية المجانية عبر مؤسسة هنداوي.",
+    "featured": false,
+    "pages": 0,
+    "sizeMB": 0,
+    "coverUrl": "/covers/ar-hnd-shukri-french.jpg",
+    "externalUrl": "https://www.hindawi.org/books/84720948/",
+    "externalSourceLabel": "اقرأ وحمّل مجاناً على مؤسسة هنداوي"
+  },
+  {
+    "id": "ar-hnd-shukri-19th",
+    "title": "مصر في مطلع القرن التاسع عشر  ١٨٠١–١٨١١م (الجزء الأول)",
+    "author": "محمد فؤاد شكري",
+    "departmentId": "history",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1957",
+    "publisher": "مؤسسة هنداوي للتعليم والثقافة",
+    "sites": [
+      "مصر"
+    ],
+    "tags": [
+      "تاريخ مصر",
+      "مؤسسة هنداوي",
+      "وصول قانوني"
+    ],
+    "description": "كتاب «مصر في مطلع القرن التاسع عشر  ١٨٠١–١٨١١م (الجزء الأول)» للمؤلف محمد فؤاد شكري، متاح للقراءة القانونية المجانية عبر مؤسسة هنداوي.",
+    "featured": false,
+    "pages": 0,
+    "sizeMB": 0,
+    "coverUrl": "/covers/ar-hnd-shukri-19th.jpg",
+    "externalUrl": "https://www.hindawi.org/books/86350571/",
+    "externalSourceLabel": "اقرأ وحمّل مجاناً على مؤسسة هنداوي"
+  },
+  {
+    "id": "ar-hnd-rafii-urabi",
+    "title": "الزعيم الثائر أحمد عرابي",
+    "author": "عبد الرحمن الرافعي",
+    "departmentId": "history",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1952",
+    "publisher": "مؤسسة هنداوي للتعليم والثقافة",
+    "sites": [
+      "مصر"
+    ],
+    "tags": [
+      "تاريخ مصر",
+      "مؤسسة هنداوي",
+      "وصول قانوني"
+    ],
+    "description": "كتاب «الزعيم الثائر أحمد عرابي» للمؤلف عبد الرحمن الرافعي، متاح للقراءة القانونية المجانية عبر مؤسسة هنداوي.",
+    "featured": false,
+    "pages": 0,
+    "sizeMB": 0,
+    "coverUrl": "/covers/ar-hnd-rafii-urabi.jpg",
+    "externalUrl": "https://www.hindawi.org/books/27518393/",
+    "externalSourceLabel": "اقرأ وحمّل مجاناً على مؤسسة هنداوي"
+  },
+  {
+    "id": "ar-hnd-scholch-1878",
+    "title": "مصر للمصريين: أزمة مصر الاجتماعية والسياسية ١٨٧٨–١٨٨٢م",
+    "author": "ألكسندر شولش",
+    "departmentId": "history",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1981",
+    "publisher": "مؤسسة هنداوي للتعليم والثقافة",
+    "sites": [
+      "مصر"
+    ],
+    "tags": [
+      "تاريخ مصر",
+      "مؤسسة هنداوي",
+      "وصول قانوني"
+    ],
+    "description": "كتاب «مصر للمصريين: أزمة مصر الاجتماعية والسياسية ١٨٧٨–١٨٨٢م» للمؤلف ألكسندر شولش، متاح للقراءة القانونية المجانية عبر مؤسسة هنداوي.",
+    "featured": false,
+    "pages": 0,
+    "sizeMB": 0,
+    "coverUrl": "/covers/ar-hnd-scholch-1878.jpg",
+    "externalUrl": "https://www.hindawi.org/books/69642748/",
+    "externalSourceLabel": "اقرأ وحمّل مجاناً على مؤسسة هنداوي"
+  },
+  {
+    "id": "ar-hnd-shukri-sudan",
+    "title": "مصر والسودان: تاريخ وحدة وادي النيل السياسية في القرن التاسع عشر (١٨٢٠–١٨٩٩)",
+    "author": "محمد فؤاد شكري",
+    "departmentId": "history",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1957",
+    "publisher": "مؤسسة هنداوي للتعليم والثقافة",
+    "sites": [
+      "مصر"
+    ],
+    "tags": [
+      "تاريخ مصر",
+      "مؤسسة هنداوي",
+      "وصول قانوني"
+    ],
+    "description": "كتاب «مصر والسودان: تاريخ وحدة وادي النيل السياسية في القرن التاسع عشر (١٨٢٠–١٨٩٩)» للمؤلف محمد فؤاد شكري، متاح للقراءة القانونية المجانية عبر مؤسسة هنداوي.",
+    "featured": false,
+    "pages": 0,
+    "sizeMB": 0,
+    "coverUrl": "/covers/ar-hnd-shukri-sudan.jpg",
+    "externalUrl": "https://www.hindawi.org/books/59585097/",
+    "externalSourceLabel": "اقرأ وحمّل مجاناً على مؤسسة هنداوي"
+  },
+  {
+    "id": "ar-hnd-toussoun-bio",
+    "title": "الأمير عمر طوسون: حياته – آثاره – أعماله",
+    "author": "قليني فهمي",
+    "departmentId": "history",
+    "eraId": "modern",
+    "language": "ar",
+    "type": "book",
+    "rights": "catalog_only",
+    "year": "1944",
+    "publisher": "مؤسسة هنداوي للتعليم والثقافة",
+    "sites": [
+      "مصر"
+    ],
+    "tags": [
+      "تاريخ مصر",
+      "مؤسسة هنداوي",
+      "وصول قانوني"
+    ],
+    "description": "كتاب «الأمير عمر طوسون: حياته – آثاره – أعماله» للمؤلف قليني فهمي، متاح للقراءة القانونية المجانية عبر مؤسسة هنداوي.",
+    "featured": false,
+    "pages": 0,
+    "sizeMB": 0,
+    "coverUrl": "/covers/ar-hnd-toussoun-bio.jpg",
+    "externalUrl": "https://www.hindawi.org/books/51595209/",
+    "externalSourceLabel": "اقرأ وحمّل مجاناً على مؤسسة هنداوي"
   }
 ]
